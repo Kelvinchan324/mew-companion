@@ -1,10 +1,21 @@
-# Mew Companion
+<div align="center">
 
-[Open the project page](https://kelvinchan324.github.io/mew-companion/) · [Build log](PROGRESS.md) · [Parts checklist](Mew-Q13-purchases.csv)
+# Mew Companion — 3-DOF Desktop Companion Robot
 
-Desktop companion robot inspired by Mew, featuring a three-axis neck drive, a fixed camera in the lower ball, and reactive behaviour.
+*Desktop companion robot inspired by Mew, featuring a three-axis HD-1910 neck drive, fixed lower-ball camera, and reactive behaviour.*
 
-Hardware: Radxa ZERO 3W (2 GB) · Microduck Robot HAT · 3x Feetech HD-1910 bus servos (pitch / yaw / roll) · IMX219 MIPI CSI camera · VL53L5CX ToF sensor.
+[![PROJECT SHOWCASE](https://img.shields.io/badge/LIVE%20SHOWCASE-GITHUB%20PAGES-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kelvinchan324.github.io/mew-companion/)
+[![BUILD LOG](https://img.shields.io/badge/BUILD%20LOG-Q6%20%E2%86%92%20Q13-7C3AED?style=for-the-badge&logo=markdown&logoColor=white)](PROGRESS.md)
+[![PARTS BOM](https://img.shields.io/badge/PARTS%20BOM-MEW--Q13%20CSV-10B981?style=for-the-badge)](Mew-Q13-purchases.csv)
+<br/>
+[![HARDWARE](https://img.shields.io/badge/HARDWARE-RADXA%20ZERO%203W%20%C2%B7%20HD--1910-F59E0B?style=for-the-badge&logo=raspberrypi&logoColor=white)](#details-and-logs)
+[![VERIFICATION](https://img.shields.io/badge/BLENDER%205.1%20%26%20TESTS-8%2F8%20PASSING-EF4444?style=for-the-badge&logo=blender&logoColor=white)](checks.txt)
+
+</div>
+
+---
+
+**Hardware:** Radxa ZERO 3W (2 GB) · Microduck Robot HAT · 3× Feetech HD-1910 bus servos (pitch / yaw / roll) · IMX219 MIPI CSI camera · VL53L5CX ToF sensor.
 
 ## Assembly and mechanism gallery
 
