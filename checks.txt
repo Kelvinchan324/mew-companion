@@ -1,0 +1,41 @@
+Q13 | digital geometry only | millimetres
+27 pitch/yaw/roll combinations for the bridge. Mating faces are included.
+The separate cloud gap check samples 125 poses and measures front-to-back separation.
+Sample angles are not safe operating limits.
+
+08 neck_pitch [4065] nonmanifold 0 volume 4291.6
+Mew pitch pedestal [1196] nonmanifold 0 volume 42707.8
+Pitch bridge [688] nonmanifold 0 volume 3725.4
+Face-shell [46722] nonmanifold 0 volume 181825.4
+('Seated body', 'Mew pitch pedestal') 1 (0, 0, 0)
+('08 neck_pitch', 'Bearing pitch fork') 1 (0, 0, 0)
+('08 neck_pitch', '01 horn') 1 (0, 0, 0)
+('08 neck_pitch', '01 horn.001') 1 (0, 0, 0)
+('01 HD1910', '01 horn') 27 (0, 0, 0)
+('01 HD1910', '01 horn.001') 27 (0, 0, 0)
+('01 HD1910', 'Mew pitch pedestal') 1 (0, 0, 0)
+('02 HD1910', '02 horn') 24 (0, 0, 0)
+('03 HD1910', '03 horn') 20 (0, 0, 0)
+('Mew pitch pedestal', 'Pitch bridge') 1 (0, 0, 0)
+('Pitch bridge', '688 Outer') 1 (0, 0, 0)
+Spine cloud 1 [229.45574951171875, 50.92179870605469, 162.0] [24956] bad edges 0
+Spine cloud 2 [185.4818115234375, 52.42045593261719, 154.75] [16909] bad edges 0
+Spine cloud 3 [207.44076538085938, 53.45439910888672, 154.75] [21950] bad edges 0
+125 samples minimum Y separation mm 16.758163452148438 (-25, 8, -7, 'Rear-shell') cloud front -116.24749755859375
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit
+Export checks
+08 neck_pitch.stl 8186 0 bad edges 4291.62
+Pitch bridge.stl 1376 0 bad edges 3725.38
+Mew pitch pedestal.stl 2416 0 bad edges 42707.85
+Face-shell.stl 93440 0 bad edges 181825.4
+Face details\Eye rim.001.stl 4640 0 bad edges 3930.64
+Face details\Eye rim.stl 4640 0 bad edges 3930.65
+Face details\Highlight.001.stl 3712 0 bad edges 168.09
+Face details\Highlight.stl 3712 0 bad edges 168.09
+Face details\Iris.001.stl 4640 0 bad edges 1137.63
+Face details\Iris.stl 4640 0 bad edges 1137.63
+Face details\Pearl.001.stl 4640 0 bad edges 1479.59
+Face details\Pearl.stl 4640 0 bad edges 1479.6
+GLB 76 ['Pitch bridge', '688 Shield', '688 Outer', 'Face-shell', '08 neck_pitch', '688 Inner']

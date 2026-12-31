@@ -1,0 +1,13 @@
+test_adaptation (__main__.Tests.test_adaptation) ... ok
+test_events (__main__.Tests.test_events) ... ok
+test_lead (__main__.Tests.test_lead) ... ok
+test_limits (__main__.Tests.test_limits) ... ok
+test_mock (__main__.Tests.test_mock) ... ok
+test_reject (__main__.Tests.test_reject) ... ok
+test_rest (__main__.Tests.test_rest) ... ok
+test_sounds (__main__.Tests.test_sounds) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.091s
+
+OK
