@@ -1,46 +1,91 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mew Companion · Motion study Q19</title>
+<title>Mew Companion · Full-Device Tracking Study Q20</title>
 <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.1.0/dist/model-viewer.min.js"></script>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f8f7f4;color:#26243d;font:16px/1.6 system-ui,sans-serif}main,nav,footer{width:min(1140px,92%);margin:auto}nav,.row,.tabs,.transport{display:flex;align-items:center;gap:18px;flex-wrap:wrap}nav{justify-content:space-between;padding:24px 0}nav b{letter-spacing:-.5px;font-size:19px}nav b:before{content:"";background:#f29cb8;width:16px;height:16px;display:inline-block;border:4px solid #28243e;border-radius:50%;vertical-align:-5px;margin-right:10px}a{color:inherit;text-underline-offset:4px}nav a{font-size:14px;text-decoration:none}header{display:grid;grid-template-columns:1fr 1.55fr;background:#302b48;color:white;border-radius:28px;overflow:hidden}header>div:first-child{padding:clamp(25px,4vw,56px);align-self:center}h1,h2,h3{line-height:1.05;letter-spacing:-.045em;margin:0}h1{font-size:clamp(40px,5vw,68px)}h1 em{font-style:normal;color:#ffbfd3}h2{font-size:clamp(32px,4vw,47px);margin-bottom:22px}h3{font-size:23px}p{max-width:68ch}header p{color:#e5dfed}small,.tag{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700}.tag{display:block;margin-bottom:17px;color:#85526c}header .tag{color:#90e6ef}.stage{display:flex;flex-direction:column;padding:20px;min-width:0;background:radial-gradient(ellipse at 48% 38%,#6c607e,#3b3454 72%)}model-viewer{width:100%;height:435px;--progress-bar-color:#80dce9;touch-action:pan-y}button,.button,label{display:inline-flex;align-items:center;justify-content:center;border:1px solid #ffffff4a;color:inherit;background:#312b48;border-radius:24px;padding:10px 16px;font:600 14px system-ui;cursor:pointer;text-decoration:none}button:hover,.button:hover,label:hover,button[aria-pressed=true]{background:#ffcfde;color:#272139}.button{color:#28243e;background:#ffcade;border:none}.tabs{gap:7px}.transport{gap:12px}.transport input{flex:1;min-width:80px;accent-color:#fcbed6}output{font:14px monospace}.stage p{font-size:13px;color:#ece6f6;margin:8px 0 0}section{margin:65px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}article{background:white;border:1px solid #e4dfeb;padding:24px;border-radius:19px}article a{font-weight:600}.dot{display:inline-block;border-radius:50%;width:21px;height:21px;margin:0 3px 15px 0;border:1px solid #0002}.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}img{width:100%;display:block;border-radius:22px}details,footer{border-top:1px solid #d9d4e2;padding:22px 0}summary{cursor:pointer;font-weight:650}footer{padding-bottom:38px;color:#605870;font-size:14px}.file{position:absolute;opacity:0;width:1px;height:1px}.file:focus+label{outline:2px solid white}#fallback{color:#ffd0de}
-@media(max-width:790px){header,.grid,.pair{grid-template-columns:1fr}model-viewer{height:338px}.stage{padding:14px}nav,.row{gap:12px}section{margin:40px 0}.tabs button,label{padding:9px 12px}header>div:first-child{padding:26px}h1 br{display:none}h1 em:before{content:" "}}
+*{box-sizing:border-box}body{margin:0;background:#f8f7f4;color:#26243d;font:16px/1.6 system-ui,sans-serif}main,nav,footer{width:min(1160px,92%);margin:auto}nav,.row,.tabs,.transport,.legend,.hud{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav{justify-content:space-between;padding:24px 0}nav b{letter-spacing:-.5px;font-size:19px}nav b:before{content:"";background:#f29cb8;width:16px;height:16px;display:inline-block;border:4px solid #28243e;border-radius:50%;vertical-align:-5px;margin-right:10px}a{color:inherit;text-underline-offset:4px}nav a{font-size:14px;text-decoration:none}header{display:grid;grid-template-columns:1fr 1.65fr;background:#302b48;color:white;border-radius:28px;overflow:hidden}header>div:first-child{padding:clamp(24px,3.6vw,48px);align-self:center}h1,h2,h3{line-height:1.05;letter-spacing:-.045em;margin:0}h1{font-size:clamp(36px,4.6vw,60px)}h1 em{font-style:normal;color:#ffbfd3}h2{font-size:clamp(32px,4vw,47px);margin-bottom:22px}h3{font-size:23px}p{max-width:68ch}header p{color:#e5dfed;font-size:15px}small,.tag{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700}.tag{display:block;margin-bottom:14px;color:#85526c}header .tag{color:#90e6ef}.stage{display:flex;flex-direction:column;padding:18px;min-width:0;background:radial-gradient(ellipse at 48% 42%,#635777,#322c4a 74%)}model-viewer{width:100%;height:485px;--progress-bar-color:#80dce9;touch-action:pan-y}button,.button,label{display:inline-flex;align-items:center;justify-content:center;border:1px solid #ffffff4a;color:inherit;background:#312b48;border-radius:24px;padding:9px 15px;font:600 13.5px system-ui;cursor:pointer;text-decoration:none}button:hover,.button:hover,label:hover,button[aria-pressed=true]{background:#ffcfde;color:#272139}.button{color:#28243e;background:#ffcade;border:none}.tabs{gap:7px}.transport{gap:10px;margin-top:4px}.transport input{flex:1;min-width:80px;accent-color:#fcbed6}output{font:13.5px monospace}.hud{justify-content:space-between;background:#221d36cc;border:1px solid #ffffff24;border-radius:14px;padding:9px 14px;margin-top:8px;font:12.5px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;color:#e9e4f5}.hud b{color:#ffcfde}.pill{display:inline-block;padding:2px 9px;border-radius:99px;background:#38bdf826;color:#7dd3fc;border:1px solid #38bdf866;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:11px}.legend{gap:12px;margin-top:8px;font-size:12px;color:#d6cee7}.sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}.stage p{font-size:12.5px;color:#dcd5eb;margin:6px 0 0}section{margin:65px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}article{background:white;border:1px solid #e4dfeb;padding:24px;border-radius:19px}article a{font-weight:600}.dot{display:inline-block;border-radius:50%;width:21px;height:21px;margin:0 3px 15px 0;border:1px solid #0002}.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}img{width:100%;display:block;border-radius:22px}details,footer{border-top:1px solid #d9d4e2;padding:22px 0}summary{cursor:pointer;font-weight:650}footer{padding-bottom:38px;color:#605870;font-size:14px}.file{position:absolute;opacity:0;width:1px;height:1px}.file:focus+label{outline:2px solid white}#fallback{color:#ffd0de}
+@media(max-width:860px){header,.grid,.pair{grid-template-columns:1fr}model-viewer{height:380px}.stage{padding:14px}nav,.row{gap:12px}section{margin:40px 0}.tabs button,label{padding:8px 11px;font-size:12.5px}header>div:first-child{padding:24px}h1 br{display:none}h1 em:before{content:" "}}
 </style></head>
 <body><nav><b>Mew Companion</b><div class="row"><a href="#print">Print files</a><a href="#build">Build log</a><a href="https://github.com/Kelvinchan324/mew-companion">GitHub ↗</a></div></nav>
-<main><header><div><span class="tag">Q19 · 01 Jan 2027</span><h1>Mew in<br><em>motion</em></h1>
-<p>Watch the head turn, tilt and nod. Switch to the neck view to see how the three servo axes work together.</p>
-<p>Drag to orbit and scroll to zoom. This ten-second simulation moves the CAD model only.</p>
-<div class="row"><a class="button" href="cad/releases/Q19-Print.zip">Get print files ↓</a><a href="assets/models/Head-Q19.glb" download>Head GLB</a></div></div>
-<div class="stage"><div class="tabs"><button id="head" aria-pressed="true">Head</button><button id="neck" aria-pressed="false">Neck</button><input class="file" id="local" type="file" accept=".glb"><label for="local">Open local GLB</label></div>
-<model-viewer id="mv" alt="Animated three-axis head" camera-controls camera-orbit="14deg 83deg 106%" shadow-intensity=".45" exposure="1.12" interaction-prompt="none" loading="eager" src="assets/models/Head-Q19.glb"></model-viewer>
+<main><header><div><span class="tag">Q20 · 01 Jan 2027</span><h1>Sense, track<br><em>&amp; turn</em></h1>
+<p>Watch the entire desktop companion lamp capture a moving user from its <b>fixed lower-ball IMX219 camera</b> and <b>lower-dock VL53L5CX ToF sensor</b>, then command the three-axis HD-1910 neck to follow, tilt curiously, and nod back.</p>
+<p>Drag to orbit, scroll to zoom, or switch to close-up <b>Head</b> and <b>Neck</b> views. Open-frame cutaway hides restricted personal-use meshes.</p>
+<div class="row"><a class="button" href="cad/releases/Q19-Print.zip">Get print files ↓</a><a href="assets/models/System-Q20.glb" download>Full Device GLB</a></div></div>
+<div class="stage"><div class="tabs"><button id="system" aria-pressed="true">Full Device</button><button id="head" aria-pressed="false">Head</button><button id="neck" aria-pressed="false">Neck</button><input class="file" id="local" type="file" accept=".glb"><label for="local">Open local GLB</label></div>
+<model-viewer id="mv" alt="Full Mew Companion lamp tracking a moving user via its fixed lower-ball camera and turning its three-axis head" camera-controls camera-orbit="-44deg 78deg 108%" shadow-intensity=".45" exposure="1.12" interaction-prompt="none" loading="eager" src="assets/models/System-Q20.glb"></model-viewer>
 <div class="transport"><button id="toggle">Play</button><input id="seek" aria-label="Animation time" type="range" min="0" max="10" step=".01" value="0"><output id="time">0.0 s</output><button id="reset">Reset</button></div>
-<p id="state" role="status">Loading the motion study…</p><p id="fallback" hidden>3D unavailable. Download the <a href="assets/models/Head-Q19.glb">head</a> or <a href="assets/models/Neck-Q19.glb">neck GLB</a> and open it in Blender.</p></div></header>
+<div class="hud" id="hud"><span class="pill" id="modePill">IDLE</span><span id="captureReadout">Cam User: X 0.0 cm · Dist 42 cm</span><span id="servoReadout"><b>P</b> 0.0° · <b>Y</b> 0.0° · <b>R</b> 0.0°</span></div>
+<div class="legend" id="legend"><span><i class="sw" style="background:#38bdf8"></i>Fixed IMX219 camera cone &amp; tracking ray</span><span><i class="sw" style="background:#fb7185"></i>Fixed dock VL53L5CX ToF cone</span><span><i class="sw" style="background:#ffbfd3"></i>Mew 3-DOF head gaze</span></div>
+<p id="state" role="status">Loading full-device tracking study…</p><p id="fallback" hidden>3D unavailable. Download the <a href="assets/models/System-Q20.glb">full device</a>, <a href="assets/models/Head-Q19.glb">head</a>, or <a href="assets/models/Neck-Q19.glb">neck GLB</a> and open it in Blender.</p></div></header>
 <section id="print"><span class="tag">01 / Single-colour printing</span><h2>One spool at a time</h2>
-<div class="grid"><article><div id="dots"></div><h3>54 public entries</h3><p>Print 84 pieces in nine material groups. Use the copy count for repeated dock panels and caps. No AMS required.</p><a href="bom/Print-list.csv">Print list ↓</a> · <a href="cad/releases/Q19-Print.zip">ZIP ↓</a></article>
-<article><h3>Assembly</h3><p>Use 1.75 mm filament offcuts as alignment pins. Begin with the Q20 70 g fit-test kit, then assemble the head, canopy, metal spine and dock.</p><a href="https://github.com/Kelvinchan324/mew-companion/blob/main/docs/Assembly.md">Read guide</a> · <a href="bom/Alignment.csv">Pin map ↓</a></article>
-<article><h3>Hardware</h3><p>Three HD-1910 servos, four bearings, 2020 metal spine and an isolated 12 V lamp supply. Verify component drawings before ordering.</p><a href="bom/Purchases.csv">Purchase list ↓</a> · <a href="assets/models/Neck-Q19.glb" download>Neck GLB ↓</a></article></div>
-<p>The public set excludes the licensed seated figure, fixed cloud support and lab enclosure. The full checklist marks these six files as personal. If you have the private model, select <b>Open local GLB</b> to view it in your browser. The local file stays on your device.</p></section>
-<section class="pair" id="build"><img loading="lazy" src="assets/images/Dock-Q18.png" alt="Lower ball with exposed pink feet and eight mechanical panels"><div><span class="tag">02 / Development</span><h2>From the neck to the dock</h2>
-<details open><summary>Q20 · Test-print kit &amp; metal spine</summary>13-part P1S test-print kit (70.1 g), real Bambu Studio G-code bed/brim audit, continuous 2020 aluminium spine, 4 mm steel anti-tip base plate, and 30-second XT30 quick-detach canopy. <a href="https://github.com/Kelvinchan324/mew-companion/blob/main/docs/Validation-Report.md">Validation report</a></details>
+<div class="grid"><article><div id="dots"></div><h3>54 public entries + Q20 kit</h3><p>Start with the 13-part Q20 P1S test-print kit (70.1 g, 4.4 h) before printing all 84 shared pieces across nine spools. No AMS required.</p><a href="bom/Print-list.csv">Print list ↓</a> · <a href="cad/releases/Q19-Print.zip">ZIP ↓</a></article>
+<article><h3>Assembly &amp; Metal Spine</h3><p>Use 1.75 mm filament pins for alignment only. Q20 adds a continuous 2020 aluminium spine, 4 mm steel anti-tip plate, and XT30 quick-detach canopy.</p><a href="https://github.com/Kelvinchan324/mew-companion/blob/main/docs/Assembly.md">Read guide</a> · <a href="bom/Alignment.csv">Pin map ↓</a></article>
+<article><h3>Hardware &amp; Verification</h3><p>Three HD-1910 servos, four bearings, Radxa ZERO 3W, fixed IMX219 + ToF, and an isolated 12 V lamp circuit. Review blockers before ordering.</p><a href="bom/Purchases.csv">Purchase list ↓</a> · <a href="assets/models/Neck-Q19.glb" download>Neck GLB ↓</a></article></div>
+<p>The public full-device model uses clean translucent cutaway geometry in place of the six licensed RinArtPoke personal-use meshes (seated body, fixed cloud support, and lab enclosure). If you have the private assembly GLB, select <b>Open local GLB</b> to inspect it locally — the file never leaves your device.</p></section>
+<section class="pair" id="build"><img loading="lazy" src="assets/images/Dock-Q18.png" alt="Lower ball with exposed pink feet and eight mechanical panels"><div><span class="tag">02 / Development</span><h2>From sensing to metal spine</h2>
+<details open><summary>Q20 · Full-device tracking, test-print kit &amp; metal spine</summary>Full-device user-capture 3D simulation, 13-part P1S test-print kit (70.1 g), real Bambu Studio G-code bed/brim audit, continuous 2020 aluminium spine, 4 mm steel anti-tip base plate, and 30-second XT30 quick-detach canopy. <a href="https://github.com/Kelvinchan324/mew-companion/blob/main/docs/Validation-Report.md">Validation report</a></details>
 <details><summary>Q19 · Motion and print preparation</summary>Three coordinated rotation tracks, curved eye layers, head locating tabs and dowel sockets. All 60 STL entries checked digitally.</details>
 <details><summary>Q17–18 · Feet and mechanical base</summary>Rounded feet clear the lower enclosure. The four-part outer dock carries eight removable panels and leaves a window for the range sensor.</details>
 <details><summary>Q14–16 · Edges, lamp and fit</summary>Chamfered parts, a dimmable canopy lamp and revised bearing and yaw clearances. Physical retention and heat testing remain open.</details>
 <details><summary>Q13 · Bearing support</summary><a href="assets/images/Drive-Q13.png">Drive study</a> · <a href="assets/images/Bearing-Q13.png">Bearing study</a> · <a href="https://github.com/Kelvinchan324/mew-companion/blob/main/PROGRESS.md">Full build log</a></details></div></section>
-</main><footer>Independent fan prototype by Kelvin Chan. Mechanical simulation only. Test retention, balance, power, temperature and travel before powered use. Microduck mechanism adapted from <a href="https://github.com/fanhao375/microduck-replica-cad">Microduck replica CAD</a> and Pollen Robotics under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Private figure and lab base credited to RinArtPoke.</footer>
+</main><footer>Independent fan prototype by Kelvin Chan. Mechanical &amp; tracking simulation only. Test retention, balance, power, temperature and travel before powered use. Microduck mechanism adapted from <a href="https://github.com/fanhao375/microduck-replica-cad">Microduck replica CAD</a> and Pollen Robotics under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Private figure and lab base credited to RinArtPoke.</footer>
 <script>
 const el=id=>document.getElementById(id),v=el('mv'),seek=el('seek'),btn=el('toggle'),state=el('state')
 for(const c of ['ffb6cb','fff','29293c','286fb0','de5c78','bdb3b7','55647b','a9bacb','45bfd1'])el('dots').insertAdjacentHTML('beforeend','<i class="dot" style="background:#'+c+'"></i>')
-let localURL,mode='head',ready=false
-function refresh(){if(ready){seek.value=v.currentTime;el('time').textContent=v.currentTime.toFixed(1)+' s';btn.textContent=v.paused?'Play':'Pause'}requestAnimationFrame(refresh)}
-function load(key,src){if(ready)v.pause();ready=false;mode=key;state.textContent='Loading model…';el('fallback').hidden=true;for(const k of ['head','neck'])el(k).setAttribute('aria-pressed',k===key);v.src=src;v.cameraOrbit=key==='neck'?'35deg 72deg 110%':'14deg 83deg 106%'}
+const WP=[
+ [0.00,  0.0,42.0,19.5, 0.0,  0.0, 0.0,'IDLE'],
+ [1.21, 15.5,41.5,21.0, 2.0,-18.0, 0.0,'FOLLOW LEFT'],
+ [2.29, 14.0,32.5,21.5, 2.5,-18.0, 5.0,'CURIOUS TILT'],
+ [3.38,  0.0,41.5,19.5, 0.0,  0.0, 0.0,'FOLLOW CENTER'],
+ [4.71,-16.5,41.0,20.8, 1.5, 19.0,-4.0,'FOLLOW RIGHT'],
+ [5.88,  0.0,41.5,19.5, 0.0,  0.0, 0.0,'FOLLOW CENTER'],
+ [6.38,  0.0,40.5,14.5,-2.0,  0.0, 0.0,'USER NOD CUE'],
+ [6.88,  0.0,40.5,20.5,-6.5,  0.0, 0.0,'NOD BACK'],
+ [7.46,  0.0,40.5,19.5, 3.0,  0.0, 0.0,'NOD BACK'],
+ [8.04,  0.0,40.5,19.5,-5.0,  0.0, 0.0,'NOD BACK'],
+ [8.79,  0.0,41.5,19.5, 0.0,  0.0, 0.0,'LISTEN'],
+ [9.38,  0.0,41.5,20.0, 1.0,  0.0,-4.0,'LISTEN TILT'],
+ [10.00, 0.0,42.0,19.5, 0.0,  0.0, 0.0,'IDLE']
+]
+function sampleTelemetry(t){
+ for(let i=0;i<WP.length-1;i++){
+  const a=WP[i],b=WP[i+1]
+  if(t>=a[0]&&t<=b[0]){
+   const u=(t-a[0])/Math.max(.001,b[0]-a[0]),s=u*u*(3-2*u)
+   const f=k=>a[k]+(b[k]-a[k])*s
+   return{ux:f(1),uy:f(2),p:f(4),y:f(5),r:f(6),label:u<.5?a[7]:b[7]}
+  }
+ }
+ return{ux:0,uy:42,p:0,y:0,r:0,label:'IDLE'}
+}
+let localURL,mode='system',ready=false
+const orbits={system:'-44deg 78deg 108%',head:'14deg 83deg 106%',neck:'35deg 72deg 110%',local:'18deg 80deg 108%'}
+function refresh(){
+ if(ready){
+  const t=v.currentTime||0
+  seek.value=t;el('time').textContent=t.toFixed(1)+' s';btn.textContent=v.paused?'Play':'Pause'
+  const m=sampleTelemetry(t)
+  el('modePill').textContent=m.label
+  el('captureReadout').textContent='Cam User: X '+(m.ux>=0?'+':'')+m.ux.toFixed(1)+' cm · Dist '+m.uy.toFixed(0)+' cm'
+  el('servoReadout').innerHTML='<b>P</b> '+m.p.toFixed(1)+'° · <b>Y</b> '+m.y.toFixed(1)+'° · <b>R</b> '+m.r.toFixed(1)+'°'
+ }
+ requestAnimationFrame(refresh)
+}
+function load(key,src){
+ if(ready)v.pause();ready=false;mode=key;state.textContent='Loading model…';el('fallback').hidden=true
+ for(const k of ['system','head','neck'])el(k).setAttribute('aria-pressed',k===key)
+ el('hud').hidden=(key==='local');el('legend').hidden=(key!=='system')
+ v.src=src;v.cameraOrbit=orbits[key]||orbits.system
+}
+el('system').onclick=()=>{if(mode!=='system')load('system','assets/models/System-Q20.glb')}
 el('head').onclick=()=>{if(mode!=='head')load('head','assets/models/Head-Q19.glb')}
 el('neck').onclick=()=>{if(mode!=='neck')load('neck','assets/models/Neck-Q19.glb')}
 el('local').onchange=e=>{const f=e.target.files[0];if(!f)return;if(localURL)URL.revokeObjectURL(localURL);localURL=URL.createObjectURL(f);load('local',localURL)}
-v.addEventListener('load',()=>{ready=true;seek.max=v.duration||1;v.currentTime=0;v.updateFraming();if(v.duration&&!matchMedia('(prefers-reduced-motion: reduce)').matches)v.play();state.textContent=mode==='local'?'Local preview · no upload':mode==='neck'?'Neck mechanism · three linked pivots':'Head study · pitch, yaw and roll'})
+v.addEventListener('load',()=>{ready=true;seek.max=v.duration||10;v.currentTime=0;v.updateFraming();if(v.duration&&!matchMedia('(prefers-reduced-motion: reduce)').matches)v.play();state.textContent=mode==='local'?'Local preview · no upload':mode==='system'?'Full device · fixed lower-ball camera + ToF capturing user → 3-axis head tracking':mode==='neck'?'Neck mechanism · three linked pivots':'Head study · pitch, yaw and roll'})
 v.addEventListener('error',()=>{state.textContent='Model unavailable.';el('fallback').hidden=false})
 btn.onclick=()=>{if(ready)v.paused?v.play():v.pause()}
 seek.oninput=()=>{if(ready){v.pause();v.currentTime=Number(seek.value)}}
-el('reset').onclick=()=>{if(ready){v.pause();v.currentTime=0;v.cameraOrbit='0deg 85deg 106%';v.cameraTarget='auto auto auto';v.updateFraming()}}
+el('reset').onclick=()=>{if(ready){v.pause();v.currentTime=0;v.cameraOrbit=orbits[mode]||orbits.system;v.cameraTarget='auto auto auto';v.updateFraming()}}
 setTimeout(()=>{if(!customElements.get('model-viewer'))el('fallback').hidden=false},9500)
 refresh()
 </script></body></html>

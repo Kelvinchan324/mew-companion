@@ -33,17 +33,17 @@
 
 ---
 
-## Visual Gallery — Mechanism, Structure & Print Prep
+## Visual Gallery — Full-Device Tracking, Structure & Print Prep
 
-| Q20 Independent Metal Spine (Public View) | Q20 First Test-Print Kit (`13` Parts · `70.1 g`) | Q18 Mechanical Dock & Exposed Feet |
+| Q20 Full-Device User Capture & 3-DOF Tracking | Q20 Independent Metal Spine (Public View) | Q20 First Test-Print Kit (`13` Parts · `70.1 g`) |
 | :---: | :---: | :---: |
-| <img src="assets/images/Q20-Reinforcement-Public.png" width="270" alt="Q20 continuous 2020 aluminium spine, 4 mm steel base plate, clamps, XT30 clip, and upper lamp bracket" /> | <img src="assets/images/Q20-Test-Print-Kit.png" width="270" alt="Q20 13-part colour-organized First Test-Print Kit for Bambu Lab P1S" /> | <img src="assets/images/Dock-Q18.png" width="270" alt="Q18 mechanical dock surround with exposed pink feet and ToF window" /> |
-| Continuous `2020` extrusion, `4 mm` steel ballast plate, `3×` clamps with separated cable loops, XT30 disconnect, and `3 mm` quick-detach canopy bracket *(private meshes hidden)* | Tolerance gauge coupon, pitch rig, yaw/roll carrier, head-tab seam coupons, curved eye-socket patch, 4-layer eye stack & spine clamp (`4.38 h` total) | Four-part outer dock (`383.9 × 366.6 mm`), eight removable panels, unobstructed ToF window, and `100%` exposed pink feet (`81.3 mm` clear of steel plate) |
+| <a href="https://kelvinchan324.github.io/mew-companion/"><img src="assets/images/System-Q20-Tracking.png" width="270" alt="Full Mew Companion device capturing a moving user via its fixed lower-ball IMX219 camera and dock ToF sensor and turning its 3-axis head" /></a> | <img src="assets/images/Q20-Reinforcement-Public.png" width="270" alt="Q20 continuous 2020 aluminium spine, 4 mm steel base plate, clamps, XT30 clip, and upper lamp bracket" /> | <img src="assets/images/Q20-Test-Print-Kit.png" width="270" alt="Q20 13-part colour-organized First Test-Print Kit for Bambu Lab P1S" /> |
+| **Interactive on [GitHub Pages](https://kelvinchan324.github.io/mew-companion/):** Fixed lower-ball IMX219 camera cone + dock ToF cone track the moving user → 3-axis head follows, tilts & nods back (`System-Q20.glb`) | Continuous `2020` extrusion, `4 mm` steel ballast plate, `3×` clamps with separated cable loops, XT30 disconnect, and `3 mm` quick-detach canopy bracket *(private meshes hidden)* | Tolerance gauge coupon, pitch rig, yaw/roll carrier, head-tab seam coupons, curved eye-socket patch, 4-layer eye stack & spine clamp (`4.38 h` total) |
 
-| Q13 Three-Axis Head Drive | Q13 Removable Pitch Bridge & `688` Bearing | Q12 Fixed Lower-Ball Camera & Spine |
+| Q18 Mechanical Dock & Exposed Feet | Q13 Three-Axis Head Drive | Q13 Removable Pitch Bridge & `688` Bearing |
 | :---: | :---: | :---: |
-| <img src="assets/images/Drive-Q13.png" width="270" alt="Three HD-1910 servos for pitch, yaw, and roll" /> | <img src="assets/images/Bearing-Q13.png" width="270" alt="Q13 removable pitch bridge with 688 bearing" /> | <img src="assets/images/Camera-Q12.png" width="270" alt="Fixed lower-ball camera mount" /> |
-| Stacked `01 Pitch X → 02 Yaw Z → 03 Roll Y` servos adapted from Microduck CAD | Removable bridge with `688-ZZ` (`8 × 16 × 5 mm`) fourth bearing & `2× M3×16` bolts | Stationary button-mounted `IMX219` camera stays level during head turns ([Spine-Q12](assets/images/Spine-Q12.png) · [Mew-Q13](assets/images/Mew-Q13.png) · [Face-Q13](assets/images/Face-Q13.png)) |
+| <img src="assets/images/Dock-Q18.png" width="270" alt="Q18 mechanical dock surround with exposed pink feet and ToF window" /> | <img src="assets/images/Drive-Q13.png" width="270" alt="Three HD-1910 servos for pitch, yaw, and roll" /> | <img src="assets/images/Bearing-Q13.png" width="270" alt="Q13 removable pitch bridge with 688 bearing" /> |
+| Four-part outer dock (`383.9 × 366.6 mm`), eight removable panels, unobstructed ToF window, and `100%` exposed pink feet (`81.3 mm` clear of steel plate) | Stacked `01 Pitch X → 02 Yaw Z → 03 Roll Y` servos adapted from Microduck CAD ([Camera-Q12](assets/images/Camera-Q12.png)) | Removable bridge with `688-ZZ` (`8 × 16 × 5 mm`) fourth bearing & `2× M3×16` bolts ([Spine-Q12](assets/images/Spine-Q12.png) · [Mew-Q13](assets/images/Mew-Q13.png)) |
 
 ---
 
@@ -109,8 +109,8 @@ mew-companion/
 ├── LICENSE                           # MIT License (docs & original code)
 │
 ├── assets/
-│   ├── images/                       # Q12–Q20 renders & Q20-Engineering-Dashboard.svg
-│   └── models/                       # Public animated GLBs (Head-Q19.glb, Neck-Q19.glb)
+│   ├── images/                       # Q12–Q20 renders, System-Q20-Tracking.png & Dashboard SVG
+│   └── models/                       # Public animated GLBs (System-Q20.glb, Head-Q19.glb, Neck-Q19.glb)
 │
 ├── bom/
 │   ├── Purchases.csv                 # Current Q20 supplier-audited BOM (Hold / Trial / Confirm)
