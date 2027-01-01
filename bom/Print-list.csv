@@ -21,9 +21,9 @@
 02-White,Eye-White-Xminus.stl,1,Shared,Q19 baseline (unchanged)
 02-White,Eye-White-Xplus.stl,1,Shared,Q19 baseline (unchanged)
 02-White,Fixed cloud support.stl,1,Personal only,Q19 baseline (unchanged)
-02-White,Spine cloud 1.stl,1,Shared,Q19 baseline (unchanged)
-02-White,Spine cloud 2.stl,1,Shared,Q19 baseline (unchanged)
-02-White,Spine cloud 3.stl,1,Shared,Q19 baseline (unchanged)
+02-White,Spine cloud 1.stl,1,Shared,Q19 baseline (superseded by structural Q20-Cloud-Column-1..3 with internal wire chase & hidden spars)
+02-White,Spine cloud 2.stl,1,Shared,Q19 baseline (superseded by structural Q20-Cloud-Column-1..3 with internal wire chase & hidden spars)
+02-White,Spine cloud 3.stl,1,Shared,Q19 baseline (superseded by structural Q20-Cloud-Column-1..3 with internal wire chase & hidden spars)
 03-Graphite,08 neck_pitch.stl,1,Shared,Q19 baseline (unchanged)
 03-Graphite,09 yaw_roll_motion FT.stl,1,Shared,Q19 baseline (unchanged)
 03-Graphite,Button bezel.stl,1,Shared,Q19 baseline (unchanged)
@@ -41,9 +41,9 @@
 03-Graphite,Mew roll cradle.stl,1,Shared,Q19 baseline (unchanged)
 03-Graphite,Pitch bridge.stl,1,Shared,Q19 baseline (unchanged)
 03-Graphite,Radxa tray.stl,1,Shared,Q19 baseline (unchanged)
-03-Graphite,Rear spine-1.stl,1,Shared,Q19 baseline (superseded by 100% 3D-printed Q20-Printed-Spine-1..3)
-03-Graphite,Rear spine-2.stl,1,Shared,Q19 baseline (superseded by 100% 3D-printed Q20-Printed-Spine-1..3)
-03-Graphite,Rear spine-3.stl,1,Shared,Q19 baseline (superseded by 100% 3D-printed Q20-Printed-Spine-1..3)
+03-Graphite,Rear spine-1.stl,1,Shared,OBSOLETE in Q20 (eliminated external spine — replaced by Cloud-Only Q20-Cloud-Column-1..3)
+03-Graphite,Rear spine-2.stl,1,Shared,OBSOLETE in Q20 (eliminated external spine — replaced by Cloud-Only Q20-Cloud-Column-1..3)
+03-Graphite,Rear spine-3.stl,1,Shared,OBSOLETE in Q20 (eliminated external spine — replaced by Cloud-Only Q20-Cloud-Column-1..3)
 03-Graphite,ToF cassette.stl,1,Shared,Q19 baseline (unchanged)
 03-Graphite,Upper band-1.stl,1,Shared,Q19 baseline (unchanged)
 03-Graphite,Upper band-2.stl,1,Shared,Q19 baseline (unchanged)
@@ -59,10 +59,13 @@
 07-Steel-blue,Dock armor.stl,8,Shared,Q19 baseline (unchanged)
 08-Silver,Dock hex cap.stl,16,Shared,Q19 baseline (unchanged)
 09-Cyan,Dock stripe.stl,4,Shared,Q19 baseline (unchanged)
-03-Graphite,Q20-Printed-Spine-1.stl,1,Shared,"Q20 100% 3D-printed deep box-spar lower (print FLAT, PETG/PETG-CF 5 walls 40% gyroid)"
-03-Graphite,Q20-Printed-Spine-2.stl,1,Shared,"Q20 100% 3D-printed deep box-spar mid (print FLAT, 32 mm M4 lap joints)"
-03-Graphite,Q20-Printed-Spine-3.stl,1,Shared,"Q20 100% 3D-printed deep box-spar upper (print FLAT, integral XT30 clip & quick-detach)"
-06-Heat-rated,Q20-Printed-Upper-Saddle.stl,1,Shared,"Q20 100% 3D-printed heat-rated quick-detach lamp saddle (PETG/ASA/PC, 4x M3 to Al spreader)"
-03-Graphite,Q20-Printed-Ballast-Base-Front.stl,1,Shared,Q20 100% 3D-printed weighted base front half (ballast pockets for coins/weights)
-03-Graphite,Q20-Printed-Ballast-Base-Rear.stl,1,Shared,Q20 100% 3D-printed weighted base rear half (gusseted spine socket + 2x M4 cross-bolts)
-03-Graphite,Q20-Dock-Retainer-Clip.stl,4,Shared,Q20 100% 3D-printed M4 locking bridge (locks Dock + Lab port to Ballast Base)
+02-White,Q20-Cloud-Column-1.stl,1,Shared,Q20 Cloud-Only lower column (solid cloud back + 12x14 mm rear wire chase + dual hidden internal spar channels)
+02-White,Q20-Cloud-Column-2.stl,1,Shared,Q20 Cloud-Only mid column (solid cloud back + 12x14 mm rear wire chase + dual hidden internal spar channels)
+02-White,Q20-Cloud-Column-3.stl,1,Shared,Q20 Cloud-Only upper column (solid cloud back + hidden XT30 disconnect alcove + canopy neck)
+03-Graphite,Q20-Cloud-Internal-Spar-A.stl,2,Shared,"Q20 concealed internal spar A (print FLAT on bed in PETG/PETG-CF, 100% hidden inside clouds)"
+03-Graphite,Q20-Cloud-Internal-Spar-B.stl,2,Shared,"Q20 concealed internal spar B (print FLAT, bridges Cloud 1->2 seam invisibly)"
+03-Graphite,Q20-Cloud-Internal-Spar-C.stl,2,Shared,"Q20 concealed internal spar C (print FLAT, bridges Cloud 2->3 seam invisibly)"
+06-Heat-rated,Q20-Cloud-Upper-Hanger.stl,1,Shared,"Q20 concealed interior canopy hanger (100% hidden inside hollow pink canopy, bolts to 1.5 mm Al spreader)"
+03-Graphite,Q20-Printed-Ballast-Base-Front.stl,1,Shared,"Q20 flush weighted base front half (hidden under Dock, ballast weight pockets)"
+03-Graphite,Q20-Printed-Ballast-Base-Rear.stl,1,Shared,"Q20 flush weighted base rear half (zero rear protrusion, ballast weight pockets)"
+03-Graphite,Q20-Dock-Retainer-Clip.stl,4,Shared,Q20 M4 locking bridge (locks Dock + Lab port to flush Ballast Base)

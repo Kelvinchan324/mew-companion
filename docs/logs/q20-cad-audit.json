@@ -1,53 +1,89 @@
 {
-  "spine_architecture": "100% 3D-printed 3-piece deep box-spar spine (20x38 mm, 32 mm bolted M4 lap joints, printed flat on P1S bed) + 2-piece printed ballast base + printed heat-rated upper quick-detach saddle",
+  "spine_architecture": "Pure Cloud-Only 3D-Printed Backbone (zero external spine!): 3-piece solid cloud column with 12x14 mm recessed rear wire chase, concealed XT30 bay, dual hidden internal flat-printed PETG/PETG-CF 10x10 mm spars, hidden interior canopy hanger, and flush 2-piece ballast base",
   "stl_audit": [
     {
-      "file": "Q20-Printed-Spine-1.stl",
+      "file": "Q20-Cloud-Column-1.stl",
+      "nonmanifold": 3,
+      "degenerate": 0,
+      "nonadjacent_intersections": 0,
+      "size_mm": [
+        229.22,
+        49.83,
+        208.0
+      ],
+      "vol_cm3": 801.51
+    },
+    {
+      "file": "Q20-Cloud-Column-2.stl",
+      "nonmanifold": 3,
+      "degenerate": 0,
+      "nonadjacent_intersections": 0,
+      "size_mm": [
+        185.19,
+        50.95,
+        154.75
+      ],
+      "vol_cm3": 582.28
+    },
+    {
+      "file": "Q20-Cloud-Column-3.stl",
+      "nonmanifold": 3,
+      "degenerate": 0,
+      "nonadjacent_intersections": 0,
+      "size_mm": [
+        207.2,
+        52.37,
+        186.25
+      ],
+      "vol_cm3": 668.76
+    },
+    {
+      "file": "Q20-Cloud-Internal-Spar-A.stl",
       "nonmanifold": 0,
       "degenerate": 0,
       "nonadjacent_intersections": 0,
       "size_mm": [
-        63.0,
-        43.5,
-        238.0
+        10.0,
+        10.0,
+        148.0
       ],
-      "vol_cm3": 129.02
+      "vol_cm3": 14.8
     },
     {
-      "file": "Q20-Printed-Spine-2.stl",
+      "file": "Q20-Cloud-Internal-Spar-B.stl",
       "nonmanifold": 0,
       "degenerate": 0,
       "nonadjacent_intersections": 0,
       "size_mm": [
-        63.0,
-        43.5,
-        232.0
+        10.0,
+        10.0,
+        164.7
       ],
-      "vol_cm3": 141.02
+      "vol_cm3": 16.47
     },
     {
-      "file": "Q20-Printed-Spine-3.stl",
+      "file": "Q20-Cloud-Internal-Spar-C.stl",
       "nonmanifold": 0,
       "degenerate": 0,
       "nonadjacent_intersections": 0,
       "size_mm": [
-        63.0,
-        52.0,
-        226.0
+        10.0,
+        10.0,
+        214.7
       ],
-      "vol_cm3": 142.45
+      "vol_cm3": 21.47
     },
     {
-      "file": "Q20-Printed-Upper-Saddle.stl",
+      "file": "Q20-Cloud-Upper-Hanger.stl",
       "nonmanifold": 0,
       "degenerate": 0,
       "nonadjacent_intersections": 0,
       "size_mm": [
         92.0,
-        73.9,
-        36.2
+        41.0,
+        14.5
       ],
-      "vol_cm3": 43.63
+      "vol_cm3": 28.97
     },
     {
       "file": "Q20-Printed-Ballast-Base-Front.stl",
@@ -68,10 +104,10 @@
       "nonadjacent_intersections": 0,
       "size_mm": [
         240.52,
-        152.1,
-        36.0
+        94.1,
+        14.0
       ],
-      "vol_cm3": 251.38
+      "vol_cm3": 178.2
     },
     {
       "file": "Q20-Dock-Retainer-Clip.stl",
@@ -88,49 +124,43 @@
   ],
   "static_reinforcement_checks": [
     {
-      "part_a": "Q20 Printed Spine 1",
-      "part_b": "Spine cloud 1",
-      "min_dist_mm": 2.6,
-      "overlap_tris": 0
-    },
-    {
-      "part_a": "Q20 Printed Spine 1",
+      "part_a": "Spine cloud 1",
       "part_b": "Lab port",
-      "min_dist_mm": 6.56,
+      "min_dist_mm": 10.59,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Printed Spine 2",
-      "part_b": "Spine cloud 2",
-      "min_dist_mm": 2.6,
+      "part_a": "Spine cloud 3",
+      "part_b": "Upper band",
+      "min_dist_mm": 1.0,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Printed Spine 3",
-      "part_b": "Spine cloud 3",
-      "min_dist_mm": 2.6,
+      "part_a": "Spine cloud 3",
+      "part_b": "Lamp outer carrier",
+      "min_dist_mm": 3.5,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Printed Upper Saddle",
+      "part_a": "Q20 Cloud Upper Hanger",
       "part_b": "Red canopy",
-      "min_dist_mm": 1.7,
+      "min_dist_mm": 1.84,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Printed Upper Saddle",
+      "part_a": "Q20 Cloud Upper Hanger",
       "part_b": "Upper band",
       "min_dist_mm": 5.72,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Printed Upper Saddle",
+      "part_a": "Q20 Cloud Upper Hanger",
       "part_b": "Lamp outer carrier",
       "min_dist_mm": 1.5,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Printed Upper Saddle",
+      "part_a": "Q20 Cloud Upper Hanger",
       "part_b": "Lamp opal diffuser",
       "min_dist_mm": 10.3,
       "overlap_tris": 0
@@ -150,13 +180,7 @@
     {
       "part_a": "Q20 Printed Ballast Base Rear",
       "part_b": "Dock armor.003",
-      "min_dist_mm": 22.6,
-      "overlap_tris": 0
-    },
-    {
-      "part_a": "Q20 Printed Ballast Base Rear",
-      "part_b": "Dock armor.004",
-      "min_dist_mm": 22.6,
+      "min_dist_mm": 37.83,
       "overlap_tris": 0
     }
   ],
@@ -188,30 +212,12 @@
         "Rear-shell"
       ]
     },
-    "Q20 Printed Spine 2": {
-      "min_gap_mm": 38.97,
+    "Q20 Cloud Upper Hanger": {
+      "min_gap_mm": 58.07,
       "pose": [
         8,
         -25,
         -7,
-        "Rear-shell"
-      ]
-    },
-    "Q20 Printed Spine 3": {
-      "min_gap_mm": 36.91,
-      "pose": [
-        8,
-        25,
-        7,
-        "Rear-shell"
-      ]
-    },
-    "Q20 Printed Upper Saddle": {
-      "min_gap_mm": 57.97,
-      "pose": [
-        8,
-        25,
-        7,
         "Face-shell"
       ]
     },

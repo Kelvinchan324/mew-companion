@@ -116,124 +116,208 @@
     }
   },
   {
-    "tag": "q20_printed_spine_1_flat",
-    "stl": "Q20-Printed-Spine-1.stl",
+    "tag": "q20_cloud_col_1",
+    "stl": "Q20-Cloud-Column-1.stl",
     "rc": 0,
     "warn": "",
-    "grams": 111.42,
-    "minutes": 241.8,
+    "grams": 458.62,
+    "minutes": 915.5,
     "obj": {
-      "depth": 212.83914184570312,
-      "height": 43.5,
-      "width": 212.83914184570312,
-      "x": 21.665498733520508,
-      "y": 21.665498733520508,
-      "z": 3.552713678800501e-15
-    },
-    "gcode": {
-      "x": [
-        32.43,
-        219.04
-      ],
-      "y": [
-        30.43,
-        217.0
-      ],
-      "excl_hits": 0,
-      "oob_hits": 0
-    }
-  },
-  {
-    "tag": "q20_printed_spine_2_flat",
-    "stl": "Q20-Printed-Spine-2.stl",
-    "rc": 0,
-    "warn": "",
-    "grams": 117.31,
-    "minutes": 243.7,
-    "obj": {
-      "depth": 232.0,
-      "height": 43.5,
-      "width": 62.999996185302734,
-      "x": 96.49999237060547,
-      "y": 12.0,
+      "depth": 49.83470153808594,
+      "height": 208.0,
+      "width": 229.22242736816406,
+      "x": 13.388812065124512,
+      "y": 103.08242797851562,
       "z": 0.0
     },
     "gcode": {
       "x": [
-        94.17,
-        162.07
+        13.71,
+        242.4
       ],
       "y": [
-        7.32,
-        246.44
+        89.03,
+        164.35
       ],
       "excl_hits": 0,
       "oob_hits": 0
     }
   },
   {
-    "tag": "q20_printed_spine_3_flat",
-    "stl": "Q20-Printed-Spine-3.stl",
+    "tag": "q20_cloud_col_2",
+    "stl": "Q20-Cloud-Column-2.stl",
     "rc": 0,
     "warn": "",
-    "grams": 121.67,
-    "minutes": 264.9,
+    "grams": 289.32,
+    "minutes": 541.4,
     "obj": {
-      "depth": 226.0,
-      "height": 52.0,
-      "width": 63.0,
-      "x": 96.5,
-      "y": 15.0,
-      "z": 1.0658141036401503e-14
+      "depth": 50.981956481933594,
+      "height": 154.75,
+      "width": 185.20175170898438,
+      "x": 35.399410247802734,
+      "y": 102.5090103149414,
+      "z": 0.0
     },
     "gcode": {
       "x": [
-        94.34,
-        162.07
+        35.62,
+        222.99
       ],
       "y": [
-        10.31,
-        239.17
+        78.78,
+        151.26
       ],
       "excl_hits": 0,
       "oob_hits": 0
     }
   },
   {
-    "tag": "q20_printed_upper_saddle",
-    "stl": "Q20-Printed-Upper-Saddle.stl",
+    "tag": "q20_cloud_col_3",
+    "stl": "Q20-Cloud-Column-3.stl",
     "rc": 0,
     "warn": "",
-    "grams": 44.63,
-    "minutes": 119.9,
+    "grams": 366.05,
+    "minutes": 726.4,
     "obj": {
-      "depth": 36.20001220703125,
-      "height": 73.89999389648438,
+      "depth": 52.36787033081055,
+      "height": 186.25,
+      "width": 207.2044677734375,
+      "x": 24.397686004638672,
+      "y": 101.8160171508789,
+      "z": 0.0
+    },
+    "gcode": {
+      "x": [
+        24.63,
+        231.35
+      ],
+      "y": [
+        78.15,
+        167.81
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_internal_spar_a",
+    "stl": "Q20-Cloud-Internal-Spar-A.stl",
+    "rc": 0,
+    "warn": "",
+    "grams": 13.39,
+    "minutes": 21.9,
+    "obj": {
+      "depth": 148.0,
+      "height": 10.0,
+      "width": 9.999998092651367,
+      "x": 122.99999237060547,
+      "y": 54.0,
+      "z": 1.2434497875801753e-14
+    },
+    "gcode": {
+      "x": [
+        118.56,
+        137.44
+      ],
+      "y": [
+        47.56,
+        204.44
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_internal_spar_b",
+    "stl": "Q20-Cloud-Internal-Spar-B.stl",
+    "rc": 0,
+    "warn": "",
+    "grams": 14.87,
+    "minutes": 24.1,
+    "obj": {
+      "depth": 164.70001220703125,
+      "height": 10.0,
+      "width": 9.999998092651367,
+      "x": 122.99999237060547,
+      "y": 45.649986267089844,
+      "z": -8.881784197001252e-16
+    },
+    "gcode": {
+      "x": [
+        118.56,
+        137.44
+      ],
+      "y": [
+        39.21,
+        212.79
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_internal_spar_c",
+    "stl": "Q20-Cloud-Internal-Spar-C.stl",
+    "rc": 0,
+    "warn": "",
+    "grams": 19.31,
+    "minutes": 31.0,
+    "obj": {
+      "depth": 214.6999969482422,
+      "height": 10.0,
+      "width": 9.999998092651367,
+      "x": 122.99999237060547,
+      "y": 20.650001525878906,
+      "z": 4.440892098500626e-15
+    },
+    "gcode": {
+      "x": [
+        118.56,
+        137.44
+      ],
+      "y": [
+        14.21,
+        237.79
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_cloud_upper_hanger",
+    "stl": "Q20-Cloud-Upper-Hanger.stl",
+    "rc": 0,
+    "warn": "",
+    "grams": 23.62,
+    "minutes": 48.8,
+    "obj": {
+      "depth": 41.0,
+      "height": 14.5,
       "width": 92.0,
       "x": 81.99999237060547,
-      "y": 109.89999389648438,
-      "z": -7.105427357601002e-15
+      "y": 107.5,
+      "z": 0.0
     },
     "gcode": {
       "x": [
-        82.19,
-        174.13
+        77.56,
+        178.44
       ],
       "y": [
-        103.46,
-        148.54
+        98.38,
+        150.94
       ],
       "excl_hits": 0,
       "oob_hits": 0
     }
   },
   {
-    "tag": "q20_printed_ballast_front",
+    "tag": "q20_ballast_front",
     "stl": "Q20-Printed-Ballast-Base-Front.stl",
     "rc": 0,
     "warn": "",
     "grams": 146.23,
-    "minutes": 251.9,
+    "minutes": 252.0,
     "obj": {
       "depth": 154.10000610351562,
       "height": 14.0,
@@ -256,18 +340,18 @@
     }
   },
   {
-    "tag": "q20_printed_ballast_rear",
+    "tag": "q20_ballast_rear",
     "stl": "Q20-Printed-Ballast-Base-Rear.stl",
     "rc": 0,
     "warn": "",
-    "grams": 135.66,
-    "minutes": 235.6,
+    "grams": 94.39,
+    "minutes": 166.2,
     "obj": {
-      "depth": 152.10000610351562,
-      "height": 36.0,
+      "depth": 94.0999984741211,
+      "height": 14.0,
       "width": 240.52220153808594,
       "x": 7.738889217376709,
-      "y": 51.94998550415039,
+      "y": 80.94998931884766,
       "z": 0.0
     },
     "gcode": {
@@ -276,8 +360,8 @@
         248.0
       ],
       "y": [
-        50.16,
-        201.84
+        79.16,
+        172.84
       ],
       "excl_hits": 0,
       "oob_hits": 0

@@ -1,42 +1,27 @@
 {
-  "architecture": "100% 3D-printed 3-piece deep box-spar spine (20x38 mm, 32 mm bolted M4 lap joints, printed flat on P1S bed) + 2-piece printed ballast base + heat-rated printed upper quick-detach saddle",
+  "architecture": "Pure Cloud-Only 3D-Printed Column (ZERO external spine): 3-piece solid white cloud column with 12x14 mm recessed rear wire chase, hidden XT30 bay, dual concealed flat-printed 10x10 mm internal spars bridging all cloud seams, hidden interior canopy hanger, and flush 2-piece ballast base",
   "cantilever": {
     "overhead_mass_nom_kg": 0.65,
     "overhead_mass_design_kg": 1.0,
     "lever_arm_mm": 163.4,
-    "span_mm": 622.0,
+    "span_mm": 540.0,
     "moment_nom_Nm": 1.042,
     "moment_design_Nm": 1.603,
-    "section_I_mm4": 91094.9,
+    "cloud_core_I_mm4": 423176.0,
     "q19_section_I_mm4": 1458.0,
-    "geometry_I_gain_factor": 62.5,
-    "petgcf_tip_deflection_nom_mm": 0.38,
-    "petgcf_tip_deflection_design_mm": 0.59,
-    "petg_tip_deflection_nom_mm": 1.01,
-    "petg_tip_deflection_design_mm": 1.55,
-    "bending_stress_design_MPa": 0.33,
-    "unreinforced_q19_tip_deflection_nom_mm": 37.9,
-    "stiffness_improvement_petgcf": 99.3,
-    "stiffness_improvement_petg": 37.7
+    "geometry_I_gain_factor": 290.2,
+    "cloud_tip_deflection_nom_mm": 0.18,
+    "cloud_tip_deflection_design_mm": 0.28,
+    "bending_stress_design_MPa": 0.08,
+    "unreinforced_q19_tip_deflection_nom_mm": 37.9
   },
   "stability": {
-    "printed_ballast_base_filled_kg": 1.63,
-    "printed_spine_3pc_kg": 0.35,
-    "est_total_mass_after_kg": 4.63,
-    "est_com_height_before_mm": 300.0,
-    "est_com_height_after_mm": 197.6,
-    "est_com_y_after_mm": -25.5,
-    "tip_angle_rear_deg": 38.4,
-    "tip_angle_front_base_deg": 26.5,
-    "tip_angle_lateral_base_deg": 32.1,
-    "tip_angle_lateral_dock_deg": 42.8
-  },
-  "head_torque": {
-    "sliced_moving_head_mass_kg": 0.513,
-    "gravity_torque_balanced_8deg_kgcm": 0.38,
-    "gravity_torque_15mm_offset_8deg_kgcm": 1.15,
-    "hd1910_rated_torque_6v_kgcm": 3.0,
-    "hd1910_rated_torque_7p4v_kgcm": 3.7,
-    "hd1910_stall_torque_7p4v_kgcm": 15.0
+    "flush_ballast_base_filled_kg": 1.59,
+    "est_total_mass_after_kg": 4.44,
+    "est_com_height_after_mm": 188.7,
+    "tip_angle_rear_deg": 41.2,
+    "tip_angle_front_base_deg": 29.4,
+    "tip_angle_lateral_base_deg": 33.3,
+    "tip_angle_lateral_dock_deg": 44.1
   }
 }

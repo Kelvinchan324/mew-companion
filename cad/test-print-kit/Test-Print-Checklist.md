@@ -53,7 +53,7 @@ Print in strict phase order. Stop and tune XY hole compensation (`X-Y hole compe
 
 ### Phase 5 — Q20 M4 Nut-Pocket Sample (`03-Graphite`, Optional)
 - [ ] **13. `03-Graphite/Q20-Dock-Retainer-Clip.stl`** — `0.20 mm Standard`, **Normal (auto)** (flat rear face down), **no brim**, `3.3 g`, `6.9 min`.
-  - **Physical check I:** Verify M4 through-bolt clearance (`4.3 mm`) and captive M4 hex-nut pocket press-fit before printing the 3-piece bolted spine and 2-piece ballast base.
+  - **Physical check I:** Verify M4 through-bolt clearance (`4.3 mm`) and captive M4 hex-nut pocket press-fit before printing the flush 2-piece ballast base and cloud-only column hardware.
 
 ---
 
