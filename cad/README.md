@@ -1,7 +1,16 @@
-# CAD Assets (`cad/`)
+# Public CAD Assets (`cad/`)
 
-Placeholder directory for upcoming Mew Companion CAD exports (`.stl`, `.step`, and Blender/SolidWorks assemblies) once bench fit-checks are complete.
+All files in this directory are **publicly shareable** STLs, DXFs, and print kits. Licensed personal-use RinArtPoke assets (`Seated body.stl`, `Fixed cloud support.stl`, `Lab port-1..4.stl`), source `.blend` assemblies, and full private GLBs are intentionally excluded.
 
-- Head shell, face details, and removable pitch bridge (`Q13`)
-- Three-section rear cloud spine and fixed camera lower bowl (`Q12`)
-- Electronics tray (Radxa ZERO 3W, Microduck Robot HAT, VL53L5CX ToF cassette)
+## Folder Contents
+
+| Directory | Contents | Purpose |
+| :--- | :--- | :--- |
+| [`test-print-kit/`](test-print-kit/) | 13 colour-organized STLs (`70.1 g`, `4.38 h` on P1S) + [`Test-Print-Checklist.md`](test-print-kit/Test-Print-Checklist.md) | **Start here:** prove bearing seats (`688` + `16×22×4`), `1.75 mm` dowel sockets, head tabs, and 4-layer curved eyes before full prints |
+| [`q20-reinforcement/`](q20-reinforcement/) | 6 original Q20 Graphite STLs (`Q20-Rear-spine-1..3-Reinforced`, `Q20-Spine-Clamp`, `Q20-Service-Disconnect-Clip`, `Q20-Dock-Retainer-Clip`) | Mechanical retention, separated 12 V / aux cable loops, XT30 quick-disconnect holder, and Dock-to-Base locking bridges |
+| [`dxf/`](dxf/) | 4 laser-cut/sheet-metal DXFs + LED layout SVG | `1.5 mm` Al lamp spreader, `1.5 mm` opal diffuser, `4 mm` steel base anchor plate, and `3 mm` bent upper lamp bracket |
+| [`releases/Q19-Print.zip`](releases/Q19-Print.zip) | Complete public Q19 54-entry single-colour print archive (`84` printed pieces across `9` filament groups) | Full shared printable shell, canopy, dock, lamp, and neck mechanism set (no AMS required) |
+
+## Licensing
+- **Microduck-derived neck parts** (`08 neck_pitch.stl`, `09 yaw_roll_motion FT.stl`, including Q13 journal and Q16 clearance reliefs): [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) — adapted from [Microduck replica CAD](https://github.com/fanhao375/microduck-replica-cad) by 机械行者Robo and Pollen Robotics.
+- **Original Q15–Q20 brackets, clamps, coupons, DXFs, and documentation:** [`../LICENSE`](../LICENSE) (MIT).

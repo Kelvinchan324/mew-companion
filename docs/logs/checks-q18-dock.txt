@@ -1,0 +1,37 @@
+Overall [-191.92896 -183.27275 -246.     ] [ 191.92894  183.27275 -189.79999] [383.8579   366.5455    56.200012]
+original contact Dock mirrored quadrant Lab port
+PATH Dock armor -29 [('Dock armor', 25.0)]
+PATH Dock armor 29 [('Dock armor', 25.0)]
+PATH Dock armor.001 -29 [('Dock armor.001', 25.0)]
+PATH Dock armor.001 29 [('Dock armor.001', 25.0)]
+PATH Dock armor.002 -29 [('Dock armor.002', 25.0)]
+PATH Dock armor.002 29 [('Dock armor.002', 25.0)]
+PATH Dock armor.003 -29 [('Dock armor.003', 25.0)]
+PATH Dock armor.003 29 [('Dock armor.003', 25.0)]
+PATH Dock armor.004 -29 [('Dock armor.004', 25.0)]
+PATH Dock armor.004 29 [('Dock armor.004', 25.0)]
+PATH Dock armor.005 -29 [('Dock armor.005', 25.0)]
+PATH Dock armor.005 29 [('Dock armor.005', 25.0)]
+PATH Dock armor.006 -29 [('Dock armor.006', 25.0)]
+PATH Dock armor.006 29 [('Dock armor.006', 25.0)]
+PATH Dock armor.007 -29 [('Dock armor.007', 25.0)]
+PATH Dock armor.007 29 [('Dock armor.007', 25.0)]
+SENSOR half angle, previously clear, additionally blocked, previous blocked 20 1681 0 0
+SENSOR half angle, previously clear, additionally blocked, previous blocked 23 2209 0 0
+SENSOR half angle, previously clear, additionally blocked, previous blocked 25 2499 0 102
+SENSOR half angle, previously clear, additionally blocked, previous blocked 30 3294 0 427
+groups [1980]
+STL Q18/Parts\Dock armor.stl 0 0 0
+groups [110]
+STL Q18/Parts\Dock hex cap.stl 0 0 0
+groups [892]
+STL Q18/Parts\Dock mirrored quadrant.stl 0 0 0
+groups [892]
+STL Q18/Parts\Dock quadrant.stl 0 0 0
+groups [56]
+STL Q18/Parts\Dock stripe.stl 0 0 0
+IFSelect_ReturnStatus.IFSelect_RetDone
+1
+(-191.92895518, -183.27275095267004, -246.00000010398136, 202.8852997866117, 183.27275095241268, 549.0688477599999)
+TopAbs_ShapeEnum.TopAbs_FACE 103980
+TopAbs_ShapeEnum.TopAbs_SOLID 139

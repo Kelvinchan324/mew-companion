@@ -1,0 +1,60 @@
+STL Factory19/Print\01-Pink\Ball arm.001.stl 0 0 0
+STL Factory19/Print\01-Pink\Ball arm.stl 0 0 0
+STL Factory19/Print\01-Pink\Ball foot.001.stl 0 0 0
+STL Factory19/Print\01-Pink\Ball foot.stl 0 0 0
+STL Factory19/Print\01-Pink\Ball tail.stl 0 0 0
+STL Factory19/Print\01-Pink\Ear crest.001.stl 0 0 0
+STL Factory19/Print\01-Pink\Ear crest.stl 0 0 0
+STL Factory19/Print\01-Pink\Face-shell.stl 0 0 0
+STL Factory19/Print\01-Pink\Lower bowl.stl 0 0 0
+STL Factory19/Print\01-Pink\Pink canopy-1.stl 0 0 0
+STL Factory19/Print\01-Pink\Pink canopy-2.stl 0 0 0
+STL Factory19/Print\01-Pink\Pink canopy-3.stl 0 0 0
+STL Factory19/Print\01-Pink\Pink canopy-4.stl 0 0 0
+STL Factory19/Print\01-Pink\Rear-shell.stl 0 0 0
+STL Factory19/Print\01-Pink\Seat deck.stl 0 0 0
+STL Factory19/Print\01-Pink\Seated body.stl 0 0 0
+STL Factory19/Print\02-White\Button face.stl 0 0 0
+STL Factory19/Print\02-White\Eye-Glint-Xminus.stl 0 0 0
+STL Factory19/Print\02-White\Eye-Glint-Xplus.stl 0 0 0
+STL Factory19/Print\02-White\Eye-White-Xminus.stl 0 0 0
+STL Factory19/Print\02-White\Eye-White-Xplus.stl 0 0 0
+STL Factory19/Print\02-White\Fixed cloud support.stl 0 0 0
+STL Factory19/Print\02-White\Spine cloud 1.stl 0 0 0
+STL Factory19/Print\02-White\Spine cloud 2.stl 0 0 0
+STL Factory19/Print\02-White\Spine cloud 3.stl 0 0 0
+STL Factory19/Print\03-Graphite\08 neck_pitch.stl 0 0 0
+STL Factory19/Print\03-Graphite\09 yaw_roll_motion FT.stl 0 0 0
+STL Factory19/Print\03-Graphite\Button bezel.stl 0 0 0
+STL Factory19/Print\03-Graphite\Camera plate.stl 0 0 0
+STL Factory19/Print\03-Graphite\Dock mirrored quadrant.stl 0 0 0
+STL Factory19/Print\03-Graphite\Dock quadrant.stl 0 0 0
+STL Factory19/Print\03-Graphite\Eye-Rim-Xminus.stl 0 0 0
+STL Factory19/Print\03-Graphite\Eye-Rim-Xplus.stl 0 0 0
+STL Factory19/Print\03-Graphite\Lab port-1.stl 0 0 0
+STL Factory19/Print\03-Graphite\Lab port-2.stl 0 0 0
+STL Factory19/Print\03-Graphite\Lab port-3.stl 0 0 0
+STL Factory19/Print\03-Graphite\Lab port-4.stl 0 0 0
+STL Factory19/Print\03-Graphite\Lower band.stl 0 0 0
+STL Factory19/Print\03-Graphite\Mew pitch pedestal.stl 0 0 0
+STL Factory19/Print\03-Graphite\Mew roll cradle.stl 0 0 0
+STL Factory19/Print\03-Graphite\Pitch bridge.stl 0 0 0
+STL Factory19/Print\03-Graphite\Radxa tray.stl 0 0 0
+STL Factory19/Print\03-Graphite\Rear spine-1.stl 0 0 0
+STL Factory19/Print\03-Graphite\Rear spine-2.stl 0 0 0
+STL Factory19/Print\03-Graphite\Rear spine-3.stl 0 0 0
+STL Factory19/Print\03-Graphite\ToF cassette.stl 0 0 0
+STL Factory19/Print\03-Graphite\Upper band-1.stl 0 0 0
+STL Factory19/Print\03-Graphite\Upper band-2.stl 0 0 0
+STL Factory19/Print\03-Graphite\Upper band-3.stl 0 0 0
+STL Factory19/Print\03-Graphite\Upper band-4.stl 0 0 0
+STL Factory19/Print\04-Ocean-blue\Eye-Blue-Xminus.stl 0 0 0
+STL Factory19/Print\04-Ocean-blue\Eye-Blue-Xplus.stl 0 0 0
+STL Factory19/Print\05-Coral\Ball pad.001.stl 0 0 0
+STL Factory19/Print\05-Coral\Ball pad.stl 0 0 0
+STL Factory19/Print\05-Coral\Dock stripe.stl 0 0 0
+STL Factory19/Print\06-Heat-rated\Lamp inner collar.stl 0 0 0
+STL Factory19/Print\06-Heat-rated\Lamp outer carrier.stl 0 0 0
+STL Factory19/Print\07-Steel-blue\Dock armor.stl 0 0 0
+STL Factory19/Print\08-Silver\Dock hex cap.stl 0 0 0
+STL Factory19/Print\09-Cyan\Dock stripe.stl 0 0 0

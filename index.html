@@ -10,21 +10,22 @@
 <main><header><div><span class="tag">Q19 · 01 Jan 2027</span><h1>Mew in<br><em>motion</em></h1>
 <p>Watch the head turn, tilt and nod. Switch to the neck view to see how the three servo axes work together.</p>
 <p>Drag to orbit and scroll to zoom. This ten-second simulation moves the CAD model only.</p>
-<div class="row"><a class="button" href="Q19-Print.zip">Get print files ↓</a><a href="Head-Q19.glb" download>Head GLB</a></div></div>
+<div class="row"><a class="button" href="cad/releases/Q19-Print.zip">Get print files ↓</a><a href="assets/models/Head-Q19.glb" download>Head GLB</a></div></div>
 <div class="stage"><div class="tabs"><button id="head" aria-pressed="true">Head</button><button id="neck" aria-pressed="false">Neck</button><input class="file" id="local" type="file" accept=".glb"><label for="local">Open local GLB</label></div>
-<model-viewer id="mv" alt="Animated three-axis head" camera-controls camera-orbit="14deg 83deg 106%" shadow-intensity=".45" exposure="1.12" interaction-prompt="none" loading="eager" src="Head-Q19.glb"></model-viewer>
+<model-viewer id="mv" alt="Animated three-axis head" camera-controls camera-orbit="14deg 83deg 106%" shadow-intensity=".45" exposure="1.12" interaction-prompt="none" loading="eager" src="assets/models/Head-Q19.glb"></model-viewer>
 <div class="transport"><button id="toggle">Play</button><input id="seek" aria-label="Animation time" type="range" min="0" max="10" step=".01" value="0"><output id="time">0.0 s</output><button id="reset">Reset</button></div>
-<p id="state" role="status">Loading the motion study…</p><p id="fallback" hidden>3D unavailable. Download the <a href="Head-Q19.glb">head</a> or <a href="Neck-Q19.glb">neck GLB</a> and open it in Blender.</p></div></header>
+<p id="state" role="status">Loading the motion study…</p><p id="fallback" hidden>3D unavailable. Download the <a href="assets/models/Head-Q19.glb">head</a> or <a href="assets/models/Neck-Q19.glb">neck GLB</a> and open it in Blender.</p></div></header>
 <section id="print"><span class="tag">01 / Single-colour printing</span><h2>One spool at a time</h2>
-<div class="grid"><article><div id="dots"></div><h3>54 public entries</h3><p>Print 84 pieces in nine material groups. Use the copy count for repeated dock panels and caps. No AMS required.</p><a href="Print-list.csv">Print list ↓</a> · <a href="Q19-Print.zip">ZIP ↓</a></article>
-<article><h3>Assembly</h3><p>Use 1.75 mm filament offcuts as alignment pins. Begin with a fit sample, then assemble the head, canopy, spine and dock.</p><a href="https://github.com/Kelvinchan324/mew-companion/blob/main/Assembly.md">Read guide</a> · <a href="Alignment.csv">Pin map ↓</a></article>
-<article><h3>Hardware</h3><p>Three HD-1910 servos, four bearings and a separate lamp supply. Check component variants and mounting notes before ordering.</p><a href="Purchases.csv">Purchase list ↓</a> · <a href="Neck-Q19.glb" download>Neck GLB ↓</a></article></div>
+<div class="grid"><article><div id="dots"></div><h3>54 public entries</h3><p>Print 84 pieces in nine material groups. Use the copy count for repeated dock panels and caps. No AMS required.</p><a href="bom/Print-list.csv">Print list ↓</a> · <a href="cad/releases/Q19-Print.zip">ZIP ↓</a></article>
+<article><h3>Assembly</h3><p>Use 1.75 mm filament offcuts as alignment pins. Begin with the Q20 70 g fit-test kit, then assemble the head, canopy, metal spine and dock.</p><a href="https://github.com/Kelvinchan324/mew-companion/blob/main/docs/Assembly.md">Read guide</a> · <a href="bom/Alignment.csv">Pin map ↓</a></article>
+<article><h3>Hardware</h3><p>Three HD-1910 servos, four bearings, 2020 metal spine and an isolated 12 V lamp supply. Verify component drawings before ordering.</p><a href="bom/Purchases.csv">Purchase list ↓</a> · <a href="assets/models/Neck-Q19.glb" download>Neck GLB ↓</a></article></div>
 <p>The public set excludes the licensed seated figure, fixed cloud support and lab enclosure. The full checklist marks these six files as personal. If you have the private model, select <b>Open local GLB</b> to view it in your browser. The local file stays on your device.</p></section>
-<section class="pair" id="build"><img loading="lazy" src="Dock-Q18.png" alt="Lower ball with exposed pink feet and eight mechanical panels"><div><span class="tag">02 / Development</span><h2>From the neck to the dock</h2>
-<details open><summary>Q19 · Motion and print preparation</summary>Three coordinated rotation tracks, curved eye layers, head locating tabs and dowel sockets. All 60 STL entries checked digitally.</details>
+<section class="pair" id="build"><img loading="lazy" src="assets/images/Dock-Q18.png" alt="Lower ball with exposed pink feet and eight mechanical panels"><div><span class="tag">02 / Development</span><h2>From the neck to the dock</h2>
+<details open><summary>Q20 · Test-print kit &amp; metal spine</summary>13-part P1S test-print kit (70.1 g), real Bambu Studio G-code bed/brim audit, continuous 2020 aluminium spine, 4 mm steel anti-tip base plate, and 30-second XT30 quick-detach canopy. <a href="https://github.com/Kelvinchan324/mew-companion/blob/main/docs/Validation-Report.md">Validation report</a></details>
+<details><summary>Q19 · Motion and print preparation</summary>Three coordinated rotation tracks, curved eye layers, head locating tabs and dowel sockets. All 60 STL entries checked digitally.</details>
 <details><summary>Q17–18 · Feet and mechanical base</summary>Rounded feet clear the lower enclosure. The four-part outer dock carries eight removable panels and leaves a window for the range sensor.</details>
 <details><summary>Q14–16 · Edges, lamp and fit</summary>Chamfered parts, a dimmable canopy lamp and revised bearing and yaw clearances. Physical retention and heat testing remain open.</details>
-<details><summary>Q13 · Bearing support</summary><a href="Drive-Q13.png">Drive study</a> · <a href="Bearing-Q13.png">Bearing study</a> · <a href="https://github.com/Kelvinchan324/mew-companion/blob/main/PROGRESS.md">Earlier revisions</a></details></div></section>
+<details><summary>Q13 · Bearing support</summary><a href="assets/images/Drive-Q13.png">Drive study</a> · <a href="assets/images/Bearing-Q13.png">Bearing study</a> · <a href="https://github.com/Kelvinchan324/mew-companion/blob/main/PROGRESS.md">Full build log</a></details></div></section>
 </main><footer>Independent fan prototype by Kelvin Chan. Mechanical simulation only. Test retention, balance, power, temperature and travel before powered use. Microduck mechanism adapted from <a href="https://github.com/fanhao375/microduck-replica-cad">Microduck replica CAD</a> and Pollen Robotics under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Private figure and lab base credited to RinArtPoke.</footer>
 <script>
 const el=id=>document.getElementById(id),v=el('mv'),seek=el('seek'),btn=el('toggle'),state=el('state')
@@ -32,8 +33,8 @@ for(const c of ['ffb6cb','fff','29293c','286fb0','de5c78','bdb3b7','55647b','a9b
 let localURL,mode='head',ready=false
 function refresh(){if(ready){seek.value=v.currentTime;el('time').textContent=v.currentTime.toFixed(1)+' s';btn.textContent=v.paused?'Play':'Pause'}requestAnimationFrame(refresh)}
 function load(key,src){if(ready)v.pause();ready=false;mode=key;state.textContent='Loading model…';el('fallback').hidden=true;for(const k of ['head','neck'])el(k).setAttribute('aria-pressed',k===key);v.src=src;v.cameraOrbit=key==='neck'?'35deg 72deg 110%':'14deg 83deg 106%'}
-el('head').onclick=()=>{if(mode!=='head')load('head','Head-Q19.glb')}
-el('neck').onclick=()=>{if(mode!=='neck')load('neck','Neck-Q19.glb')}
+el('head').onclick=()=>{if(mode!=='head')load('head','assets/models/Head-Q19.glb')}
+el('neck').onclick=()=>{if(mode!=='neck')load('neck','assets/models/Neck-Q19.glb')}
 el('local').onchange=e=>{const f=e.target.files[0];if(!f)return;if(localURL)URL.revokeObjectURL(localURL);localURL=URL.createObjectURL(f);load('local',localURL)}
 v.addEventListener('load',()=>{ready=true;seek.max=v.duration||1;v.currentTime=0;v.updateFraming();if(v.duration&&!matchMedia('(prefers-reduced-motion: reduce)').matches)v.play();state.textContent=mode==='local'?'Local preview · no upload':mode==='neck'?'Neck mechanism · three linked pivots':'Head study · pitch, yaw and roll'})
 v.addEventListener('error',()=>{state.textContent='Model unavailable.';el('fallback').hidden=false})

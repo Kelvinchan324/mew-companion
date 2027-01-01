@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local hardware calibration & private personal-use assets (never push!)
+software/local.json
+*Private.zip
+Mew-Q*.glb
+*.blend
+*.blend1
+
+# OS clutter
+.DS_Store
+Thumbs.db

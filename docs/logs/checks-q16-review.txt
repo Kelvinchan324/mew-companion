@@ -1,0 +1,24 @@
+Neutral Boolean overlap volumes in cubic mm followed by nonmanifold edge counts of intersection mesh. Empty intersections give two zeros.
+volume 01 HD1910 Mew pitch pedestal 0.0 0
+volume 02 HD1910 09 yaw_roll_motion FT 0.0 0
+volume 03 HD1910 Mew roll cradle 0.0 0
+volume Bearing rear 03 horn 0.0 0
+volume Bearing pitch fork 08 neck_pitch 0.0 0
+volume Bearing front 09 yaw_roll_motion FT 0.0 0
+volume Bearing rear 09 yaw_roll_motion FT 0.0 0
+volume 688 Outer Pitch bridge 0.0 0
+volume Radxa ZERO 3W Radxa tray 0.0 0
+volume IMX219 v2 Camera plate 0.0 0
+volume ToF optics VL53L5CX 15.8 x 10 0.0 0
+
+125 lamp samples, yaw +/-25 pitch +/-8 roll +/-7 degrees. STL columns count nonmanifold edges, degenerate faces and non-adjacent intersections.
+Minimum vertical separation lamp mm 23.48162841796875 (25, 8, -7, 'Face-shell')
+STL Review/Revision\08 neck_pitch.stl 0 0 0
+STL Review/Revision\09 yaw_roll_motion FT.stl 0 0 0
+
+STEP import, root count, bounding box, faces and solids
+IFSelect_ReturnStatus.IFSelect_RetDone
+1
+(-148.42201243, -170.116973982378, -236.00303660389653, 202.8852997866117, 150.602569684441, 549.0688477599999)
+TopAbs_ShapeEnum.TopAbs_FACE 60828
+TopAbs_ShapeEnum.TopAbs_SOLID 103

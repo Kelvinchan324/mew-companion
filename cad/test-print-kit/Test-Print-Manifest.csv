@@ -1,0 +1,14 @@
+﻿Order,Phase,Filament_Group,File,Copies,P1S_Profile,Support,Brim,Sliced_Grams,Sliced_Min,Verification_Purpose
+1,Phase 1 · Tolerance Gauge,03-Graphite,Q20-Fit-Gauge-Coupon.stl,1,0.20mm Standard,None,No brim,9.1,19.3,"Verify 688 journal (7.92) & seat (16.08), 16x22x4 bore (22.08), 1.75 mm dowel sockets (2.05/2.15/2.25), M3 & M2.5 tap pilots BEFORE full parts"
+2,Phase 2 · Pitch Axis Rig,03-Graphite,Pitch bridge.stl,1,0.20mm Standard,None,No brim,3.0,15.4,Test 688 outer race seat (16.08) and M3 x 16 counterbores
+3,Phase 2 · Pitch Axis Rig,03-Graphite,08 neck_pitch.stl,1,0.20mm Standard,Tree (auto),5 mm outer,4.8,21.4,"Test 688 inner race journal (7.92), pitch servo dual-horn fit, and 16x22x4 pitch bearing seat"
+4,Phase 2 · Pitch Axis Rig,03-Graphite,Mew pitch pedestal.stl,1,0.20mm Standard,Tree (auto),5 mm outer,18.2,31.5,"Dry-fit HD-1910 pitch servo case, M3 x 16 bridge bolts, and free unpowered nod travel"
+5,Phase 2 · Yaw/Roll Bearing Seats,03-Graphite,09 yaw_roll_motion FT.stl,1,0.20mm Standard,Tree (auto),5 mm outer,5.3,19.8,Test front/rear 16x22x4 bearing seats and Q16 yaw servo housing relief
+6,Phase 3 · Head Alignment Tabs,01-Pink,Q20-Head-Tab-Test-Front.stl,1,0.20mm Standard,Tree (auto),5 mm outer,2.0,7.6,Dry-fit Q19 internal head tab + 2.15 mm dowel pin socket without printing 9.7 hr Face-shell
+7,Phase 3 · Head Alignment Tabs,01-Pink,Q20-Head-Tab-Test-Rear.stl,1,0.20mm Standard,Tree (auto),5 mm outer,2.0,7.4,Mate against Front tab coupon to verify 0.45 mm head seam and 1.75 mm pin slip fit
+8,Phase 4 · Representative Eye Stack,01-Pink,Q20-Eye-Socket-Coupon-Xminus.stl,1,0.12mm Fine,Normal (auto),4 mm outer,10.7,40.8,Curved Face-shell Xminus eye patch with dual 2.15 mm guide sockets
+9,Phase 4 · Representative Eye Stack,03-Graphite,Eye-Rim-Xminus.stl,1,0.12mm Fine,Normal (auto),4 mm outer,4.0,39.2,Curved graphite rim layer (1.2 mm thick) with dual eye guide holes
+10,Phase 4 · Representative Eye Stack,02-White,Eye-White-Xminus.stl,1,0.12mm Fine,Normal (auto),4 mm outer,3.6,36.7,Curved white sclera layer (1.2 mm thick) over rim via 5 mm filament guides
+11,Phase 4 · Representative Eye Stack,04-Ocean-blue,Eye-Blue-Xminus.stl,1,0.12mm Fine,Normal (auto) — NOT tree,4 mm outer,2.4,11.1,Curved blue iris layer (normal support eliminates Bambu Studio overhang warning)
+12,Phase 4 · Representative Eye Stack,02-White,Eye-Glint-Xminus.stl,1,0.12mm Fine,Normal (auto) — NOT tree,4 mm outer,0.5,2.1,Upper-inside white glint layer (normal support eliminates overhang warning)
+13,Phase 5 · Q20 Spine Clamp Sample (Optional),03-Graphite,Q20-Spine-Clamp.stl,1,0.20mm Standard,Normal (auto),No brim,4.5,10.6,"Dry-fit 2020 T-slot locating key, M5 bolt hole, and side 12 V cable routing loops"

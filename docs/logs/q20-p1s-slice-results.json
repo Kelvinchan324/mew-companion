@@ -1,0 +1,292 @@
+[
+  {
+    "tag": "q20_fit_gauge",
+    "stl": "Q20-Fit-Gauge-Coupon.stl",
+    "rc": 0,
+    "err": "Success.",
+    "warn": "",
+    "grams": 9.13,
+    "minutes": 19.3,
+    "obj": {
+      "depth": 30.0,
+      "height": 13.199999809265137,
+      "width": 78.0,
+      "x": 88.99999237060547,
+      "y": 113.0,
+      "z": 0.0
+    },
+    "gcode": {
+      "x": [
+        89.21,
+        166.79
+      ],
+      "y": [
+        111.21,
+        140.79
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_head_tab_front",
+    "stl": "Q20-Head-Tab-Test-Front.stl",
+    "rc": 0,
+    "err": "Success.",
+    "warn": "",
+    "grams": 2.0,
+    "minutes": 7.6,
+    "obj": {
+      "depth": 28.0,
+      "height": 16.0,
+      "width": 17.817649841308594,
+      "x": 119.09115600585938,
+      "y": 114.0,
+      "z": -3.552713678800501e-15
+    },
+    "gcode": {
+      "x": [
+        114.65,
+        136.49
+      ],
+      "y": [
+        107.56,
+        144.44
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_head_tab_rear",
+    "stl": "Q20-Head-Tab-Test-Rear.stl",
+    "rc": 0,
+    "err": "Success.",
+    "warn": "",
+    "grams": 2.04,
+    "minutes": 7.4,
+    "obj": {
+      "depth": 28.0,
+      "height": 15.550003051757812,
+      "width": 18.098648071289062,
+      "x": 119.25348663330078,
+      "y": 114.0,
+      "z": -3.552713678800501e-15
+    },
+    "gcode": {
+      "x": [
+        119.67,
+        141.75
+      ],
+      "y": [
+        107.56,
+        144.44
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_eye_socket_xminus",
+    "stl": "Q20-Eye-Socket-Coupon-Xminus.stl",
+    "rc": 0,
+    "err": "Success.",
+    "warn": "",
+    "grams": 10.66,
+    "minutes": 40.8,
+    "obj": {
+      "depth": 39.58382034301758,
+      "height": 52.0,
+      "width": 70.0,
+      "x": 92.99999237060547,
+      "y": 108.04071044921875,
+      "z": 7.105427357601002e-15
+    },
+    "gcode": {
+      "x": [
+        89.47,
+        166.53
+      ],
+      "y": [
+        106.25,
+        149.05
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_spine_1_reinf",
+    "stl": "Q20-Rear-spine-1-Reinforced.stl",
+    "rc": 0,
+    "err": "Success.",
+    "warn": "",
+    "grams": 32.67,
+    "minutes": 77.8,
+    "obj": {
+      "depth": 49.0,
+      "height": 186.29998779296875,
+      "width": 23.999998092651367,
+      "x": 115.99999237060547,
+      "y": 103.5,
+      "z": 0.0
+    },
+    "gcode": {
+      "x": [
+        111.56,
+        144.44
+      ],
+      "y": [
+        97.06,
+        154.94
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_spine_2_reinf",
+    "stl": "Q20-Rear-spine-2-Reinforced.stl",
+    "rc": 0,
+    "err": "Success.",
+    "warn": "",
+    "grams": 29.43,
+    "minutes": 40.0,
+    "obj": {
+      "depth": 188.10000610351562,
+      "height": 18.0,
+      "width": 23.999998092651367,
+      "x": 115.99999237060547,
+      "y": 33.94999694824219,
+      "z": 0.0
+    },
+    "gcode": {
+      "x": [
+        111.56,
+        144.44
+      ],
+      "y": [
+        27.51,
+        224.49
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_spine_3_reinf",
+    "stl": "Q20-Rear-spine-3-Reinforced.stl",
+    "rc": 0,
+    "err": "Success.",
+    "warn": "It seems object Q20-Rear-spine-3-Reinforced.stl has floating regions. Please re-orient the object or enable support generation.",
+    "grams": 34.13,
+    "minutes": 57.7,
+    "obj": {
+      "depth": 223.91944885253906,
+      "height": 39.14044189453125,
+      "width": 223.9185333251953,
+      "x": 13.687015533447266,
+      "y": 18.415224075317383,
+      "z": 7.105427357601002e-15
+    },
+    "gcode": {
+      "x": [
+        108.62,
+        147.35
+      ],
+      "y": [
+        26.75,
+        225.24
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_spine_clamp",
+    "stl": "Q20-Spine-Clamp.stl",
+    "rc": 0,
+    "err": "Success.",
+    "warn": "It seems object Q20-Spine-Clamp.stl has floating regions. Please re-orient the object or enable support generation.",
+    "grams": 4.52,
+    "minutes": 10.6,
+    "obj": {
+      "depth": 18.0,
+      "height": 8.800003051757812,
+      "width": 66.0,
+      "x": 94.99999237060547,
+      "y": 119.0,
+      "z": -1.7763568394002505e-15
+    },
+    "gcode": {
+      "x": [
+        95.21,
+        160.79
+      ],
+      "y": [
+        117.21,
+        134.79
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_service_clip",
+    "stl": "Q20-Service-Disconnect-Clip.stl",
+    "rc": 0,
+    "err": "Success.",
+    "warn": "",
+    "grams": 4.66,
+    "minutes": 12.5,
+    "obj": {
+      "depth": 18.80000114440918,
+      "height": 26.0,
+      "width": 23.999998092651367,
+      "x": 115.99999237060547,
+      "y": 118.59999084472656,
+      "z": 0.0
+    },
+    "gcode": {
+      "x": [
+        116.21,
+        139.79
+      ],
+      "y": [
+        116.81,
+        135.19
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  },
+  {
+    "tag": "q20_dock_retainer",
+    "stl": "Q20-Dock-Retainer-Clip.stl",
+    "rc": 0,
+    "err": "Success.",
+    "warn": "",
+    "grams": 2.42,
+    "minutes": 5.7,
+    "obj": {
+      "depth": 16.0,
+      "height": 8.0,
+      "width": 31.999998092651367,
+      "x": 111.99999237060547,
+      "y": 120.0,
+      "z": 0.0
+    },
+    "gcode": {
+      "x": [
+        112.21,
+        143.79
+      ],
+      "y": [
+        118.21,
+        133.79
+      ],
+      "excl_hits": 0,
+      "oob_hits": 0
+    }
+  }
+]

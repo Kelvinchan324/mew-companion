@@ -1,0 +1,7 @@
+{
+  "port": "",
+  "bench_verified": false,
+  "pitch": {"id": null, "zero": null, "min": null, "max": null, "sign": null},
+  "yaw":   {"id": null, "zero": null, "min": null, "max": null, "sign": null},
+  "roll":  {"id": null, "zero": null, "min": null, "max": null, "sign": null}
+}

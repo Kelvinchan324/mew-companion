@@ -1,0 +1,43 @@
+{
+  "cantilever": {
+    "overhead_mass_nom_kg": 0.65,
+    "overhead_mass_design_kg": 1.0,
+    "lever_arm_mm": 163.4,
+    "span_mm": 622.0,
+    "moment_nom_Nm": 1.042,
+    "moment_design_Nm": 1.603,
+    "al2020_tip_deflection_nom_mm": 0.43,
+    "al2020_tip_deflection_design_mm": 0.66,
+    "al2020_bending_stress_design_MPa": 2.36,
+    "al2020_yield_safety_factor": 61.5,
+    "unreinforced_pla_tip_deflection_nom_mm": 37.9,
+    "stiffness_improvement_factor": 88.2
+  },
+  "stability": {
+    "steel_base_plate_mass_kg": 1.63,
+    "al2020_mass_kg": 0.3,
+    "est_total_mass_before_kg": 2.65,
+    "est_total_mass_after_kg": 4.58,
+    "est_com_height_before_mm": 300.0,
+    "est_com_height_after_mm": 194.8,
+    "est_com_y_after_mm": -23.3,
+    "tip_angle_rear_deg": 39.2,
+    "tip_angle_front_steel_edge_deg": 29.8,
+    "tip_angle_lateral_steel_edge_deg": 34.7,
+    "tip_angle_lateral_dock_rim_deg": 43.2
+  },
+  "head_torque": {
+    "sliced_moving_head_mass_kg": 0.513,
+    "gravity_torque_balanced_8deg_kgcm": 0.38,
+    "gravity_torque_15mm_offset_8deg_kgcm": 1.15,
+    "hd1910_rated_torque_6v_kgcm": 3.0,
+    "hd1910_rated_torque_7p4v_kgcm": 3.7,
+    "hd1910_stall_torque_7p4v_kgcm": 15.0
+  },
+  "test_kit_totals": {
+    "parts_count": 13,
+    "total_grams": 70.1,
+    "total_minutes": 262.9,
+    "total_hours": 4.38
+  }
+}

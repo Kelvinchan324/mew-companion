@@ -1,0 +1,286 @@
+{
+  "stl_audit": [
+    {
+      "file": "Q20-Rear-spine-3-Reinforced.stl",
+      "nonmanifold": 0,
+      "degenerate": 0,
+      "nonadjacent_intersections": 0,
+      "size_mm": [
+        24.0,
+        31.5,
+        189.6
+      ],
+      "vol_cm3": 63.08
+    },
+    {
+      "file": "Q20-Rear-spine-1-Reinforced.stl",
+      "nonmanifold": 0,
+      "degenerate": 0,
+      "nonadjacent_intersections": 0,
+      "size_mm": [
+        24.0,
+        49.0,
+        186.3
+      ],
+      "vol_cm3": 70.47
+    },
+    {
+      "file": "Q20-Rear-spine-2-Reinforced.stl",
+      "nonmanifold": 0,
+      "degenerate": 0,
+      "nonadjacent_intersections": 0,
+      "size_mm": [
+        24.0,
+        18.0,
+        188.1
+      ],
+      "vol_cm3": 60.61
+    },
+    {
+      "file": "Q20-Spine-Clamp.stl",
+      "nonmanifold": 0,
+      "degenerate": 0,
+      "nonadjacent_intersections": 0,
+      "size_mm": [
+        66.0,
+        8.8,
+        18.0
+      ],
+      "vol_cm3": 6.2
+    },
+    {
+      "file": "Q20-Service-Disconnect-Clip.stl",
+      "nonmanifold": 0,
+      "degenerate": 0,
+      "nonadjacent_intersections": 0,
+      "size_mm": [
+        24.0,
+        18.8,
+        26.0
+      ],
+      "vol_cm3": 7.67
+    },
+    {
+      "file": "Q20-Dock-Retainer-Clip.stl",
+      "nonmanifold": 0,
+      "degenerate": 0,
+      "nonadjacent_intersections": 0,
+      "size_mm": [
+        32.0,
+        16.0,
+        8.0
+      ],
+      "vol_cm3": 3.88
+    }
+  ],
+  "static_reinforcement_checks": [
+    {
+      "part_a": "Q20 2020 Spine Extrusion",
+      "part_b": "Spine cloud 1",
+      "min_dist_mm": 2.6,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 2020 Spine Extrusion",
+      "part_b": "Spine cloud 2",
+      "min_dist_mm": 2.6,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 2020 Spine Extrusion",
+      "part_b": "Spine cloud 3",
+      "min_dist_mm": 2.6,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 2020 Spine Extrusion",
+      "part_b": "Lab port",
+      "min_dist_mm": 7.09,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 2020 Spine Extrusion",
+      "part_b": "Lower bowl",
+      "min_dist_mm": 31.11,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 2020 Spine Extrusion",
+      "part_b": "Upper band",
+      "min_dist_mm": 25.18,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 2020 Spine Extrusion",
+      "part_b": "Red canopy",
+      "min_dist_mm": 25.13,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Steel Base Anchor Plate",
+      "part_b": "Ball foot",
+      "min_dist_mm": 81.34,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Steel Base Anchor Plate",
+      "part_b": "Ball foot.001",
+      "min_dist_mm": 81.34,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Steel Base Anchor Plate",
+      "part_b": "Dock armor",
+      "min_dist_mm": 28.33,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Steel Base Anchor Plate",
+      "part_b": "Dock armor.003",
+      "min_dist_mm": 24.03,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Upper Lamp Bracket",
+      "part_b": "Red canopy",
+      "min_dist_mm": 0.7,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Upper Lamp Bracket",
+      "part_b": "Upper band",
+      "min_dist_mm": 5.9,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Upper Lamp Bracket",
+      "part_b": "Lamp outer carrier",
+      "min_dist_mm": 1.5,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Upper Lamp Bracket",
+      "part_b": "Lamp opal diffuser",
+      "min_dist_mm": 10.3,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Service Disconnect Clip",
+      "part_b": "Spine cloud 3",
+      "min_dist_mm": 6.01,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Spine Clamp 1",
+      "part_b": "Spine cloud 1",
+      "min_dist_mm": 4.66,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Spine Clamp 2",
+      "part_b": "Spine cloud 2",
+      "min_dist_mm": 4.64,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Spine Clamp 3",
+      "part_b": "Spine cloud 3",
+      "min_dist_mm": 4.68,
+      "overlap_tris": 0
+    }
+  ],
+  "kinematic_125_pose_worst": {
+    "Spine cloud 1": {
+      "min_gap_mm": 125.49,
+      "pose": [
+        8,
+        -25,
+        7,
+        "Rear-shell"
+      ]
+    },
+    "Spine cloud 2": {
+      "min_gap_mm": 23.72,
+      "pose": [
+        8,
+        25,
+        7,
+        "Rear-shell"
+      ]
+    },
+    "Spine cloud 3": {
+      "min_gap_mm": 21.91,
+      "pose": [
+        8,
+        25,
+        7,
+        "Rear-shell"
+      ]
+    },
+    "Q20 2020 Spine Extrusion": {
+      "min_gap_mm": 54.89,
+      "pose": [
+        8,
+        25,
+        7,
+        "Rear-shell"
+      ]
+    },
+    "Q20 Spine Clamp 3": {
+      "min_gap_mm": 79.02,
+      "pose": [
+        8,
+        25,
+        -3.5,
+        "Rear-shell"
+      ]
+    },
+    "Q20 Upper Lamp Bracket": {
+      "min_gap_mm": 57.97,
+      "pose": [
+        8,
+        25,
+        7,
+        "Face-shell"
+      ]
+    },
+    "Lamp opal diffuser": {
+      "min_gap_mm": 28.21,
+      "pose": [
+        -8,
+        25,
+        7,
+        "Face-shell"
+      ]
+    },
+    "Lamp outer carrier": {
+      "min_gap_mm": 36.78,
+      "pose": [
+        4,
+        25,
+        7,
+        "Face-shell"
+      ]
+    },
+    "Seated body": {
+      "min_gap_mm": 3.03,
+      "pose": [
+        8,
+        -25,
+        7,
+        "Face-shell"
+      ]
+    }
+  },
+  "head_tab_internal_min_gap": {
+    "min_gap_mm": 18.08,
+    "pose": [
+      8,
+      0,
+      7,
+      "Face-shell",
+      "Pitch bridge"
+    ]
+  },
+  "dynamic_collisions": []
+}

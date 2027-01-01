@@ -1,0 +1,11 @@
+{"time": 0.0, "mode": "idle", "pitch": 0.0, "yaw": 0.0, "roll": 0.0, "face": false, "rms": 0.003}
+{"time": 1.0, "mode": "follow", "pitch": 0.28, "yaw": -1.2, "roll": 0.0, "face": true, "rms": 0.003}
+{"time": 1.2, "mode": "listen", "pitch": 0.38, "yaw": -3.82, "roll": 0.6, "face": true, "rms": 0.08}
+{"time": 2.2, "mode": "follow", "pitch": 0.68, "yaw": 0.41, "roll": 3.4, "face": true, "rms": 0.003}
+{"time": 3.35, "mode": "nod back", "pitch": -0.9, "yaw": 4.59, "roll": 0.0, "face": true, "rms": 0.003}
+{"time": 4.15, "mode": "follow", "pitch": -0.58, "yaw": 0.61, "roll": 0.0, "face": true, "rms": 0.003}
+{"time": 5.6, "mode": "curious", "pitch": 0.48, "yaw": -4.2, "roll": -0.6, "face": true, "rms": 0.003}
+{"time": 6.75, "mode": "follow", "pitch": 1.02, "yaw": 2.78, "roll": -3.4, "face": true, "rms": 0.003}
+{"time": 7.75, "mode": "greet", "pitch": 0.0, "yaw": 4.01, "roll": -0.0, "face": true, "rms": 0.003}
+{"time": 8.7, "mode": "follow", "pitch": -0.6, "yaw": -1.89, "roll": -0.0, "face": true, "rms": 0.003}
+{"time": 9.35, "mode": "idle", "pitch": 0.12, "yaw": -2.09, "roll": -0.0, "face": false, "rms": 0.003}
