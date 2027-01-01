@@ -5,8 +5,8 @@
 *An open-documented, single-colour printable desktop companion robot and dimmable canopy lamp inspired by Mew — featuring a three-axis HD-1910 neck mechanism, fixed lower-ball camera & ToF sensor, and a 100% 3D-printed cloud-only rear column (zero external spine).*
 
 [![LIVE 3D VIEWER](https://img.shields.io/badge/LIVE%203D%20MOTION%20VIEWER-GITHUB%20PAGES-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kelvinchan324.github.io/mew-companion/)
-[![REVISION](https://img.shields.io/badge/REVISION-Q20%20PROTOTYPE%20PREP-7C3AED?style=for-the-badge&logo=markdown&logoColor=white)](PROGRESS.md)
-[![TEST PRINT KIT](https://img.shields.io/badge/FIRST%20TEST--PRINT%20KIT-13%20PARTS%20%C2%B7%2068.9g-F59E0B?style=for-the-badge)](cad/test-print-kit/Test-Print-Checklist.md)
+[![Q20 PRINT ZIP](https://img.shields.io/badge/DOWNLOAD%20Q20%20PRINT%20ZIP-59%20PUBLIC%20STLs-7C3AED?style=for-the-badge)](cad/releases/Q20-Print-Public.zip)
+[![TEST PRINT KIT](https://img.shields.io/badge/FIRST%20TEST--PRINT%20KIT-13%20PARTS%20%C2%B7%2068.9g-F59E0B?style=for-the-badge)](cad/releases/Q20-Test-Print-Kit.zip)
 <br/>
 [![P1S SLICER AUDIT](https://img.shields.io/badge/BAMBU%20P1S%20G--CODE-AUDITED-10B981?style=for-the-badge)](docs/Validation-Report.md)
 [![COMPANION TESTS](https://img.shields.io/badge/COMPANION%20TESTS-8%2F8%20PASSING%20%C2%B7%20MOTORS%20OFF-EF4444?style=for-the-badge&logo=python&logoColor=white)](docs/logs/tests.txt)
@@ -123,7 +123,7 @@ mew-companion/
 │   ├── test-print-kit/               # ★ START HERE: 13-part P1S kit (68.9 g, 4.32 h) + checklist
 │   ├── q20-reinforcement/            # 11 original 100% 3D-printed Q20 cloud-column, spar, corbel, hanger & ballast STLs
 │   ├── dxf/                          # Laser-cut Q15 lamp spreader/diffuser DXFs + LED layout SVG
-│   └── releases/                     # Public Q19-Print.zip (54 shared STLs, no AMS required)
+│   └── releases/                     # Ready-to-print Q20-Print-Public.zip (59 STLs), Q20-Test-Print-Kit.zip & Q19 archive
 │
 ├── docs/
 │   ├── Assembly.md                   # Q20 reinforcement, cable routing, quick-detach & build guide
@@ -148,7 +148,7 @@ mew-companion/
 
 ## First Prototype Workflow — Start with the `68.9 g` Test-Print Kit
 
-Before buying electronics or printing 40+ hours of shells, print the colour-organized **First Test-Print Kit** in [`cad/test-print-kit/`](cad/test-print-kit/) following [`Test-Print-Checklist.md`](cad/test-print-kit/Test-Print-Checklist.md):
+Before buying electronics or printing 40+ hours of shells, download [`Q20-Test-Print-Kit.zip`](cad/releases/Q20-Test-Print-Kit.zip) (or browse [`cad/test-print-kit/`](cad/test-print-kit/)) and follow [`Test-Print-Checklist.md`](cad/test-print-kit/Test-Print-Checklist.md). Once dry-fit passes, the full colour-organized Q20 shared print bundle is packaged in [`Q20-Print-Public.zip`](cad/releases/Q20-Print-Public.zip) (`59` STLs across `9` single-colour spools, no AMS):
 
 | Phase | Filament Spool | Parts Included | P1S Profile / Support | Sliced Mass | Sliced Time | Physical Check Gate |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
