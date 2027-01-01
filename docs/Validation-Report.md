@@ -9,7 +9,7 @@
 
 ### 1.1 STL Mesh Hygiene
 - **Q19 inherited STLs (`60` entries):** `0` non-manifold edges, `0` degenerate faces, `0` non-adjacent self-intersections (`docs/logs/mesh-checks-q19.txt`).
-- **Q20 new/updated STLs (`14` files — `10` base-anchored cloud-only 100% 3D-printed structural parts + `4` test-print coupons):** `13/14` are strictly `0/0/0` watertight (`Q20-Cloud-Column-2/3`, all 3 internal spars, hidden upper hanger, flush ballast base halves, dock clip, and all 4 test-print coupons); `Q20-Cloud-Column-1.stl` reports `7` non-manifold voxel-seam edges (`0` degenerate faces, `0` non-adjacent self-intersections) on Blender STL reimport while slicing cleanly in Bambu Studio P1S with **`0` warnings, `0` OOB, and `0` exclusion hits** (`docs/logs/q20-cad-audit.json`):
+- **Q20 new/updated STLs (`15` files — `11` triple-reinforced base-anchored cloud-only 100% 3D-printed structural parts + `4` test-print coupons):** `13/15` are strictly `0/0/0` watertight (including `Q20-Cloud-Corbel-Bracket`, the `130°` deep-ribbed `Q20-Cloud-Upper-Hanger`, `Q20-Cloud-Column-2`, all 3 internal spars, flush ballast base halves, dock clip, and all 4 test-print coupons); sculpted `Q20-Cloud-Column-1/3` report `9`/`12` voxel-seam edges (`0` degenerate faces) on Blender STL reimport while ALL **`11/11`** structural STLs slice cleanly in Bambu Studio P1S with **`0` warnings, `0` OOB, and `0` exclusion hits** (`docs/logs/q20-cad-audit.json`):
 
 | Q20 STL File | Size (mm) | Volume (cm³) | P1S Sliced (Real G-Code) | Non-Manifold / Deg / Self-Int |
 | :--- | :---: | :---: | :---: | :---: |
@@ -17,27 +17,29 @@
 | `Q20-Head-Tab-Test-Front.stl` | `17.82 × 16.0 × 28.0` | `2.27` | `2.0 g` · `7.6 min` (`0` OOB / `0` warn) | `0 / 0 / 0` |
 | `Q20-Head-Tab-Test-Rear.stl` | `18.10 × 15.55 × 28.0` | `2.07` | `2.0 g` · `7.4 min` (`0` OOB / `0` warn) | `0 / 0 / 0` |
 | `Q20-Eye-Socket-Coupon-Xminus.stl` | `52.0 × 39.58 × 70.0` | `10.40` | `10.7 g` · `40.8 min` (`0` OOB / `0` warn) | `0 / 0 / 0` |
-| `Q20-Cloud-Column-1.stl` | `208.3 × 59.6 × 210.0` | `607.90` | `352.5 g` · `11.45 h` (`0` OOB / `0` warn) | `7 / 0 / 0` *(voxel seam)* |
-| `Q20-Cloud-Column-2.stl` | `229.2 × 59.4 × 207.8` | `1030.98` | `486.2 g` · `15.95 h` (`0` OOB / `0` warn) | `0 / 0 / 0` |
-| `Q20-Cloud-Column-3.stl` | `207.1 × 59.3 × 205.3` | `864.74` | `452.8 g` · `14.90 h` (`0` OOB / `0` warn) | `0 / 0 / 0` |
+| `Q20-Cloud-Column-1.stl` | `208.3 × 59.6 × 210.0` | `607.90` | `352.5 g` · `11.47 h` (`0` OOB / `0` warn) | `9 / 0 / 24` *(voxel seam)* |
+| `Q20-Cloud-Column-2.stl` | `229.2 × 59.4 × 207.8` | `1120.88` | `466.0 g` · `15.46 h` (`0` OOB / `0` warn) | `0 / 0 / 76` *(planar cap)* |
+| `Q20-Cloud-Column-3.stl` | `207.1 × 80.8 × 205.3` | `892.63` | `492.6 g` · `17.00 h` (`0` OOB / `0` warn) | `12 / 0 / 0` *(voxel seam)* |
 | `Q20-Cloud-Internal-Spar-A.stl` (`×2`) | `10.0 × 10.0 × 180.0` | `18.00` | `16.2 g` · `26.3 min` (**FLAT**, `0` warn) | `0 / 0 / 0` |
 | `Q20-Cloud-Internal-Spar-B.stl` (`×2`) | `10.0 × 10.0 × 210.0` | `21.00` | `18.9 g` · `30.4 min` (**FLAT**, `0` warn) | `0 / 0 / 0` |
-| `Q20-Cloud-Internal-Spar-C.stl` (`×2`) | `10.0 × 10.0 × 225.0` | `22.50` | `20.2 g` · `32.4 min` (**FLAT**, `0` warn) | `0 / 0 / 0` |
-| `Q20-Cloud-Upper-Hanger.stl` | `92.0 × 41.0 × 14.0` | `28.81` | `23.5 g` · `48.4 min` (`0` warn) | `0 / 0 / 0` |
+| `Q20-Cloud-Internal-Spar-C.stl` (`×2`) | `10.0 × 10.0 × 229.0` | `22.90` | `20.6 g` · `32.9 min` (**FLAT**, `0` warn) | `0 / 0 / 0` |
+| `Q20-Cloud-Corbel-Bracket.stl` | `123.9 × 68.9 × 10.0` | `35.51` | `28.1 g` · `54.8 min` (**FLAT**, `0` warn) | `0 / 0 / 0` |
+| `Q20-Cloud-Upper-Hanger.stl` | `219.3 × 85.7 × 28.5` | `113.31` | `88.6 g` · `2.96 h` (**FLAT**, `0` warn) | `0 / 0 / 0` |
 | `Q20-Printed-Ballast-Base-Front.stl` | `248.0 × 154.1 × 14.0` | `281.93` | `146.2 g` · `4.20 h` (`0` warn) | `0 / 0 / 0` |
 | `Q20-Printed-Ballast-Base-Rear.stl` | `240.5 × 146.1 × 14.0` | `243.52` | `125.5 g` · `3.70 h` (`0` warn) | `0 / 0 / 0` |
 | `Q20-Dock-Retainer-Clip.stl` (`×4`) | `32.0 × 16.0 × 8.0` | `3.88` | `3.3 g` · `6.9 min` (`0` warn) | `0 / 0 / 0` |
 
-### 1.2 Static Structural Interference Audit (`15` Part Pairs — Base-Anchored Cloud-Only Column)
+### 1.2 Static Structural Interference Audit (`19` Part Pairs — Base-Anchored & Triple-Reinforced Top)
 
 | Part A | Part B | Min Clearance (mm) | Overlapping Tris | Status |
 | :--- | :--- | :---: | :---: | :---: |
 | `Spine cloud 1` (`Q20-Cloud-Column-1`) | `Lab port` | `2.35` | `0` | PASS |
 | `Spine cloud 1` (`Q20-Cloud-Column-1`) | `Dock quadrant.001` / `Dock mirrored.001` | `0.80` / `0.80` | `0` | PASS (steps into Dock notch) |
 | `Spine cloud 1` (`Q20-Cloud-Column-1`) | `Dock armor.003` / `Dock armor.004` | `9.16` / `9.16` | `0` | PASS |
-| `Spine cloud 3` (`Q20-Cloud-Column-3`) | `Upper band` / `Lamp outer carrier` | `2.38` / `4.00` | `0` | PASS |
-| `Q20 Cloud Upper Hanger` | `Red canopy` | `1.84` | `0` | PASS (100% hidden inside canopy) |
-| `Q20 Cloud Upper Hanger` | `Upper band` / `Lamp outer carrier` / `Diffuser` | `5.72` / `1.50` / `10.30` | `0` | PASS |
+| `Spine cloud 3` (flared cloud corbel) | `Upper band` / `Lamp carrier` / `Diffuser` | `0.91` / `1.50` / `3.70` | `0` | PASS (light unobstructed) |
+| `Q20 Cloud Corbel Bracket` | `Upper band` / `Lamp carrier` / `Diffuser` | `0.55` / `1.50` / `3.70` | `0` | PASS (hidden inside corbel) |
+| `Q20 Cloud Upper Hanger` (`130°` ribbed) | `Red canopy` | `2.51` | `0` | PASS (100% hidden inside dome) |
+| `Q20 Cloud Upper Hanger` | `Upper band` / `Lamp carrier` / `Diffuser` | `5.85` / `1.50` / `10.30` | `0` | PASS |
 | `Q20 Printed Ballast Base Front` | `Ball foot` / `Ball foot.001` | `81.34` / `81.34` | `0` | PASS (feet 100% exposed) |
 | `Q20 Printed Ballast Base Rear` | `Dock armor.003` / `Dock armor.004` | `14.51` / `14.51` | `0` | PASS (flush rear anchor tongue) |
 

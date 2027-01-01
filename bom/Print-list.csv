@@ -59,13 +59,14 @@
 07-Steel-blue,Dock armor.stl,8,Shared,Q19 baseline (unchanged)
 08-Silver,Dock hex cap.stl,16,Shared,Q19 baseline (unchanged)
 09-Cyan,Dock stripe.stl,4,Shared,Q19 baseline (unchanged)
-02-White,Q20-Cloud-Column-1.stl,1,Shared,Q20 Cloud-Only lower column (solid cloud back + 12x14 mm rear wire chase + dual hidden internal spar channels)
-02-White,Q20-Cloud-Column-2.stl,1,Shared,Q20 Cloud-Only mid column (solid cloud back + 12x14 mm rear wire chase + dual hidden internal spar channels)
-02-White,Q20-Cloud-Column-3.stl,1,Shared,Q20 Cloud-Only upper column (solid cloud back + hidden XT30 disconnect alcove + canopy neck)
-03-Graphite,Q20-Cloud-Internal-Spar-A.stl,2,Shared,"Q20 concealed internal spar A (print FLAT on bed in PETG/PETG-CF, 100% hidden inside clouds)"
-03-Graphite,Q20-Cloud-Internal-Spar-B.stl,2,Shared,"Q20 concealed internal spar B (print FLAT, bridges Cloud 1->2 seam invisibly)"
-03-Graphite,Q20-Cloud-Internal-Spar-C.stl,2,Shared,"Q20 concealed internal spar C (print FLAT, bridges Cloud 2->3 seam invisibly)"
-06-Heat-rated,Q20-Cloud-Upper-Hanger.stl,1,Shared,"Q20 concealed interior canopy hanger (100% hidden inside hollow pink canopy, bolts to 1.5 mm Al spreader)"
+02-White,Q20-Cloud-Column-1.stl,1,Shared,Q20 Cloud-Only lower column (anchors through Dock rear notch into flush Ballast Base + 12x14 mm rear wire chase + dual internal spar channels)
+02-White,Q20-Cloud-Column-2.stl,1,Shared,Q20 Cloud-Only mid column (solid cloud back + 12x14 mm rear wire chase + dual internal spar channels)
+02-White,Q20-Cloud-Column-3.stl,1,Shared,Q20 Cloud-Only upper column (flared cloud corbel cradling rear Poke Ball rim + concealed corbel recess + hidden XT30 bay + canopy neck)
+03-Graphite,Q20-Cloud-Internal-Spar-A.stl,2,Shared,"Q20 concealed internal spar A (180 mm, print FLAT in PETG/PETG-CF, drops 10 mm deep into Ballast Base sockets)"
+03-Graphite,Q20-Cloud-Internal-Spar-B.stl,2,Shared,"Q20 concealed internal spar B (210 mm, print FLAT, bridges Cloud 1->2 seam invisibly)"
+03-Graphite,Q20-Cloud-Internal-Spar-C.stl,2,Shared,"Q20 concealed internal spar C (229 mm, print FLAT, bridges Cloud 2->3 seam and locks directly through Corbel Bracket)"
+06-Heat-rated,Q20-Cloud-Corbel-Bracket.stl,1,Shared,"Q20 concealed flat-printed upper corbel bracket (hidden inside Cloud 3 corbel, locks both Spar C bars + cradles rear Poke Ball rim + 2x M4 sandwich bolts)"
+06-Heat-rated,Q20-Cloud-Upper-Hanger.stl,1,Shared,"Q20 130-deg deep-ribbed interior canopy hanger (100% hidden inside hollow pink canopy, 6x M3 to Al spreader + 2x M4 sandwich tie-bolt pockets + safety tether lug)"
 03-Graphite,Q20-Printed-Ballast-Base-Front.stl,1,Shared,"Q20 flush weighted base front half (hidden under Dock, ballast weight pockets)"
-03-Graphite,Q20-Printed-Ballast-Base-Rear.stl,1,Shared,"Q20 flush weighted base rear half (zero rear protrusion, ballast weight pockets)"
+03-Graphite,Q20-Printed-Ballast-Base-Rear.stl,1,Shared,Q20 flush weighted base rear half (flush rear anchor tongue with dual spar sockets & 2x M4 cloud anchor bores)
 03-Graphite,Q20-Dock-Retainer-Clip.stl,4,Shared,Q20 M4 locking bridge (locks Dock + Lab port to flush Ballast Base)

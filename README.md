@@ -27,8 +27,8 @@
 | **3-DOF Neck Actuation** | `3×` Feetech `HD-1910-C001` dual-axis TTL bus servos (`01 Pitch X` ±8° · `02 Yaw Z` ±25° · `03 Roll Y` ±7°), `1× 688-ZZ` (`8×16×5`) + `3× 16×22×4` thin-section bearings |
 | **Compute & Fixed Sensing** | Radxa ZERO 3W (`2 GB`) + Microduck Robot HAT (Feetech revision, **Hold pending drawing**) · fixed lower-ball `IMX219` CSI camera (`25×24 mm`) · `VL53L5CX` 8×8 ToF sensor (`±23°` unobstructed) |
 | **Overhead Canopy Lamp** | `23×` `35.71 mm` `12 V` 4000 K COB LED segments (`6.57 W` / `0.55 A`) on a `1.5 mm` aluminium spreader + `1.5 mm` opal polycarbonate diffuser, electrically isolated on an external dimmer/supply |
-| **Q20 Cloud-Only 3D-Printed Column** | **Zero external rear spine!** 3-piece solid white cloud column (`I = 423,176 mm⁴` — **290×** Q19 section stiffness) with a neat `12 × 14 mm` recessed rear wire chase + hidden XT30 disconnect bay, **dual concealed flat-printed `10 × 10 mm` internal PETG/PETG-CF spars** bridging every cloud seam, **100% hidden interior canopy hanger**, and a **flush 2-piece weighted ballast base** (**0.18 mm** nominal deflection, **zero 2020 extrusion or metal cutting**) |
-| **Printing Strategy (No AMS)** | Single-colour filament groups (`9` spools; `54` shared Q19 STLs + `10` new Q20 cloud-only structural STLs; `13`-part `68.9 g` First Test-Print Kit ready for Bambu Lab P1S) |
+| **Q20 Cloud-Only 3D-Printed Column** | **Zero external rear spine!** Base-anchored 3-piece solid white cloud column (`I = 423,176 mm⁴` — **290×** Q19 section stiffness) with a neat `12 × 14 mm` recessed rear wire chase + hidden XT30 bay, **dual concealed flat-printed `10 × 10 mm` internal PETG/PETG-CF spars** socketed `10 mm` deep into the flush ballast base and locking straight into a **triple-reinforced upper Poké Ball cradle** (flared cloud corbel + concealed flat-printed Corbel Bracket + `130°`-arc deep-ribbed interior Canopy Hanger sandwich-clamped via `2× M4` tie-bolts + `6× M3` spreader bolts) |
+| **Printing Strategy (No AMS)** | Single-colour filament groups (`9` spools; `54` shared Q19 STLs + `11` new Q20 cloud-only structural STLs; `13`-part `68.9 g` First Test-Print Kit ready for Bambu Lab P1S) |
 | **Bench Readiness Status** | **Digital & slicer checks complete; hardware purchase & powered motion HELD** pending physical test-print fit check and vendor drawing confirmation ([see Blockers](#verification-status--active-blockers)) |
 
 ---
@@ -114,14 +114,14 @@ mew-companion/
 │
 ├── bom/
 │   ├── Purchases.csv                 # Current Q20 supplier-audited BOM (Hold / Trial / Confirm)
-│   ├── Print-list.csv                # Full 70-entry filament manifest (64 shared + 6 personal-only)
+│   ├── Print-list.csv                # Full 71-entry filament manifest (65 shared + 6 personal-only)
 │   ├── Alignment.csv                 # World-coordinate 1.75 mm dowel & eye-guide map
 │   └── archive/                      # Historical Q13 & Q19 BOM/print-list snapshots
 │
 ├── cad/
 │   ├── README.md                     # Public CAD overview & license split
 │   ├── test-print-kit/               # ★ START HERE: 13-part P1S kit (68.9 g, 4.32 h) + checklist
-│   ├── q20-reinforcement/            # 10 original 100% 3D-printed Q20 cloud-column, internal spar, hanger & ballast STLs
+│   ├── q20-reinforcement/            # 11 original 100% 3D-printed Q20 cloud-column, spar, corbel, hanger & ballast STLs
 │   ├── dxf/                          # Laser-cut Q15 lamp spreader/diffuser DXFs + LED layout SVG
 │   └── releases/                     # Public Q19-Print.zip (54 shared STLs, no AMS required)
 │
@@ -177,10 +177,10 @@ Before buying electronics or printing 40+ hours of shells, print the colour-orga
 ### Completed Digital, Slicer & Analytical Checks
 | Verification Layer | Scope | Result | Evidence |
 | :--- | :--- | :--- | :--- |
-| **STL Mesh Hygiene** | `60` Q19 STLs + `14` new Q20 STLs (`74` total) | `73/74` `0/0/0`; sculpted `Q20-Cloud-Column-1` has `7` voxel-seam edges (`0` deg / `0` self-int, slices with `0` warnings) | [`mesh-checks-q19.txt`](docs/logs/mesh-checks-q19.txt) · [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
-| **Static Interference** | `15` Q20 base-anchored cloud / Dock notch / hanger / ballast pairs | `0` overlapping triangles (`81.34 mm` pink feet; `2.35 mm` Lab port; `0.80 mm` Dock notch; `1.84 mm` canopy) | [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
-| **3-Axis Kinematic Sweep** | `125` combined poses (`±25°` yaw, `±8°` pitch, `±7°` roll) | **`0` dynamic collisions** (`3.03 mm` min torso gap; `21.91 mm` Cloud 3; `58.07 mm` hidden hanger) | [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
-| **Real P1S G-Code Slicing** | `4` large rings + `13`-part test kit + `10` cloud-only Q20 STLs | `0` exclusion hits; **`10/10`** cloud-only STLs pass real P1S slicing with **`0` warnings** | [`q20-p1s-slice-results.json`](docs/logs/q20-p1s-slice-results.json) |
+| **STL Mesh Hygiene** | `60` Q19 STLs + `15` new Q20 STLs (`75` total) | `13/15` Q20 STLs `0/0/0` (incl. Corbel Bracket & `130°` Upper Hanger); sculpted `Cloud 1/3` have `9/12` voxel-seam edges (`0` deg, slice with `0` warnings) | [`mesh-checks-q19.txt`](docs/logs/mesh-checks-q19.txt) · [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
+| **Static Interference** | `19` Q20 base-anchored cloud / corbel / `130°` hanger / Dock / ballast pairs | `0` overlapping triangles (`81.34 mm` pink feet; `2.35 mm` Lab port; `0.55 mm` corbel; `2.51 mm` canopy) | [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
+| **3-Axis Kinematic Sweep** | `125` combined poses (`±25°` yaw, `±8°` pitch, `±7°` roll) | **`0` dynamic collisions** (`3.03 mm` torso; `21.98 mm` Cloud 3; `45.58 mm` Corbel Bracket; `39.78 mm` Upper Hanger) | [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
+| **Real P1S G-Code Slicing** | `4` large rings + `13`-part test kit + `11` cloud-only Q20 STLs | `0` exclusion hits; **`11/11`** cloud-only STLs pass real P1S slicing with **`0` warnings** | [`q20-p1s-slice-results.json`](docs/logs/q20-p1s-slice-results.json) |
 | **Beam & Anti-Tip Analysis** | Solid cloud column (`I = 423,176 mm⁴` = `290×` Q19) + `1.59 kg` flush ballast base | **`0.18 mm`** nominal deflection (`0.08 MPa` @ 1 kg); CoM `188.7 mm`; `29.4°–44.1°` static tip margin | [`q20-engineering-calcs.json`](docs/logs/q20-engineering-calcs.json) |
 | **Companion Unit Tests** | `8` hardware-free tests (`mew.py` + `drive.py`) | **`8/8` OK (`0.081 s`)**, `bench_verified: false` (motors OFF) | [`docs/logs/tests.txt`](docs/logs/tests.txt) |
 

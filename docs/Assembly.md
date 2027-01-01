@@ -10,9 +10,11 @@ Q19 relied on three thin (`24 × 9 mm` web), upright-printed butt-jointed grey s
 
 ```
 1.5 mm Aluminium Lamp Spreader (Z = 362..363.5)
-   └─ 4× M3×10 + nyloc nuts + nylon insulating washers
-Q20-Cloud-Upper-Hanger (Heat-rated PETG/ASA — 100% HIDDEN inside hollow pink canopy!)
-   └─ Keyed top neck + 1× M4×24 horizontal lock bolt + safety tether lug  ◄── Quick-detach service joint
+   └─ 6× M3×10 + nyloc nuts + nylon insulating washers
+Q20-Cloud-Upper-Hanger (130°-arc deep-ribbed cradle, 28 mm tall arch rib — 100% HIDDEN inside hollow pink canopy!)
+   └─ 2× M4×35 vertical sandwich tie-bolts at (±42, -112) + 1× M4×24 rear neck lock bolt + safety tether lug
+Q20-Cloud-Corbel-Bracket (Flat-printed PETG/PETG-CF — 100% HIDDEN inside Cloud 3's flared cloud corbel!)
+   └─ Locks directly onto BOTH concealed Spar C bars (X = ±20) + cradles rear Poké Ball rim in compression!
 3-Piece Solid White Cloud-Only Column (I = 423,176 mm⁴ — 290× Q19 stiffness)
    • Q20-Cloud-Column-3 (Z = 172..377.5 mm, 12×14 mm rear wire chase + hidden XT30 disconnect bay)
    • Q20-Cloud-Column-2 (Z = -36..172 mm, 12×14 mm rear wire chase)
@@ -68,12 +70,13 @@ Complete `cad/test-print-kit/Test-Print-Checklist.md` (`13` parts, `68.9 g`, `4.
 2. Assemble `Camera plate`, `Button bezel`, `Button face`, `Ball foot` / `Ball pad` (preserving 100% exposure), `Ball arm`, and `Fixed cloud support` + `Seated body` (personal-use meshes).
 3. Assemble the curved 4-layer eye stacks (`Eye-Rim`, `Eye-White`, `Eye-Blue`, `Eye-Glint`) onto `Face-shell` using `5 mm` filament guides. Dry-fit `Face-shell` + `Rear-shell` via the two internal head tabs (`8 mm` pins, `0.45 mm` seam). **Keep the head shells removable (tape/temporary clips — do NOT glue permanently)** until servo calibration and harness travel are fully verified!
 
-### Stage 4 — Concealed Canopy Hanger, 72-Hour Creep Check & Bench Soak
-1. Print `Q20-Cloud-Upper-Hanger.stl` (`23.6 g`, `48.8 min`) in **heat-rated PETG, PETG-CF, or ASA** (`5 walls, 40% gyroid`).
+### Stage 4 — Triple-Reinforced Canopy Cradle, 72-Hour Creep Check & Bench Soak
+1. Print `Q20-Cloud-Upper-Hanger.stl` (`88.6 g`, `2.96 h`) and `Q20-Cloud-Corbel-Bracket.stl` (`28.1 g`, `54.8 min`) **FLAT on the P1S bed** in **heat-rated PETG, PETG-CF, or ASA** (`5 walls, 40% gyroid`).
 2. Wire the 23 COB LED segments on the `1.5 mm` aluminium spreader per `docs/Assembly-Q19.md`. Check for shorts to the aluminium plate before applying 12 V.
-3. Bolt `Q20-Cloud-Upper-Hanger` to the top of the `1.5 mm` aluminium spreader using `4× M3 × 10` + nyloc nuts + **nylon insulating washers** at `(±40, -87)` and `(±18, -106)` — it stays **100% hidden inside the hollow pink canopy** (`1.84 mm` clear of `Red canopy`).
-4. Run a **60-minute bench thermal soak** of the lamp at 100% brightness off the robot (checking hanger & carrier temperature margin and IMX219 dimmer banding) AND a **72-hour 1.0 kg static hang creep check** on the bonded cloud-only column before mounting over Mew.
-5. Seat `Q20-Cloud-Upper-Hanger` onto the keyed top neck of `Q20-Cloud-Column-3`, secure with `1× M4 × 24` lock bolt + hex nut, plug in the XT30 quick-disconnect in the rear Cloud 3 bay, route the 12 V wire down the `12 × 14 mm` rear cloud chase, attach the secondary safety tether, and run a gentle desk anti-tip test before display.
+3. Bolt `Q20-Cloud-Upper-Hanger` (`130°`-arc deep-ribbed cradle) to the top of the `1.5 mm` aluminium spreader using `6× M3 × 10` + nyloc nuts + **nylon insulating washers** at `(±18, -106)`, `(±40, -87)`, and `(±82, -58)` — stays **100% hidden inside the hollow pink canopy** (`2.51 mm` clear of `Red canopy`).
+4. Drop `Q20-Cloud-Corbel-Bracket` into its recessed seat inside the top of `Q20-Cloud-Column-3`'s flared cloud corbel so both `Spar C` bars (`X = ±20`) pass straight up through its `10.4 × 10.4 mm` locking sockets (epoxy-bonded).
+5. Run a **60-minute bench thermal soak** of the lamp at 100% brightness off the robot (checking hanger, corbel & carrier temperature margin and IMX219 dimmer banding) AND a **72-hour 1.0 kg static hang creep check** on the bonded cloud-only column before mounting over Mew.
+6. Seat the Poké Ball canopy assembly squarely onto the cloud corbel cradle, drive the `2× M4 × 35` vertical sandwich tie-bolts from underneath the corbel at `(±42, -112)` straight up into the captive hex pockets of `Q20-Cloud-Upper-Hanger` (passing `3.7 mm` outside the opal diffuser ring), lock the rear tongue with `1× M4 × 24`, plug in the XT30 quick-disconnect in the Cloud 3 rear bay, route the 12 V cable down the `12 × 14 mm` rear chase, attach the secondary safety tether to the arch-rib eye, and run a gentle desk anti-tip test before display.
 
 ---
 
