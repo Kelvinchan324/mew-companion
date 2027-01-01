@@ -177,8 +177,8 @@ Before buying electronics or printing 40+ hours of shells, print the colour-orga
 ### Completed Digital, Slicer & Analytical Checks
 | Verification Layer | Scope | Result | Evidence |
 | :--- | :--- | :--- | :--- |
-| **STL Mesh Hygiene** | `60` Q19 STLs + `14` new Q20 STLs (`74` total) | `71/74` `0/0/0`; sculpted `Q20-Cloud-Column-1..3` have `3` voxel-seam edges each (`0` deg / `0` self-int, slice with `0` warnings) | [`mesh-checks-q19.txt`](docs/logs/mesh-checks-q19.txt) · [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
-| **Static Interference** | `10` Q20 cloud-only column / hanger / ballast / canopy pairs | `0` overlapping triangles (`81.34 mm` clear of pink feet; `1.84 mm` canopy; `10.59 mm` Lab port) | [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
+| **STL Mesh Hygiene** | `60` Q19 STLs + `14` new Q20 STLs (`74` total) | `73/74` `0/0/0`; sculpted `Q20-Cloud-Column-1` has `7` voxel-seam edges (`0` deg / `0` self-int, slices with `0` warnings) | [`mesh-checks-q19.txt`](docs/logs/mesh-checks-q19.txt) · [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
+| **Static Interference** | `15` Q20 base-anchored cloud / Dock notch / hanger / ballast pairs | `0` overlapping triangles (`81.34 mm` pink feet; `2.35 mm` Lab port; `0.80 mm` Dock notch; `1.84 mm` canopy) | [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
 | **3-Axis Kinematic Sweep** | `125` combined poses (`±25°` yaw, `±8°` pitch, `±7°` roll) | **`0` dynamic collisions** (`3.03 mm` min torso gap; `21.91 mm` Cloud 3; `58.07 mm` hidden hanger) | [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
 | **Real P1S G-Code Slicing** | `4` large rings + `13`-part test kit + `10` cloud-only Q20 STLs | `0` exclusion hits; **`10/10`** cloud-only STLs pass real P1S slicing with **`0` warnings** | [`q20-p1s-slice-results.json`](docs/logs/q20-p1s-slice-results.json) |
 | **Beam & Anti-Tip Analysis** | Solid cloud column (`I = 423,176 mm⁴` = `290×` Q19) + `1.59 kg` flush ballast base | **`0.18 mm`** nominal deflection (`0.08 MPa` @ 1 kg); CoM `188.7 mm`; `29.4°–44.1°` static tip margin | [`q20-engineering-calcs.json`](docs/logs/q20-engineering-calcs.json) |

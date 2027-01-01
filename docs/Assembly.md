@@ -14,12 +14,14 @@ Q19 relied on three thin (`24 × 9 mm` web), upright-printed butt-jointed grey s
 Q20-Cloud-Upper-Hanger (Heat-rated PETG/ASA — 100% HIDDEN inside hollow pink canopy!)
    └─ Keyed top neck + 1× M4×24 horizontal lock bolt + safety tether lug  ◄── Quick-detach service joint
 3-Piece Solid White Cloud-Only Column (I = 423,176 mm⁴ — 290× Q19 stiffness)
-   • Q20-Cloud-Column-3 (Z = 191..368 mm, 12×14 mm rear wire chase + hidden XT30 disconnect bay)
-   • Q20-Cloud-Column-2 (Z = 36..191 mm, 12×14 mm rear wire chase)
-   • Q20-Cloud-Column-1 (Z = -172..36 mm, 12×14 mm rear wire chase + flat base seating)
+   • Q20-Cloud-Column-3 (Z = 172..377.5 mm, 12×14 mm rear wire chase + hidden XT30 disconnect bay)
+   • Q20-Cloud-Column-2 (Z = -36..172 mm, 12×14 mm rear wire chase)
+   • Q20-Cloud-Column-1 (Z = -246..-36 mm, steps cleanly through the 92 mm Dock rear notch onto Ballast Base!)
    • Reinforced INSIDE by 2× (Spar A + Spar B + Spar C) — 10×10 mm PETG/PETG-CF bars
-     printed FLAT on the P1S bed and staggered across BOTH seams (Z = 36 & Z = 191) invisibly!
-Flush 2-Piece 3D-Printed Weighted Ballast Base (100% hidden under Dock — zero rear tower!)
+     printed FLAT on the P1S bed, staggered across BOTH seams (Z = -36 & Z = +172), AND
+     anchored 10 mm deep inside molded sockets in Ballast Base Rear (Z = -256..-246)!
+   └─ 2× M4×24 countersunk anchor bolts from underside of Ballast Base into Cloud 1 captive hex nuts
+Flush 2-Piece 3D-Printed Weighted Ballast Base (14 mm thick — flush rear anchor tongue under Dock notch!)
    └─ 6 recessed pockets filled with ~1.35 kg wheel weights/coins/washers → 1.59 kg base
    └─ 6× Ø20 mm Silicone Anti-Slip Pads on desk (29.4°–44.1° static tip margin)
 ```
@@ -55,11 +57,11 @@ Complete `cad/test-print-kit/Test-Print-Checklist.md` (`13` parts, `68.9 g`, `4.
 3. Run Companion hardware-free tests (`py -3 test_mew.py` in `software/`) and live sensor-only preview (`--live`, NO `--arm`). Keep `bench_verified: false` until physical stops, holding torque, cutoff switch, and calibration ticks are measured on a supported bench rig.
 
 ### Stage 2 — Flush Ballast Base, Dock & Cloud-Only Structural Column
-1. Print `Q20-Printed-Ballast-Base-Front.stl` (`146.2 g`, `4.2 h`) and `Q20-Printed-Ballast-Base-Rear.stl` (`94.4 g`, `2.8 h`) in PETG (`4 walls, 25% gyroid`). Join front & rear halves with `2× M4 × 45` splice bolts at `X = ±88`, fill the 6 recessed ballast pockets with `~1.35 kg` of stick-on steel wheel weights, heavy washers, or coins (bonded cleanly with silicone/PVA so they never rattle), and attach `6×` silicone anti-slip pads to the underside.
-2. Print `2× Q20-Cloud-Internal-Spar-A.stl` (`13.4 g` ea), `2× Q20-Cloud-Internal-Spar-B.stl` (`14.9 g` ea), and `2× Q20-Cloud-Internal-Spar-C.stl` (`19.3 g` ea) **FLAT on the P1S bed** in **PETG-CF, PETG, or ASA** (`5 walls, 100% infill`).
-3. Print `Q20-Cloud-Column-1.stl` (`458.6 g`, `15.3 h`), `Q20-Cloud-Column-2.stl` (`289.3 g`, `9.0 h`), and `Q20-Cloud-Column-3.stl` (`366.1 g`, `12.1 h`) in **White PETG** (`4 walls, 20% gyroid, Tree auto supports`).
-4. Dry-fit the dual internal spars (`Spar A` at bottom, `Spar B` bridging the Cloud 1→2 seam at `Z = 36 mm`, `Spar C` bridging the Cloud 2→3 seam at `Z = 191 mm`) inside the two concealed `10.4 × 10.4 mm` internal channels (`X = ±20, Y = -142`). Once alignment is confirmed, structurally bond the spars inside the cloud channels and bond the Cloud 1→2 and Cloud 2→3 mating faces with two-part structural epoxy (clamped straight while curing).
-5. Assemble the four `Dock` quadrants, `8× Dock armor` panels (`16× M3 × 16`), seat `Lab port` on top, and lock both down to the flush ballast base using `4× Q20-Dock-Retainer-Clip` + `4× M4 × 28` bolts at `(±82, ±82)`. Seat the bonded cloud column onto the rear Dock/base mounting zone (`10.59 mm` clear of `Lab port`).
+1. Print `Q20-Printed-Ballast-Base-Front.stl` (`146.2 g`, `4.2 h`) and `Q20-Printed-Ballast-Base-Rear.stl` (`125.5 g`, `3.7 h` — includes flush rear anchor tongue with `2×` `10.4 × 10.4 × 10 mm` internal spar sockets and `2×` countersunk M4 anchor bores) in PETG (`4 walls, 25% gyroid`). Join front & rear halves with `2× M4 × 45` splice bolts at `X = ±88`, fill the 6 recessed ballast pockets with `~1.35 kg` of stick-on steel wheel weights, heavy washers, or coins (bonded cleanly with silicone/PVA so they never rattle), and attach `6×` silicone anti-slip pads to the underside.
+2. Print `2× Q20-Cloud-Internal-Spar-A.stl` (`16.2 g` ea, `180 mm`), `2× Q20-Cloud-Internal-Spar-B.stl` (`18.9 g` ea, `210 mm`), and `2× Q20-Cloud-Internal-Spar-C.stl` (`20.2 g` ea, `225 mm`) **FLAT on the P1S bed** in **PETG-CF, PETG, or ASA** (`5 walls, 100% infill`).
+3. Print `Q20-Cloud-Column-1.stl` (`352.5 g`, `11.5 h`), `Q20-Cloud-Column-2.stl` (`486.2 g`, `16.0 h`), and `Q20-Cloud-Column-3.stl` (`452.8 g`, `14.9 h`) in **White PETG** (`4 walls, 20% gyroid, Tree auto supports`).
+4. Dry-fit the dual internal spars (`Spar A` dropping `10 mm` deep into `Ballast Base Rear`'s molded sockets, `Spar B` bridging the Cloud 1→2 seam at `Z = -36 mm`, `Spar C` bridging the Cloud 2→3 seam at `Z = +172 mm`) inside the two concealed `10.4 × 10.4 mm` internal channels (`X = ±20, Y = -162.5`). Once alignment is confirmed, structurally bond the spars inside the cloud channels and bond the Cloud 1→2 and Cloud 2→3 mating faces with two-part structural epoxy (clamped straight while curing).
+5. Assemble the four `Dock` quadrants, `8× Dock armor` panels (`16× M3 × 16`), seat `Lab port` on top, and lock both down to the flush ballast base using `4× Q20-Dock-Retainer-Clip` + `4× M4 × 28` bolts at `(±82, ±82)`. Drop the bonded cloud column straight into the `92 mm` rear Dock bay (`0.80 mm` clear of Dock notch, `2.35 mm` clear of `Lab port`, `9.16 mm` clear of rear Dock armor), seat both internal `Spar A` tails `10 mm` deep into `Ballast Base Rear`, and clamp `Cloud Column 1` down from underneath with `2× M4 × 24` countersunk anchor bolts into the two captive M4 hex-nut slots at `(±30.5, -166)`.
 
 ### Stage 3 — Lower Ball, Body, Head & Eye Stack
 1. Print `Lower bowl`, `Seat deck`, and `Lower band` using the verified P1S brim rules in `Test-Print-Checklist.md` (**no 5 mm outer brim on `Lower band`!**).
