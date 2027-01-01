@@ -56,8 +56,6 @@ Every core hardware item was checked against published supplier/manufacturer spe
   - Confirm **dimmer PWM frequency (`≥ 2 kHz` or constant-current)** so the IMX219 rolling-shutter camera does not suffer dark banding under dimmed lighting.
   - Keep completely electrically isolated from the robot/HAT DC supply.
 
-### 8. Q20 Independent Metal Reinforcement Hardware (All Held Until Test-Print Pass)
-- `1×` **2020 Aluminium T-Slot Extrusion** (`20 × 20 × 622 mm`, black anodized, M5 tapped bottom center bore)
-- `1×` **`4 mm` Steel Base Anchor & Anti-Tip Ballast Plate** (`Q20-Base-Anchor-Plate-4mm.dxf`, ~`1.63 kg`)
-- `1×` **`3 mm` Bent Al/SS Upper Quick-Detach Bracket** (`Q20-Upper-Lamp-Bracket-3mm-FlatPattern.dxf`)
-- `2×` `2020` cast corner L-brackets, `~11×` M5 T-nuts + M5 bolts, `5×` M4 T-nuts + M4×14 pan-head, `4×` M4×18 countersunk + hex nuts, `4×` M3×10 + nylocs + nylon insulating washers, `1` pair **XT30** quick-disconnect, `6×` silicone anti-slip pads, `1×` secondary coated-steel safety tether.
+### 8. Q20 100% 3D-Printed Structural Spine & Ballast Base (Zero 2020 Extrusion)
+- **3D-Printed Parts (`~680 g` PETG / PETG-CF / ASA):** `Q20-Printed-Spine-1/2/3.stl` (print **FLAT on P1S bed**, `5 walls, 40% gyroid`), `Q20-Printed-Upper-Saddle.stl` (heat-rated PETG/ASA), `Q20-Printed-Ballast-Base-Front/Rear.stl` (`4 walls, 25% gyroid`), and `4× Q20-Dock-Retainer-Clip.stl`.
+- **Off-the-Shelf Fasteners & Ballast Fill:** `12× M4×24`, `2× M4×45`, `2× M4×50`, `4× M4×28` bolts + `20× M4` hex nuts; `4× M3×10` + nylocs + nylon insulating washers; `6× M3×12` nylon-tipped cloud retainers; `~1.35 kg` stick-on steel wheel weights/washers/coins for ballast pockets; `1` pair polarized **XT30** quick-disconnect; `6×` silicone anti-slip pads; `1×` secondary coated-steel safety tether.

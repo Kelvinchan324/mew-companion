@@ -1,64 +1,77 @@
 {
+  "spine_architecture": "100% 3D-printed 3-piece deep box-spar spine (20x38 mm, 32 mm bolted M4 lap joints, printed flat on P1S bed) + 2-piece printed ballast base + printed heat-rated upper quick-detach saddle",
   "stl_audit": [
     {
-      "file": "Q20-Rear-spine-3-Reinforced.stl",
+      "file": "Q20-Printed-Spine-1.stl",
       "nonmanifold": 0,
       "degenerate": 0,
       "nonadjacent_intersections": 0,
       "size_mm": [
-        24.0,
-        31.5,
-        189.6
+        63.0,
+        43.5,
+        238.0
       ],
-      "vol_cm3": 63.08
+      "vol_cm3": 129.02
     },
     {
-      "file": "Q20-Rear-spine-1-Reinforced.stl",
+      "file": "Q20-Printed-Spine-2.stl",
       "nonmanifold": 0,
       "degenerate": 0,
       "nonadjacent_intersections": 0,
       "size_mm": [
-        24.0,
-        49.0,
-        186.3
+        63.0,
+        43.5,
+        232.0
       ],
-      "vol_cm3": 70.47
+      "vol_cm3": 141.02
     },
     {
-      "file": "Q20-Rear-spine-2-Reinforced.stl",
+      "file": "Q20-Printed-Spine-3.stl",
       "nonmanifold": 0,
       "degenerate": 0,
       "nonadjacent_intersections": 0,
       "size_mm": [
-        24.0,
-        18.0,
-        188.1
+        63.0,
+        52.0,
+        226.0
       ],
-      "vol_cm3": 60.61
+      "vol_cm3": 142.45
     },
     {
-      "file": "Q20-Spine-Clamp.stl",
+      "file": "Q20-Printed-Upper-Saddle.stl",
       "nonmanifold": 0,
       "degenerate": 0,
       "nonadjacent_intersections": 0,
       "size_mm": [
-        66.0,
-        8.8,
-        18.0
+        92.0,
+        73.9,
+        36.2
       ],
-      "vol_cm3": 6.2
+      "vol_cm3": 43.63
     },
     {
-      "file": "Q20-Service-Disconnect-Clip.stl",
+      "file": "Q20-Printed-Ballast-Base-Front.stl",
       "nonmanifold": 0,
       "degenerate": 0,
       "nonadjacent_intersections": 0,
       "size_mm": [
-        24.0,
-        18.8,
-        26.0
+        248.0,
+        154.1,
+        14.0
       ],
-      "vol_cm3": 7.67
+      "vol_cm3": 281.93
+    },
+    {
+      "file": "Q20-Printed-Ballast-Base-Rear.stl",
+      "nonmanifold": 0,
+      "degenerate": 0,
+      "nonadjacent_intersections": 0,
+      "size_mm": [
+        240.52,
+        152.1,
+        36.0
+      ],
+      "vol_cm3": 251.38
     },
     {
       "file": "Q20-Dock-Retainer-Clip.stl",
@@ -75,117 +88,75 @@
   ],
   "static_reinforcement_checks": [
     {
-      "part_a": "Q20 2020 Spine Extrusion",
+      "part_a": "Q20 Printed Spine 1",
       "part_b": "Spine cloud 1",
       "min_dist_mm": 2.6,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 2020 Spine Extrusion",
+      "part_a": "Q20 Printed Spine 1",
+      "part_b": "Lab port",
+      "min_dist_mm": 6.56,
+      "overlap_tris": 0
+    },
+    {
+      "part_a": "Q20 Printed Spine 2",
       "part_b": "Spine cloud 2",
       "min_dist_mm": 2.6,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 2020 Spine Extrusion",
+      "part_a": "Q20 Printed Spine 3",
       "part_b": "Spine cloud 3",
       "min_dist_mm": 2.6,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 2020 Spine Extrusion",
-      "part_b": "Lab port",
-      "min_dist_mm": 7.09,
-      "overlap_tris": 0
-    },
-    {
-      "part_a": "Q20 2020 Spine Extrusion",
-      "part_b": "Lower bowl",
-      "min_dist_mm": 31.11,
-      "overlap_tris": 0
-    },
-    {
-      "part_a": "Q20 2020 Spine Extrusion",
-      "part_b": "Upper band",
-      "min_dist_mm": 25.18,
-      "overlap_tris": 0
-    },
-    {
-      "part_a": "Q20 2020 Spine Extrusion",
+      "part_a": "Q20 Printed Upper Saddle",
       "part_b": "Red canopy",
-      "min_dist_mm": 25.13,
+      "min_dist_mm": 1.7,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Steel Base Anchor Plate",
-      "part_b": "Ball foot",
-      "min_dist_mm": 81.34,
-      "overlap_tris": 0
-    },
-    {
-      "part_a": "Q20 Steel Base Anchor Plate",
-      "part_b": "Ball foot.001",
-      "min_dist_mm": 81.34,
-      "overlap_tris": 0
-    },
-    {
-      "part_a": "Q20 Steel Base Anchor Plate",
-      "part_b": "Dock armor",
-      "min_dist_mm": 28.33,
-      "overlap_tris": 0
-    },
-    {
-      "part_a": "Q20 Steel Base Anchor Plate",
-      "part_b": "Dock armor.003",
-      "min_dist_mm": 24.03,
-      "overlap_tris": 0
-    },
-    {
-      "part_a": "Q20 Upper Lamp Bracket",
-      "part_b": "Red canopy",
-      "min_dist_mm": 0.7,
-      "overlap_tris": 0
-    },
-    {
-      "part_a": "Q20 Upper Lamp Bracket",
+      "part_a": "Q20 Printed Upper Saddle",
       "part_b": "Upper band",
-      "min_dist_mm": 5.9,
+      "min_dist_mm": 5.72,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Upper Lamp Bracket",
+      "part_a": "Q20 Printed Upper Saddle",
       "part_b": "Lamp outer carrier",
       "min_dist_mm": 1.5,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Upper Lamp Bracket",
+      "part_a": "Q20 Printed Upper Saddle",
       "part_b": "Lamp opal diffuser",
       "min_dist_mm": 10.3,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Service Disconnect Clip",
-      "part_b": "Spine cloud 3",
-      "min_dist_mm": 6.01,
+      "part_a": "Q20 Printed Ballast Base Front",
+      "part_b": "Ball foot",
+      "min_dist_mm": 81.34,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Spine Clamp 1",
-      "part_b": "Spine cloud 1",
-      "min_dist_mm": 4.66,
+      "part_a": "Q20 Printed Ballast Base Front",
+      "part_b": "Ball foot.001",
+      "min_dist_mm": 81.34,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Spine Clamp 2",
-      "part_b": "Spine cloud 2",
-      "min_dist_mm": 4.64,
+      "part_a": "Q20 Printed Ballast Base Rear",
+      "part_b": "Dock armor.003",
+      "min_dist_mm": 22.6,
       "overlap_tris": 0
     },
     {
-      "part_a": "Q20 Spine Clamp 3",
-      "part_b": "Spine cloud 3",
-      "min_dist_mm": 4.68,
+      "part_a": "Q20 Printed Ballast Base Rear",
+      "part_b": "Dock armor.004",
+      "min_dist_mm": 22.6,
       "overlap_tris": 0
     }
   ],
@@ -217,8 +188,17 @@
         "Rear-shell"
       ]
     },
-    "Q20 2020 Spine Extrusion": {
-      "min_gap_mm": 54.89,
+    "Q20 Printed Spine 2": {
+      "min_gap_mm": 38.97,
+      "pose": [
+        8,
+        -25,
+        -7,
+        "Rear-shell"
+      ]
+    },
+    "Q20 Printed Spine 3": {
+      "min_gap_mm": 36.91,
       "pose": [
         8,
         25,
@@ -226,16 +206,7 @@
         "Rear-shell"
       ]
     },
-    "Q20 Spine Clamp 3": {
-      "min_gap_mm": 79.02,
-      "pose": [
-        8,
-        25,
-        -3.5,
-        "Rear-shell"
-      ]
-    },
-    "Q20 Upper Lamp Bracket": {
+    "Q20 Printed Upper Saddle": {
       "min_gap_mm": 57.97,
       "pose": [
         8,
@@ -271,16 +242,6 @@
         "Face-shell"
       ]
     }
-  },
-  "head_tab_internal_min_gap": {
-    "min_gap_mm": 18.08,
-    "pose": [
-      8,
-      0,
-      7,
-      "Face-shell",
-      "Pitch bridge"
-    ]
   },
   "dynamic_collisions": []
 }

@@ -7,8 +7,8 @@ All files in this directory are **publicly shareable** STLs, DXFs, and print kit
 | Directory | Contents | Purpose |
 | :--- | :--- | :--- |
 | [`test-print-kit/`](test-print-kit/) | 13 colour-organized STLs (`70.1 g`, `4.38 h` on P1S) + [`Test-Print-Checklist.md`](test-print-kit/Test-Print-Checklist.md) | **Start here:** prove bearing seats (`688` + `16×22×4`), `1.75 mm` dowel sockets, head tabs, and 4-layer curved eyes before full prints |
-| [`q20-reinforcement/`](q20-reinforcement/) | 6 original Q20 Graphite STLs (`Q20-Rear-spine-1..3-Reinforced`, `Q20-Spine-Clamp`, `Q20-Service-Disconnect-Clip`, `Q20-Dock-Retainer-Clip`) | Mechanical retention, separated 12 V / aux cable loops, XT30 quick-disconnect holder, and Dock-to-Base locking bridges |
-| [`dxf/`](dxf/) | 4 laser-cut/sheet-metal DXFs + LED layout SVG | `1.5 mm` Al lamp spreader, `1.5 mm` opal diffuser, `4 mm` steel base anchor plate, and `3 mm` bent upper lamp bracket |
+| [`q20-reinforcement/`](q20-reinforcement/) | 7 original **100% 3D-printed** Q20 structural STLs (`Q20-Printed-Spine-1..3`, `Q20-Printed-Upper-Saddle`, `Q20-Printed-Ballast-Base-Front/Rear`, `Q20-Dock-Retainer-Clip`) | Flat-printed `20×38 mm` bolted box-spar spine, integral XT30 quick-disconnect & cable loops, heat-rated printed upper lamp saddle, and 2-piece weighted ballast base (zero `2020` extrusion!) |
+| [`dxf/`](dxf/) | 2 Q15 laser-cut lamp DXFs + LED layout SVG | `1.5 mm` Al lamp spreader & `1.5 mm` opal polycarbonate diffuser |
 | [`releases/Q19-Print.zip`](releases/Q19-Print.zip) | Complete public Q19 54-entry single-colour print archive (`84` printed pieces across `9` filament groups) | Full shared printable shell, canopy, dock, lamp, and neck mechanism set (no AMS required) |
 
 ## Licensing

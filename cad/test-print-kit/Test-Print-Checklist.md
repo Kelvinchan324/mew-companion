@@ -1,6 +1,6 @@
 # Q20 First Test-Print Kit & Ordered P1S Print Checklist
 
-**Goal:** Prove mechanical fits, bearing seats, 1.75 mm filament dowel tolerances, head alignment tabs, and the curved 4-layer eye stack on your **Bambu Lab P1S (0.4 mm nozzle, Textured PEI Plate)** using **only 70.1 g of filament (~4.4 hours total)** before committing 40+ hours to full shells and large rings.
+**Goal:** Prove mechanical fits, bearing seats, 1.75 mm filament dowel tolerances, head alignment tabs, and the curved 4-layer eye stack on your **Bambu Lab P1S (0.4 mm nozzle, Textured PEI Plate)** using **only 68.9 g of filament (~4.4 hours total)** before committing 40+ hours to full shells and large rings.
 
 > **Slicer verification note:** Every file in this kit (plus all four large Q19 parts) was actually sliced in **Bambu Studio (`Bambu Lab P1S 0.4 nozzle`)** with real G-code X/Y bounds verified against the `256 × 256 mm` bed and the `0..18 × 0..28 mm` front-left cutter exclusion zone.
 
@@ -10,11 +10,11 @@
 
 | Filament Group | Folder | Files | Total Sliced Mass | Total Sliced Time |
 | :--- | :--- | :---: | :---: | :---: |
-| **03-Graphite** | `Test-Print-Kit/03-Graphite/` | 7 | `48.9 g` | `157.8 min` (`2.63 h`) |
+| **03-Graphite** | `Test-Print-Kit/03-Graphite/` | 7 | `47.7 g` | `154.1 min` (`2.57 h`) |
 | **01-Pink** | `Test-Print-Kit/01-Pink/` | 3 | `14.7 g` | `55.8 min` (`0.93 h`) |
 | **02-White** | `Test-Print-Kit/02-White/` | 2 | `4.1 g` | `38.8 min` (`0.65 h`) |
 | **04-Ocean-blue** | `Test-Print-Kit/04-Ocean-blue/` | 1 | `2.4 g` | `11.1 min` (`0.19 h`) |
-| **Total Kit** | **4 colour spools** | **13 files** | **`70.1 g`** | **`262.9 min` (`4.38 h`)** |
+| **Total Kit** | **4 colour spools** | **13 files** | **`68.9 g`** | **`259.2 min` (`4.32 h`)** |
 
 ---
 
@@ -51,9 +51,9 @@ Print in strict phase order. Stop and tune XY hole compensation (`X-Y hole compe
 - [ ] **12. `02-White/Eye-Glint-Xminus.stl`** — `0.12 mm Fine`, **Normal (auto)**, **4 mm outer brim**, `0.5 g`, `2.1 min`.
   - **Physical check H:** Remove rear supports carefully, insert two `5 mm` filament guides through `Eye-Rim-Xminus` + `Eye-White-Xminus` into `Q20-Eye-Socket-Coupon-Xminus`, trim guides flush with the white surface, and dry-fit `Eye-Blue-Xminus` + `Eye-Glint-Xminus`. Check layer stepping and curvature seating.
 
-### Phase 5 — Q20 Metal Spine Clamp Sample (`03-Graphite`, Optional Before Metal Order)
-- [ ] **13. `03-Graphite/Q20-Spine-Clamp.stl`** — `0.20 mm Standard`, **Normal (auto)** (flat rear face down), **no brim**, `4.5 g`, `10.6 min`.
-  - **Physical check I:** Verify the `5.6 mm` anti-rotation key slides cleanly into a standard EU `2020` T-slot (`6 mm` nominal), M5 center bolt fits, and a 2-core 22 AWG lamp wire snaps cleanly into the left (`-X`) routing loop.
+### Phase 5 — Q20 M4 Nut-Pocket Sample (`03-Graphite`, Optional)
+- [ ] **13. `03-Graphite/Q20-Dock-Retainer-Clip.stl`** — `0.20 mm Standard`, **Normal (auto)** (flat rear face down), **no brim**, `3.3 g`, `6.9 min`.
+  - **Physical check I:** Verify M4 through-bolt clearance (`4.3 mm`) and captive M4 hex-nut pocket press-fit before printing the 3-piece bolted spine and 2-piece ballast base.
 
 ---
 

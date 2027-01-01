@@ -9,35 +9,32 @@
 
 ### 1.1 STL Mesh Hygiene
 - **Q19 inherited STLs (`60` entries):** `0` non-manifold edges, `0` degenerate faces, `0` non-adjacent self-intersections (`Docs/Historical-Mesh-checks.txt`).
-- **Q20 new/updated STLs (`10` files — `6` reinforcement parts + `4` test-print coupons):** All `10/10` passed reimport verification with `0` non-manifold edges, `0` degenerate faces, and `0` non-adjacent self-intersections (`Q20/q20_cad_audit.json`):
+- **Q20 new/updated STLs (`11` files — `7` 100% 3D-printed structural parts + `4` test-print coupons):** All `11/11` passed reimport verification with `0` non-manifold edges, `0` degenerate faces, and `0` non-adjacent self-intersections (`Q20/q20_cad_audit.json`):
 
-| Q20 STL File | Size (mm) | Volume (cm³) | Non-Manifold | Degenerate | Self-Int. |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| `Q20-Fit-Gauge-Coupon.stl` | `78.0 × 30.0 × 13.2` | `14.40` | `0` | `0` | `0` |
-| `Q20-Head-Tab-Test-Front.stl` | `17.82 × 16.0 × 28.0` | `2.27` | `0` | `0` | `0` |
-| `Q20-Head-Tab-Test-Rear.stl` | `18.10 × 15.55 × 28.0` | `2.07` | `0` | `0` | `0` |
-| `Q20-Eye-Socket-Coupon-Xminus.stl` | `52.0 × 39.58 × 70.0` | `10.40` | `0` | `0` | `0` |
-| `Q20-Rear-spine-1-Reinforced.stl` | `24.0 × 49.0 × 186.3` | `70.47` | `0` | `0` | `0` |
-| `Q20-Rear-spine-2-Reinforced.stl` | `24.0 × 18.0 × 188.1` | `60.61` | `0` | `0` | `0` |
-| `Q20-Rear-spine-3-Reinforced.stl` | `24.0 × 31.5 × 189.6` | `63.08` | `0` | `0` | `0` |
-| `Q20-Spine-Clamp.stl` | `66.0 × 8.8 × 18.0` | `6.20` | `0` | `0` | `0` |
-| `Q20-Service-Disconnect-Clip.stl` | `24.0 × 18.8 × 26.0` | `7.67` | `0` | `0` | `0` |
-| `Q20-Dock-Retainer-Clip.stl` | `32.0 × 16.0 × 8.0` | `3.88` | `0` | `0` | `0` |
+| Q20 STL File | Size (mm) | Volume (cm³) | P1S Sliced (Flat PETG 5w/40%) | Non-Manifold / Deg / Self-Int |
+| :--- | :---: | :---: | :---: | :---: |
+| `Q20-Fit-Gauge-Coupon.stl` | `78.0 × 30.0 × 13.2` | `14.40` | `9.1 g` · `19.3 min` (`0` OOB) | `0 / 0 / 0` |
+| `Q20-Head-Tab-Test-Front.stl` | `17.82 × 16.0 × 28.0` | `2.27` | `2.0 g` · `7.6 min` (`0` OOB) | `0 / 0 / 0` |
+| `Q20-Head-Tab-Test-Rear.stl` | `18.10 × 15.55 × 28.0` | `2.07` | `2.0 g` · `7.4 min` (`0` OOB) | `0 / 0 / 0` |
+| `Q20-Eye-Socket-Coupon-Xminus.stl` | `52.0 × 39.58 × 70.0` | `10.40` | `10.7 g` · `40.8 min` (`0` OOB) | `0 / 0 / 0` |
+| `Q20-Printed-Spine-1.stl` | `63.0 × 43.5 × 238.0` | `129.02` | `111.4 g` · `4.03 h` (**FLAT**, `0` warn) | `0 / 0 / 0` |
+| `Q20-Printed-Spine-2.stl` | `63.0 × 43.5 × 232.0` | `141.02` | `117.3 g` · `4.06 h` (**FLAT**, `0` warn) | `0 / 0 / 0` |
+| `Q20-Printed-Spine-3.stl` | `63.0 × 52.0 × 226.0` | `142.45` | `121.7 g` · `4.42 h` (**FLAT**, `0` warn) | `0 / 0 / 0` |
+| `Q20-Printed-Upper-Saddle.stl` | `92.0 × 73.9 × 36.2` | `43.63` | `44.6 g` · `2.00 h` (`0` warn) | `0 / 0 / 0` |
+| `Q20-Printed-Ballast-Base-Front.stl` | `248.0 × 154.1 × 14.0` | `281.93` | `146.2 g` · `4.20 h` (`0` warn) | `0 / 0 / 0` |
+| `Q20-Printed-Ballast-Base-Rear.stl` | `240.5 × 152.1 × 36.0` | `251.38` | `135.7 g` · `3.93 h` (`0` warn) | `0 / 0 / 0` |
+| `Q20-Dock-Retainer-Clip.stl` | `32.0 × 16.0 × 8.0` | `3.88` | `3.3 g` · `6.9 min` (`0` warn) | `0 / 0 / 0` |
 
-### 1.2 Static Reinforcement Interference Audit (19 Part Pairs)
-*(Note: An initial Q20 prototype of `Q20-Spine-Clamp` had `201–304` overlapping triangles with `Spine cloud 1–3` due to side-flank protrusion into the `25.2 mm` cloud slot. The clamp was redesigned strictly behind `Y = -170.5` with a `2020` T-slot anti-rotation key and re-verified below.)*
+### 1.2 Static Structural Interference Audit (12 Part Pairs — 100% 3D-Printed Spine)
 
 | Part A | Part B | Min Clearance (mm) | Overlapping Tris | Status |
 | :--- | :--- | :---: | :---: | :---: |
-| `Q20 2020 Spine Extrusion` | `Spine cloud 1 / 2 / 3` | `2.60` / `2.60` / `2.60` | `0` | PASS |
-| `Q20 2020 Spine Extrusion` | `Lab port` / `Lower bowl` | `7.09` / `31.11` | `0` | PASS |
-| `Q20 2020 Spine Extrusion` | `Upper band` / `Red canopy` | `25.18` / `25.13` | `0` | PASS |
-| `Q20 Steel Base Anchor Plate` | `Ball foot` / `Ball foot.001` | `81.34` / `81.34` | `0` | PASS (feet 100% exposed) |
-| `Q20 Steel Base Anchor Plate` | `Dock armor` / `Dock armor.003` | `28.33` / `24.03` | `0` | PASS |
-| `Q20 Upper Lamp Bracket` | `Red canopy` | `0.70` | `0` | PASS (tight — verify bend tolerance!) |
-| `Q20 Upper Lamp Bracket` | `Upper band` / `Lamp outer carrier` / `Diffuser` | `5.90` / `1.50` / `10.30` | `0` | PASS |
-| `Q20 Service Disconnect Clip` | `Spine cloud 3` | `6.01` | `0` | PASS |
-| `Q20 Spine Clamp 1 / 2 / 3` | `Spine cloud 1 / 2 / 3` | `4.66` / `4.64` / `4.68` | `0` | PASS |
+| `Q20 Printed Spine 1 / 2 / 3` | `Spine cloud 1 / 2 / 3` | `2.60` / `2.60` / `2.60` | `0` | PASS |
+| `Q20 Printed Spine 1` | `Lab port` | `6.56` | `0` | PASS |
+| `Q20 Printed Upper Saddle` | `Red canopy` | `1.70` | `0` | PASS |
+| `Q20 Printed Upper Saddle` | `Upper band` / `Lamp outer carrier` / `Diffuser` | `5.72` / `1.50` / `10.30` | `0` | PASS |
+| `Q20 Printed Ballast Base Front` | `Ball foot` / `Ball foot.001` | `81.34` / `81.34` | `0` | PASS (feet 100% exposed) |
+| `Q20 Printed Ballast Base Rear` | `Dock armor.003` / `Dock armor.004` | `22.60` / `22.60` | `0` | PASS |
 
 ### 1.3 3-Axis Digital Twin Kinematic Sweep (`125` Combined Poses)
 Swept `01 Pitch X ∈ [-8°, -4°, 0°, +4°, +8°]`, `02 Yaw Z ∈ [-25°, -12.5°, 0°, +12.5°, +25°]`, `03 Roll Y ∈ [-7°, -3.5°, 0°, +3.5°, +7°]` with the **Q19 pin-tabbed `Face-shell` & `Rear-shell`** and **full Q20 reinforcement hardware** installed:
@@ -74,8 +71,8 @@ All four large Q19 parts, the entire 13-part Q20 First Test-Print Kit, and all 6
 
 | Domain | Method | Result | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **Cantilever Spine Stiffness** | Euler-Bernoulli beam (`L = 622 mm`, `arm = 163.4 mm`, `E = 69 GPa`, `I_2020 = 6800 mm⁴`) | Nominal (`0.65 kg`): **`0.43 mm`** tip deflection vs `37.9 mm` unreinforced PLA (**88× stiffer**). Design (`1.0 kg`): **`0.66 mm`**, `2.36 MPa` stress (**`61.5×` yield SF** vs `145 MPa`). | Eliminates plastic creep/snap risk along the vertical column; joint stiffness now depends on upper bracket bend accuracy and base gusset bolt torque. |
-| **Anti-Tip Stability** | Static CoM shift with `4 mm` steel base plate (`1.63 kg` @ `Z = -248`) + `2020` (`0.30 kg`) | Est. total mass `2.65 -> 4.58 kg`; CoM height drops **`~300 -> 194.8 mm`**; static tipping angles **`29.8°` front / `39.2°` rear / `34.7°–43.2°` lateral**. | Exceeds typical 10°–15° desk-lamp stability criteria by > 2× (pending physical weigh-in and tilt test). |
+| **Cantilever Spine Stiffness (100% 3D-Printed)** | Euler-Bernoulli beam (`L = 622 mm`, `arm = 163.4 mm`, `20×38 mm` box-spar `I = 91,095 mm⁴` = `62.5×` Q19, printed **flat on bed**) | Nominal (`0.65 kg`): **`0.38 mm`** in PETG-CF (`99×` stiffer) or **`1.01 mm`** in PETG (`38×` stiffer) vs `37.9 mm` Q19. Design (`1.0 kg`): `0.59–1.55 mm`, `0.33 MPa` stress. | Eliminates `2020` metal extrusion while preserving high stiffness; **mandatory 72-hour weighted creep test** required because polymers creep under sustained load! |
+| **Anti-Tip Stability** | Static CoM shift with 2-piece printed ballast base filled to `1.63 kg` (`282 g` PETG + `1.35 kg` wheel weights/coins) | Est. total mass `4.63 kg`; CoM height drops **`~300 -> 197.6 mm`**; static tipping angles **`26.5°` front / `38.4°` rear / `32.1°–42.8°` lateral**. | Exceeds 10°–15° desk-lamp stability criteria by > 2× with zero metal fabrication (pending physical tilt test). |
 | **Head Pitch Torque Budget** | Real sliced head mass (`513 g` incl. 2× servos, 3× bearings, eyes, shells) @ `53 mm` CoM height | Balanced at `±8°`: **`0.38 kg·cm`**; with `15 mm` forward CoM offset: **`1.15 kg·cm`** vs HD-1910 **`3.0 / 3.7 kg·cm`** rated continuous (`12 / 15 kg·cm` stall). | Adequate analytical margin **only if** bearing friction is low and shells are balanced; real print weight & friction must be bench-measured. |
 | **Companion Software** | `py -3 test_mew.py` & `py -3 mew.py` in `Factory20/Companion/` | **`8/8` unit tests OK (`0.081 s`)**; `demo-q20.jsonl` (`11` transitions); `calibration.example.json` confirmed `bench_verified: false`. | Hardware-free logic verified; powered servo output remains strictly disabled. |
 
@@ -101,5 +98,5 @@ All four large Q19 parts, the entire 13-part Q20 First Test-Print Kit, and all 6
 | **B2** | **HD-1910 AMP 2.0 cable-exit clearance:** Servo CAD blocks (`34 × 20 × 23`) omit the 3-pin AMP 2.0 plug + cable bend radius (`02 HD1910` has only `4.60 mm` clearance to `Mew roll cradle`). | **HIGH** | Verify exact HD-1910-C001 cable exit face/connector depth on vendor drawing or 1 sample unit before printing final `Mew roll cradle`. |
 | **B3** | **VL53L5CX populated board depth & cable exit:** CAD pocket (`16.4 × 10.4`) uses a `1.2 mm` bare-PCB proxy; real populated breakout + JST-SH/headers needs `4–6 mm` rear clearance. | **MEDIUM** | Confirm tabless `15.8 × 10 mm` V2 module drawing and connector orientation before ordering. |
 | **B4** | **IMX219 CSI FFC orientation & Radxa 22-pin bend:** Radxa ZERO 3W uses 22-pin 0.5 mm CSI vs Camera v2 15-pin 1.0 mm; bottom FFC bend inside `Button bezel` is unverified. | **MEDIUM** | Confirm 22-to-15 pin adapter pinout/contact side and bench-test preview on Radxa ZERO 3W. |
-| **B5** | **Upper bracket bend clearance (`0.70 mm` to canopy):** `Q20 Upper Lamp Bracket` clears `Red canopy` by `0.70 mm` through the spine notch; press-brake bend tolerance (`±0.5 mm`) could cause light contact. | **LOW–MEDIUM** | Confirm shop bend radius/deduction (`R2` inside) or file `0.5 mm` relief on the rear canopy notch during dry-fit. |
+| **B5** | **Long-term polymer creep on 3D-printed cantilever spine:** Even with `0.33 MPa` low bending stress, basic PLA creeps over months near a warm lamp. | **MEDIUM** | Print `Q20-Printed-Spine-1..3` & `Q20-Printed-Upper-Saddle` **flat on the P1S bed** in **PETG-CF, PETG, or ASA** (`5 walls, 40% gyroid`), run a **72-hour 1.0 kg hang creep test**, and keep a secondary safety tether attached. |
 | **B6** | **Head shell service latch:** Q19/Q20 head uses two locating tabs + pins (`0.45 mm` seam) with no final snap/screw service latch yet. | **LOW** | Keep shells temporarily taped/clipped during bench testing; add magnetic or concealed M2.5 closure only after internal cable routing is finalized. |

@@ -27,7 +27,7 @@
 | **3-DOF Neck Actuation** | `3×` Feetech `HD-1910-C001` dual-axis TTL bus servos (`01 Pitch X` ±8° · `02 Yaw Z` ±25° · `03 Roll Y` ±7°), `1× 688-ZZ` (`8×16×5`) + `3× 16×22×4` thin-section bearings |
 | **Compute & Fixed Sensing** | Radxa ZERO 3W (`2 GB`) + Microduck Robot HAT (Feetech revision, **Hold pending drawing**) · fixed lower-ball `IMX219` CSI camera (`25×24 mm`) · `VL53L5CX` 8×8 ToF sensor (`±23°` unobstructed) |
 | **Overhead Canopy Lamp** | `23×` `35.71 mm` `12 V` 4000 K COB LED segments (`6.57 W` / `0.55 A`) on a `1.5 mm` aluminium spreader + `1.5 mm` opal polycarbonate diffuser, electrically isolated on an external dimmer/supply |
-| **Q20 Structural Backbone** | Continuous `2020` Al T-slot extrusion (`622 mm`) + `4 mm` steel base anchor & anti-tip ballast plate (`~1.63 kg`) + `3 mm` bent upper quick-detach bracket + XT30 12 V service disconnect (**88× stiffer** than plastic spine) |
+| **Q20 100% 3D-Printed Backbone** | 3-piece deep ribbed box-spar spine (`20 × 38 mm`, `I = 91,095 mm⁴` — **62.5×** Q19 section stiffness, printed **flat on the P1S bed** in PETG / PETG-CF with `32 mm` bolted M4 lap joints) + 2-piece printed ballast base + heat-rated printed upper quick-detach saddle + integral XT30 disconnect (**38×–99× stiffer** than Q19, **zero 2020 extrusion or metal cutting**) |
 | **Printing Strategy (No AMS)** | Single-colour filament groups (`9` spools; `54` shared Q19 STLs + `6` new Q20 reinforcement STLs; `13`-part `70.1 g` First Test-Print Kit ready for Bambu Lab P1S) |
 | **Bench Readiness Status** | **Digital & slicer checks complete; hardware purchase & powered motion HELD** pending physical test-print fit check and vendor drawing confirmation ([see Blockers](#verification-status--active-blockers)) |
 
@@ -35,10 +35,10 @@
 
 ## Visual Gallery — Full-Device Tracking, Structure & Print Prep
 
-| Q20 Full-Device User Capture & 3-DOF Tracking | Q20 Independent Metal Spine (Public View) | Q20 First Test-Print Kit (`13` Parts · `70.1 g`) |
+| Q20 Full-Device User Capture & 3-DOF Tracking | Q20 100% 3D-Printed Box-Spar Spine | Q20 First Test-Print Kit (`13` Parts · `68.9 g`) |
 | :---: | :---: | :---: |
-| <a href="https://kelvinchan324.github.io/mew-companion/"><img src="assets/images/System-Q20-Tracking.png" width="270" alt="Full Mew Companion device capturing a moving user via its fixed lower-ball IMX219 camera and dock ToF sensor and turning its 3-axis head" /></a> | <img src="assets/images/Q20-Reinforcement-Public.png" width="270" alt="Q20 continuous 2020 aluminium spine, 4 mm steel base plate, clamps, XT30 clip, and upper lamp bracket" /> | <img src="assets/images/Q20-Test-Print-Kit.png" width="270" alt="Q20 13-part colour-organized First Test-Print Kit for Bambu Lab P1S" /> |
-| **Interactive on [GitHub Pages](https://kelvinchan324.github.io/mew-companion/):** Fixed lower-ball IMX219 camera cone + dock ToF cone track the moving user → 3-axis head follows, tilts & nods back (`System-Q20.glb`) | Continuous `2020` extrusion, `4 mm` steel ballast plate, `3×` clamps with separated cable loops, XT30 disconnect, and `3 mm` quick-detach canopy bracket *(private meshes hidden)* | Tolerance gauge coupon, pitch rig, yaw/roll carrier, head-tab seam coupons, curved eye-socket patch, 4-layer eye stack & spine clamp (`4.38 h` total) |
+| <a href="https://kelvinchan324.github.io/mew-companion/"><img src="assets/images/System-Q20-Tracking.png" width="270" alt="Full Mew Companion device capturing a moving user via its fixed lower-ball IMX219 camera and dock ToF sensor and turning its 3-axis head" /></a> | <img src="assets/images/Q20-Reinforcement-Public.png" width="270" alt="Q20 100% 3D-printed 3-piece deep box-spar spine, 2-piece ballast base, M4 lap joints, integral XT30 pocket, and printed upper lamp saddle" /> | <img src="assets/images/Q20-Test-Print-Kit.png" width="270" alt="Q20 13-part colour-organized First Test-Print Kit for Bambu Lab P1S" /> |
+| **Interactive on [GitHub Pages](https://kelvinchan324.github.io/mew-companion/):** Fixed lower-ball IMX219 camera cone + dock ToF cone track the moving user → 3-axis head follows, tilts & nods back (`System-Q20.glb`) | 100% 3D-printed `20 × 38 mm` deep box-spar spine (`3` flat-printed bolted sections), 2-piece weighted ballast base, integral separated cable loops & XT30 pocket, and heat-rated printed quick-detach saddle *(zero metal extrusion)* | Tolerance gauge coupon, pitch rig, yaw/roll carrier, head-tab seam coupons, curved eye-socket patch, 4-layer eye stack & dock retainer clip (`4.32 h` total) |
 
 | Q18 Mechanical Dock & Exposed Feet | Q13 Three-Axis Head Drive | Q13 Removable Pitch Bridge & `688` Bearing |
 | :---: | :---: | :---: |
@@ -50,7 +50,7 @@
 ## System Architecture & Mechanical Load Path
 
 ### Electrical Isolation & Sensing Architecture
-The **12 V canopy lamp circuit** and the **5 V / 7.4 V robot control bus** are strictly separated physically and electrically down opposite channels of the rear `2020` spine.
+The **12 V canopy lamp circuit** and the **5 V / 7.4 V robot control bus** are strictly separated physically and electrically down opposite channels of the 3D-printed rear box-spar spine.
 
 ```mermaid
 flowchart LR
@@ -77,16 +77,16 @@ flowchart LR
 ```
 
 ### Mechanical Load Path vs. 3-Axis Kinematic Chain
-Overhead lamp loads travel **100% metal-to-metal** from the canopy spreader to the weighted steel base — zero load passes through glued PLA seams or `1.75 mm` registration pins.
+Overhead lamp loads travel through **bolted, flat-printed PETG / PETG-CF structural sections** (`5 walls, 40% gyroid` so continuous filament strands carry bending tension) — zero load relies on glued butt joints or `1.75 mm` registration pins.
 
 ```mermaid
 flowchart TB
-    subgraph LOAD["Q20 Metal Structural Load Path (0.43 mm nominal tip deflection)"]
+    subgraph LOAD["Q20 100% 3D-Printed Structural Load Path (0.38–1.01 mm nominal deflection)"]
         direction TB
-        SPREAD["1.5 mm Al Lamp Spreader\n+ Pink Canopy (~0.65 kg nom)"] -->|"4× M3 + nylon washers"| UBR["3 mm Bent Upper Bracket\n(Safety-tether eye)"]
-        UBR -->|"2× M5 Quick-Detach\n(30 s removal)"| E2020["2020 Al T-Slot Extrusion\n(20 × 20 × 622 mm)"]
-        E2020 -->|"2× Cast L-Gussets + M5"| STEEL["4 mm Steel Base Anchor Plate\n(~1.63 kg · CoM = 194.8 mm)"]
-        STEEL -->|"6× Ø20 mm Silicone Pads"| DESK["Desk Surface\n(29.8°–43.2° Static Tip Margin)"]
+        SPREAD["1.5 mm Al Lamp Spreader\n+ Pink Canopy (~0.65 kg nom)"] -->|"4× M3 + nylon washers"| UBR["Printed Upper Quick-Detach Saddle\n(Heat-rated PETG/ASA + tether eye)"]
+        UBR -->|"4× M4 Quick-Detach\n(30 s removal)"| SP3["3-Piece Printed Box-Spar Spine\n(20 × 38 mm · 32 mm M4 Lap Joints\nPrinted FLAT on P1S Bed)"]
+        SP3 -->|"Gusseted Socket + 2× M4"| BASE["2-Piece Printed Ballast Base\n(Filled to ~1.63 kg · CoM = 197.6 mm)"]
+        BASE -->|"6× Ø20 mm Silicone Pads"| DESK["Desk Surface\n(26.5°–42.8° Static Tip Margin)"]
     end
 
     subgraph KIN["3-DOF Head Kinematic Chain (125 Poses · 0 Collisions)"]
@@ -121,8 +121,8 @@ mew-companion/
 ├── cad/
 │   ├── README.md                     # Public CAD overview & license split
 │   ├── test-print-kit/               # ★ START HERE: 13-part P1S kit (70.1 g, 4.38 h) + checklist
-│   ├── q20-reinforcement/            # 6 original Q20 printable spine/clamp/clip/retainer STLs
-│   ├── dxf/                          # Laser-cut & sheet-metal DXFs (Q15 lamp + Q20 metal spine)
+│   ├── q20-reinforcement/            # 7 original 100% 3D-printed Q20 spine, saddle, ballast & retainer STLs
+│   ├── dxf/                          # Laser-cut Q15 lamp spreader/diffuser DXFs + LED layout SVG
 │   └── releases/                     # Public Q19-Print.zip (54 shared STLs, no AMS required)
 │
 ├── docs/
@@ -156,8 +156,8 @@ Before buying electronics or printing 40+ hours of shells, print the colour-orga
 | **2** | `03-Graphite` | `Pitch bridge`, `08 neck_pitch`, `Mew pitch pedestal`, `09 yaw_roll_motion FT` | `0.20 mm` · Tree (auto) | `31.3 g` | `88.1 min` | Unpowered pitch joint & bearing seat dry-fit |
 | **3** | `01-Pink` | `Q20-Head-Tab-Test-Front` + `Rear` | `0.20 mm` · Tree (auto) | `4.0 g` | `15.0 min` | `0.45 mm` head seam & `2.15 mm` pin slip fit (saves 15.5 h!) |
 | **4** | `Pink` / `Graphite` / `White` / `Blue` | `Q20-Eye-Socket-Coupon-Xminus` + full 4-layer `Xminus` eye stack | `0.12 mm Fine` · **Normal (auto)** | `21.2 g` | `129.9 min` | Curved eye curvature & `5 mm` guide fit (`0` overhang warnings) |
-| **5** | `03-Graphite` | `Q20-Spine-Clamp.stl` *(optional)* | `0.20 mm` · Normal (auto) | `4.5 g` | `10.6 min` | `2020` T-slot key, M5 bolt & separated cable loops |
-| **Total** | **4 spools (No AMS)** | **13 STLs** | **Verified P1S G-code** | **`70.1 g`** | **`4.38 h`** | **Zero bed-exclusion or out-of-bed extrusions** |
+| **5** | `03-Graphite` | `Q20-Dock-Retainer-Clip.stl` *(optional)* | `0.20 mm` · No support | `3.3 g` | `6.9 min` | M4 captive hex-nut pocket & clearance bore fit check |
+| **Total** | **4 spools (No AMS)** | **13 STLs** | **Verified P1S G-code** | **`68.9 g`** | **`4.32 h`** | **Zero bed-exclusion or out-of-bed extrusions** |
 
 ### Large-Part Bambu Lab P1S Brim Rules (G-Code Verified)
 
@@ -177,18 +177,18 @@ Before buying electronics or printing 40+ hours of shells, print the colour-orga
 ### Completed Digital, Slicer & Analytical Checks
 | Verification Layer | Scope | Result | Evidence |
 | :--- | :--- | :--- | :--- |
-| **STL Mesh Hygiene** | `60` Q19 STLs + `10` new Q20 STLs (`70` total) | `0` non-manifold, `0` degenerate, `0` self-intersections | [`mesh-checks-q19.txt`](docs/logs/mesh-checks-q19.txt) · [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
-| **Static Interference** | `19` Q20 metal spine / base plate / clamp / canopy pairs | `0` overlapping triangles (`81.34 mm` clear of pink feet) | [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
-| **3-Axis Kinematic Sweep** | `125` combined poses (`±25°` yaw, `±8°` pitch, `±7°` roll) | **`0` dynamic collisions** (`3.03 mm` min torso gap; `18.08 mm` tab gap) | [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
-| **Real P1S G-Code Slicing** | `4` large rings + `13`-part test kit + `6` Q20 STLs | `0` exclusion hits; brim OOB & eye support fixes verified | [`q20-p1s-slice-results.json`](docs/logs/q20-p1s-slice-results.json) |
-| **Beam & Anti-Tip Analysis** | `2020` Al spine + `1.63 kg` steel plate + `513 g` head | `0.43 mm` nominal deflection (`88×` stiffer); `29.8°–43.2°` tip margin | [`q20-engineering-calcs.json`](docs/logs/q20-engineering-calcs.json) |
+| **STL Mesh Hygiene** | `60` Q19 STLs + `11` new Q20 STLs (`71` total) | `0` non-manifold, `0` degenerate, `0` self-intersections | [`mesh-checks-q19.txt`](docs/logs/mesh-checks-q19.txt) · [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
+| **Static Interference** | `12` Q20 3D-printed spine / saddle / ballast / canopy pairs | `0` overlapping triangles (`81.34 mm` clear of pink feet; `1.70 mm` canopy) | [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
+| **3-Axis Kinematic Sweep** | `125` combined poses (`±25°` yaw, `±8°` pitch, `±7°` roll) | **`0` dynamic collisions** (`3.03 mm` min torso gap; `36.9 mm` spine gap) | [`q20-cad-audit.json`](docs/logs/q20-cad-audit.json) |
+| **Real P1S G-Code Slicing** | `4` large rings + `13`-part test kit + `7` flat-bed Q20 STLs | `0` exclusion hits; `7/7` flat-bed spine/base STLs pass with `0` warnings | [`q20-p1s-slice-results.json`](docs/logs/q20-p1s-slice-results.json) |
+| **Beam & Anti-Tip Analysis** | `20×38 mm` flat-printed box-spar + `1.63 kg` filled ballast base | `0.38 mm` (PETG-CF) / `1.01 mm` (PETG) deflection (**38×–99×** stiffer); `26.5°–42.8°` tip margin | [`q20-engineering-calcs.json`](docs/logs/q20-engineering-calcs.json) |
 | **Companion Unit Tests** | `8` hardware-free tests (`mew.py` + `drive.py`) | **`8/8` OK (`0.081 s`)**, `bench_verified: false` (motors OFF) | [`docs/logs/tests.txt`](docs/logs/tests.txt) |
 
 ### Active Blockers & Mandatory Bench Tests (Do Not Order Hardware or Power Servos Yet)
 - [ ] **B1 — Microduck Robot HAT drawing & bottom clearance (`HIGH`):** Only `3.3 mm` clearance exists below modelled bus connectors to the `Lab port` bottom (`Z = -236`). Confirm Feetech AMP 2.0 revision (not Dynamixel), mated GPIO height (`12.2 mm`), and 5 V buck capability.
 - [ ] **B2 — HD-1910 AMP 2.0 cable-exit clearance (`HIGH`):** Servo CAD blocks omit the 3-pin AMP 2.0 plug/bend radius (`02 HD1910` sits `4.60 mm` from `Mew roll cradle`).
 - [ ] **B3 — VL53L5CX populated depth & IMX219 FFC (`MEDIUM`):** Verify tabless `15.8 × 10 mm` module thickness with JST-SH/headers (`4–6 mm`) and 22-pin to 15-pin CSI FFC contact orientation.
-- [ ] **B4 — Upper bracket canopy margin (`LOW–MEDIUM`):** `0.70 mm` clearance through rear canopy notch — verify sheet-metal press-brake bend deduction (`R2`).
+- [ ] **B4 — Polymer creep under sustained cantilever load (`MEDIUM`):** Print `Q20-Printed-Spine-1..3` **flat on the P1S bed** in **PETG-CF, PETG, or ASA** (`5 walls, 40% gyroid` — never upright basic PLA) and pass a **72-hour weighted hang creep test** + **60-min lamp thermal soak** before permanent overhead use.
 - [ ] **Physical bench gates required:** Test-print caliper check → unpowered neck friction & cable travel → real head mass & holding torque → out-of-enclosure Radxa/camera/ToF bring-up → 60-min 12 V lamp thermal soak & camera banding check → desk anti-tip test → physical DC cutoff verification before any powered servo motion.
 
 ---
@@ -206,7 +206,7 @@ Before buying electronics or printing 40+ hours of shells, print the colour-orga
 | **Hold (Blocker)** | `1` | Assembled Microduck Robot HAT (Feetech revision) | Confirm Feetech TTL bus, GPIO stack height, 5 V buck, and bottom connector clearance |
 | **Hold** | `1` + `1` | `IMX219` Camera v2 + `VL53L5CX` (`VL53L5X V2`) ToF | `25×24 mm` fixed-focus camera (22-to-15 FFC) + tabless `15.8×10 mm` ToF |
 | **Hold** | `1 set` | `12 V` 4000 K COB strip (`336 LED/m`, 8 mm) + sheets + dimmer | `35.71 mm` cut (`6.57 W`), `1.5 mm` Al & opal PC DXFs, dimmer PWM `≥ 2 kHz`, isolated `12 V` supply |
-| **Hold (Q20)** | `1 set` | `2020` Al extrusion (`622 mm`) + `4 mm` steel plate + `3 mm` upper bracket | Plus `2×` cast corner gussets, M5/M4/M3 hardware, XT30 quick-disconnect, silicone pads & safety tether |
+| **Hold (Q20)** | `1 set` | **100% 3D-printed spine & ballast hardware:** `M4` lap/socket/base bolts & hex nuts, `4× M3×10` + nylocs + nylon washers, `~1.35 kg` stick-on wheel weights/coins/washers (ballast fill), XT30 disconnect, silicone pads & safety tether | Zero `2020` extrusion or laser-cut steel required — print spine & saddle flat in PETG / PETG-CF / ASA (`680 g` total filament) |
 
 Full status-tagged CSV: [`bom/Purchases.csv`](bom/Purchases.csv) · Detailed supplier audit: [`docs/Hardware-BOM-Audit.md`](docs/Hardware-BOM-Audit.md).
 
@@ -215,7 +215,7 @@ Full status-tagged CSV: [`bom/Purchases.csv`](bom/Purchases.csv) · Detailed sup
 <details>
 <summary><strong>Chronological revision summary (Q1 – Q20)</strong></summary>
 
-- **Q20 (1 Jan 2027):** Real Bambu Studio P1S G-code bed/brim audit, 13-part `70.1 g` First Test-Print Kit + 4 calibration coupons, continuous `2020` Al spine + `4 mm` steel anti-tip base + `3 mm` upper quick-detach bracket + XT30 12 V service disconnect, supplier BOM audit, `125`-pose `0`-collision sweep, and reorganized repository.
+- **Q20 (1 Jan 2027):** Full-device user-capture & head-tracking 3D simulation (`System-Q20.glb` with original sculpted public body/cloud/base), real Bambu Studio P1S G-code bed/brim audit, 13-part `68.9 g` First Test-Print Kit + 4 calibration coupons, **100% 3D-printed** flat-bed `20×38 mm` bolted box-spar spine + 2-piece weighted ballast base + heat-rated printed upper quick-detach saddle + integral XT30 12 V service disconnect (zero 2020 extrusion), supplier BOM audit, `125`-pose `0`-collision sweep, and reorganized repository.
 - **Q19 (1 Jan 2027):** `60` STLs organized into `9` single-colour filament groups (no AMS), `1.75 mm` dowel sockets (`Alignment.csv`), internal head locating tabs, curved 4-layer eye STLs, and live 10-second `Head-Q19.glb` / `Neck-Q19.glb` GitHub Pages viewer.
 - **Q18 (1 Jan 2027):** Four-part interlocking mechanical dock surround (`383.9 × 366.6 mm`), 8 removable armor panels, and zero added ToF obstruction through `±23°`.
 - **Q17 (1 Jan 2027):** Reshaped and lifted lower Poké Ball feet and coral paw pads so feet stay fully exposed above the dark lab enclosure.
@@ -241,4 +241,4 @@ Complete build log: [`PROGRESS.md`](PROGRESS.md).
 ---
 
 ### Safety Notice
-Live sensing, physical fit, structural deflection, thermal stability, anti-tip performance, and powered servo motion remain **untested on hardware**. Sampled CAD sweeps and the 10-second web GLB simulation are geometric visualizations, not validated operating limits. Keep the overhead canopy bench-supported until the continuous metal spine, mechanical retention, safety tether, and weighted anti-tip base are physically tested. Keep the `12 V` lamp circuit electrically isolated from the robot rail, install a physical servo power cutoff, and keep powered actuation disabled (`bench_verified: false`) until mechanical fit, calibration, and electrical safety are verified.
+Live sensing, physical fit, structural deflection, thermal stability, anti-tip performance, and powered servo motion remain **untested on hardware**. Sampled CAD sweeps and the 10-second web GLB simulation are geometric visualizations, not validated operating limits. Keep the overhead canopy bench-supported until the flat-printed PETG/PETG-CF box-spar spine, bolted lap joints, safety tether, 72-hour creep test, and weighted ballast base are physically tested. Keep the `12 V` lamp circuit electrically isolated from the robot rail, install a physical servo power cutoff, and keep powered actuation disabled (`bench_verified: false`) until mechanical fit, calibration, and electrical safety are verified.

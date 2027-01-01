@@ -11,4 +11,4 @@
 10,Phase 4 · Representative Eye Stack,02-White,Eye-White-Xminus.stl,1,0.12mm Fine,Normal (auto),4 mm outer,3.6,36.7,Curved white sclera layer (1.2 mm thick) over rim via 5 mm filament guides
 11,Phase 4 · Representative Eye Stack,04-Ocean-blue,Eye-Blue-Xminus.stl,1,0.12mm Fine,Normal (auto) — NOT tree,4 mm outer,2.4,11.1,Curved blue iris layer (normal support eliminates Bambu Studio overhang warning)
 12,Phase 4 · Representative Eye Stack,02-White,Eye-Glint-Xminus.stl,1,0.12mm Fine,Normal (auto) — NOT tree,4 mm outer,0.5,2.1,Upper-inside white glint layer (normal support eliminates overhang warning)
-13,Phase 5 · Q20 Spine Clamp Sample (Optional),03-Graphite,Q20-Spine-Clamp.stl,1,0.20mm Standard,Normal (auto),No brim,4.5,10.6,"Dry-fit 2020 T-slot locating key, M5 bolt hole, and side 12 V cable routing loops"
+13,Phase 5 · Q20 M4 Nut-Pocket Sample (Optional),03-Graphite,Q20-Dock-Retainer-Clip.stl,1,0.20mm Standard,Normal (auto),No brim,3.3,6.9,"Verify M4 bolt clearance and captive hex-nut pocket before printing bolted spine/base"
