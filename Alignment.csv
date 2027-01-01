@@ -1,0 +1,37 @@
+﻿Pair,Axis,X mm,Y mm,Z mm,Cut length mm
+Rear spine1 to 2,Z,-5.75,-137.959,2.3,8
+Rear spine1 to 2,Z,10.354,-146.705,2.3,8
+Rear spine2 to 3,Z,-8.494,-146.858,190.4,8
+Rear spine2 to 3,Z,7.773,-149.257,190.4,8
+Upper band1 to 2,Y,-125.911,1.73,353.541,8
+Upper band3 to 4,Y,125.645,1.73,353.508,8
+Upper band1 to 3,X,0.28,-126.554,351.138,8
+Upper band2 to 4,X,0.28,125.91,354.632,8
+Pink canopy1 to 2,Y,-70.274,1.73,463.561,8
+Pink canopy1 to 2,Y,-126.045,1.73,375.049,8
+Pink canopy3 to 4,Y,106.072,1.73,427.8,8
+Pink canopy3 to 4,Y,10.028,1.73,484.223,8
+Pink canopy1 to 3,X,0.28,-120.004,399.561,8
+Pink canopy1 to 3,X,0.28,-37.726,479.116,8
+Pink canopy2 to 4,X,0.28,109.604,421.852,8
+Pink canopy2 to 4,X,0.28,74.506,460.352,8
+Lab port1 to 2,Y,-78.661,1.73,-206.217,8
+Lab port1 to 2,Y,-84.509,1.73,-222.012,8
+Lab port3 to 4,Y,114.532,1.73,-189.295,8
+Lab port3 to 4,Y,108.736,1.73,-205.914,8
+Lab port1 to 3,X,0.28,-72.859,-187.907,8
+Lab port1 to 3,X,0.28,-109.372,-216.842,8
+Lab port2 to 4,X,0.28,61.61,-191.147,8
+Lab port2 to 4,X,0.28,126.718,-196.314,8
+Spine cloud 1 to Spine cloud 2,Z,89.743,-155.181,36.125,8
+Spine cloud 1 to Spine cloud 2,Z,54.988,-135.749,36.125,8
+Spine cloud 1 to Spine cloud 2,Z,-18.674,-150.056,36.125,8
+Spine cloud 2 to Spine cloud 3,Z,41.994,-136.465,191.125,8
+Spine cloud 2 to Spine cloud 3,Z,25.303,-137.265,191.125,8
+Spine cloud 2 to Spine cloud 3,Z,-15.11,-132.037,191.125,8
+Head tabs,Y,-91,-34.225,200,8
+Head tabs,Y,91,-34.225,200,8
+Face through rim and white,Y,-47,71.406,201,5
+Face through rim and white,Y,-47,66.547,222,5
+Face through rim and white,Y,47,71.393,201,5
+Face through rim and white,Y,47,66.541,222,5

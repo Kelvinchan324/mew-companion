@@ -1,0 +1,47 @@
+﻿System,Order status,Qty,Part or kit,CAD fit and purchase conditions (mm),Reference
+Audio,Conditional,1,Compatible microphone and lead,Use populated onboard microphone if available. If absent use external USB mic with compatible adapter. No dedicated acoustic port yet.,
+Electronics,Conditional,1,2 x 20 GPIO header,Only if missing. Confirm orientation and mating stack height.,
+Electronics,Confirm drawing,1,Camera v2 IMX219 MIPI CSI,"25 x 24 x 1.2 PCB, 21 x 12.5 pattern, 2.24 holes, 16.4 button opening, 11.6 lens proxy. Do not assume M12 holder clears.",https://docs.radxa.com/en/zero/zero3/accessories/camera
+Electronics,Confirm drawing,1,VL53L5CX ToF module,"VL53L5X V2 with VL53L5CX silicon. 15.8 x 10 outline, 1.2 proxy thickness. Pocket 16.4 x 10.4. Check tabs, cover and cable.",https://github.com/fanhao375/microduck-replica/blob/master/docs/%E7%94%B5%E6%8E%A7%E9%87%87%E8%B4%AD%E6%B8%85%E5%8D%95.md
+Electronics,Confirm header,1,"Radxa ZERO 3W, 2 GB, no eMMC","65 x 30 x 1.6 board, holes 58 x 23, nominal 2.8 bores. Check plug access and CSI bend.",https://github.com/fanhao375/microduck-replica/blob/master/docs/%E7%94%B5%E6%8E%A7%E9%87%87%E8%B4%AD%E6%B8%85%E5%8D%95.md
+Electronics,Confirm pinout,1,ToF cable,"JST SH 1.0 4-pin at reference HAT. Verify actual board, supply and module end.",https://github.com/fanhao375/microduck-replica/blob/master/docs/%E7%94%B5%E6%8E%A7%E9%87%87%E8%B4%AD%E6%B8%85%E5%8D%95.md
+Electronics,Hold,1,Assembled Microduck Robot HAT,"65 x 30 x 1.4 proxy. Verify Feetech-compatible populated HAT revision, audio, header, power and bus plugs. Do not assume three usable ports.",https://github.com/fanhao375/microduck-replica/blob/master/BOM.md
+Electronics,Hold,1 set,Robot supply,"External regulated robot DC supply, matched to servo revision and HAT. Determine combined peak current first.",https://github.com/fanhao375/microduck-replica/blob/master/docs/%E7%94%B5%E6%8E%A7%E9%87%87%E8%B4%AD%E6%B8%85%E5%8D%95.md
+Electronics,Hold,1 set,Servo bus harness and distribution,Three servo drops. Match actual pin order and voltage. Use a compatible powered bus interface if HAT lacks one.,https://github.com/fanhao375/microduck-replica/blob/master/docs/%E7%94%B5%E6%8E%A7%E9%87%87%E8%B4%AD%E6%B8%85%E5%8D%95.md
+Electronics,Hold,4,"M2.5 through spacers, OD 5.2",Model has 12.2 clear between boards and 13.7 centre distance. Verify installed GPIO header before ordering spacers.,https://github.com/fanhao375/microduck-replica/blob/master/docs/%E7%94%B5%E6%8E%A7%E9%87%87%E8%B4%AD%E6%B8%85%E5%8D%95.md
+Electronics,Hold,4 sets,"M2.5 stack screws, insulating washers and nuts",Nominal through stack 23.2 including tray. Check screw protrusion and tray access after header selection.,
+Electronics,Measure,1,Camera ribbon for ZERO 3W,"ZERO 3 host 22-pin 0.5 pitch. Match camera end, orientation and pinout. Trial 250 to 300 mm route.",https://docs.radxa.com/en/zero/zero3/accessories/camera
+Electronics,Optional,1,Mini speaker and lead,No internal speaker mount or grille. Use external audio or design after matching impedance and amplifier.,https://github.com/fanhao375/microduck-replica/blob/master/BOM.md
+Electronics,Standard,1,64 GB microSD card,Use with no-eMMC version. Verify card insertion before closing.,https://github.com/fanhao375/microduck-replica/blob/master/docs/%E7%94%B5%E6%8E%A7%E9%87%87%E8%B4%AD%E6%B8%85%E5%8D%95.md
+Electronics,Trial,2,M3 x 14 ToF cassette screws,"28 pitch, 3.3 holes, 9.5 grip. Verify 4.5 engagement before tapping.",
+Electronics,Trial,2,M3 x 8 camera plate screws,"38 pitch, 3.2 clearance. Check 2.4 pilot, thread and available depth.",
+Electronics,Trial,4,M2 x 20 camera screws with nuts and washers,"Four M2 through fasteners, washers and nuts for camera. 15.9 grip including plate, posts and board. Trial M2 x 20. Check bezel and tool clearance.",https://github.com/fanhao375/microduck-replica/blob/master/BOM.md
+Electronics,Trial,4,M3 x 8 tray screws,"3 mm tray, 3.5 holes, 2.5 pilot. Check 5 engagement and tap depth.",
+Lamp,Conditional,1 set,Thermal bonding tape and insulating bush,Match strip backing and 1.5 plate. Use adhesive only for strip attachment.,
+Lamp,Confirm pitch,1 m,"12 V COB strip, 4000 K, CRI >90","23 straight segments x 35.71 x 8, 1.8 high proxy. 821.33 mm used, parallel 12 V. Check pad access.",https://www.signliteled.com/products/cob-led-strip/cob-336led-8mm/
+Lamp,Cut,1,Aluminium sheet ring,245.2 OD x 168 ID x 1.5. Use DXF including feed and safety holes.,
+Lamp,Cut,1,Opal polycarbonate ring,233 OD x 178 ID x 1.5. Radial free space 0.65 outer and 0.55 inner.,
+Lamp,Design,1 set,Independent overhead tether and anchor,"Two 3.3 plate holes only. Independent rated anchor, tether and termination hardware required.",
+Lamp,External,1,Certified 12 V DC regulated adapter,"Regulated 12 V DC 1 A minimum, protected, matched polarity. Lamp only.",
+Lamp,External,1,Inline single-channel 12 V dimmer with off,12 V single channel at least 1 A with off. Check camera banding.,
+Lamp,Measure,1 set,"Flexible two-core power lead, short insulated jumpers, DC connectors","Insulated flexible lead through 5.6 spine bore and bushed 6.5 plate opening. Add jumpers, heat shrink, strain relief, connectors and pad insulation.",
+Lamp,Trial,4,M3 x 10 low head,3.4 clearance into tapped 2.5 pilot. Confirm screw tip depth.,
+Lamp,Trial,8,M2.5 x 8 button head,"2.9 clearance, tap 2.08 pilots. Check low head clearance above plate.",
+Neck,Check kit,3 sets,"Case and horn screws, output retainers and idler hardware",Obtain matched HD-1910 hardware sets. Do not infer thread from model bores.,
+Neck,Check kit,4,Compatible horn positions,"Four 16 OD x 3 horn positions. Pitch requires opposite idler support. Match spline, screws and boss on supplied kit.",https://github.com/fanhao375/microduck-replica/blob/master/BOM.md
+Neck,Confirm variant,3,Feetech HD-1910 bus servos,"34 x 20 x 23 case, 30 x 16 mounting pattern, shaft 7.5 off centre. Pitch, yaw and roll pass neutral envelope check only. Verify exact suffix, output, cable exit and current before ordering.",
+Neck,Trial,1,688 series bearing 8 ID x 16 OD x 5 mm,"8 x 16 x 5 bearing. 7.92 journal, 16.08 housing, nominal radial play 0.04 per fit.",
+Neck,Trial,2,M3 x 16 socket screws,"3.5 passage, 6.3 x 3.4 head pocket, 2.5 pilot. About 4.4 engagement.",
+Neck,Trial,3,16 ID x 22 OD x 4 mm bearings,Three 16 x 22 x 4 rings. Test 16 mm horn and race contact. Nominal line-to-line diameters need physical checks.,
+Power,Hold,1,Physical servo power cutoff,DC rated for actual rail voltage and current.,
+Power,Hold,1,Regulated 5 V SBC supply or buck converter,Only if HAT lacks a suitable regulated feed. Avoid double powering.,
+Power,Hold,1 set,"DC fuse, holder and spare fuse",Size for real wiring and measured peak loads.,
+Power,Measure,1 set,"Robot DC wiring, mating connectors and strain relief",Size after current and cable route are known. Keep separate from lamp.,
+Structure,Design,1 set,Anti-slip feet and ballast,Weigh fully built prototype and check tipping before use.,
+Structure,Design,1 set,"Continuous spine reinforcement, end brackets and base ballast",564 tall plastic spine with rear chase. Engineer metal load path and anchors after weighing assembly.,
+Structure,Design,1 set,"Shell, dome, base and module retention hardware",No released joint schedule. Design mechanical joints before suspending. Split sections need joinery.,
+Structure,Design,3 sets,Rear cloud retainers,Three separate cloud sections. Retain mechanically without covering the wire channel.,
+Structure,Slice,1 lot,Print material and finishing supplies,Determine grams in slicer. Include heat-qualified carrier material and eye finishing supplies.,
+Dock,Trial,16,M3 x 16 button head,Head under 6.7 x 3.3. Tap 2.5 pilots. Separate from pitch screws.,
+Assembly,Test,0.4 m,1.75 mm filament offcuts,32 x 8 mm registration pins and 4 x 5 mm eye guides. Trim as needed.,
+Assembly,Test,1 set,Plastic-compatible adhesive,Match material and test on scrap. Structural supports require mechanical retention.,
