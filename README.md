@@ -2,7 +2,7 @@
 
 # Mew Companion — 3-DOF Desktop Companion Robot & Canopy Lamp
 
-*An open-documented, single-colour printable desktop companion robot and dimmable canopy lamp inspired by Mew — featuring a three-axis HD-1910 neck mechanism, fixed lower-ball camera & ToF sensor, and an independent continuous metal spine.*
+*An open-documented, single-colour printable desktop companion robot and dimmable canopy lamp inspired by Mew — featuring a three-axis HD-1910 neck mechanism, fixed lower-ball camera & ToF sensor, and a 100% 3D-printed deep box-spar spine.*
 
 [![LIVE 3D VIEWER](https://img.shields.io/badge/LIVE%203D%20MOTION%20VIEWER-GITHUB%20PAGES-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kelvinchan324.github.io/mew-companion/)
 [![REVISION](https://img.shields.io/badge/REVISION-Q20%20PROTOTYPE%20PREP-7C3AED?style=for-the-badge&logo=markdown&logoColor=white)](PROGRESS.md)
